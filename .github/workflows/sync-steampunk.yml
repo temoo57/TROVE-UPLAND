@@ -1,0 +1,62 @@
+name: Sync Steampunk feed
+
+# Daily sync of the public Steampunk Trove Guide feeds into the repo's seed
+# files (data/seed) AND into the live site (Supabase trove_data, via the
+# Edge Function action `syncSteampunkFeed` - add-only merge, backup first).
+#
+# Place this file at .github/workflows/sync-steampunk.yml in the
+# TROVE-UPLAND repo. Runs on the public repo = free (no minutes used).
+#
+# Files the script reads/writes: sync_steampunk.py (repo root), data/seed/
+# (meta/guide/plants/build/cities/addresses.json/prop_types.json).
+#
+# NO service key is used anywhere in this workflow. The Edge Function
+# trigger uses the PUBLISHABLE key (public by design - it ships in the
+# site's JS bundle): the script reads it from supabase/public-frontend-api.ts
+# in the repo, or from the SUPABASE_PUBLISHABLE_KEY repo secret as fallback.
+# The function itself runs server-side with SERVICE_ROLE_KEY, which lives
+# ONLY in Supabase Edge Function Secrets and is never in this repo.
+#
+# First run: use workflow_dispatch, watch the dry-run diff in the log,
+# then let the apply step run. After that the daily schedule applies
+# automatically. Silent days (no feed change) still commit nothing new
+# and the trigger returns up_to_date.
+
+on:
+  schedule:
+    # Daily 14:00 UTC = 06:00 PT (after the feed's usual midday publish)
+    - cron: '0 14 * * *'
+  workflow_dispatch:  # manual run from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync public feeds
+        run: python3 sync_steampunk.py --out data/seed
+
+      - name: Commit fresh seed files
+        run: |
+          git config user.name "trove-sync-bot"
+          git config user.email "trove-sync-bot@users.noreply.github.com"
+          git add data/seed
+          git diff --cached --quiet || git commit -m "chore: sync Steampunk feed $(date -u +%F)"
+          git push
+
+      - name: Apply to live site (Edge Function)
+        # Dry-run first (prints the exact diff, writes nothing), then apply.
+        # Retries inside the script cover the few seconds GitHub needs
+        # before the new commit is visible on raw.githubusercontent.com.
+        run: python3 sync_steampunk.py --trigger-only --out data/seed
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
