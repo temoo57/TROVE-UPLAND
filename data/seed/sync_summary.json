@@ -1,0 +1,543 @@
+{
+  "synced_at": "2026-12-06T07:15:09.086176+00:00",
+  "published_at": "2026-12-05T12:26:38+00:00",
+  "feed_changed": true,
+  "cities_synced": 58,
+  "cities_failed": 0,
+  "props_in_files": 6220,
+  "props_total_all_cities": 52174,
+  "sample_coverage_pct": 11.9,
+  "guide_troves": 501,
+  "guide_recipes": 710,
+  "plants": 44,
+  "build_types": 363,
+  "build_cities": 58,
+  "types_resolved_this_run": 500,
+  "types_cached_total": 500,
+  "props_unresolved": 5720,
+  "cities": [
+    {
+      "id": 30,
+      "name": "Alameda",
+      "state": "CA",
+      "props_in_file": 14,
+      "total_props": 33,
+      "sources": 25,
+      "hot": 10
+    },
+    {
+      "id": 141,
+      "name": "Amsterdam",
+      "state": "NH",
+      "props_in_file": 116,
+      "total_props": 455,
+      "sources": 136,
+      "hot": 10
+    },
+    {
+      "id": 42,
+      "name": "Arlington",
+      "state": "TX",
+      "props_in_file": 104,
+      "total_props": 441,
+      "sources": 185,
+      "hot": 10
+    },
+    {
+      "id": 9,
+      "name": "Bakersfield",
+      "state": "CA",
+      "props_in_file": 90,
+      "total_props": 826,
+      "sources": 288,
+      "hot": 10
+    },
+    {
+      "id": 31,
+      "name": "Berkeley",
+      "state": "CA",
+      "props_in_file": 13,
+      "total_props": 20,
+      "sources": 19,
+      "hot": 10
+    },
+    {
+      "id": 63,
+      "name": "Berlin",
+      "state": "BER",
+      "props_in_file": 140,
+      "total_props": 475,
+      "sources": 155,
+      "hot": 10
+    },
+    {
+      "id": 82,
+      "name": "Bermuda",
+      "state": "BM",
+      "props_in_file": 123,
+      "total_props": 324,
+      "sources": 131,
+      "hot": 10
+    },
+    {
+      "id": 49,
+      "name": "Beverly Hills",
+      "state": "CA",
+      "props_in_file": 11,
+      "total_props": 26,
+      "sources": 26,
+      "hot": 10
+    },
+    {
+      "id": 61,
+      "name": "Birmingham",
+      "state": "EN",
+      "props_in_file": 80,
+      "total_props": 144,
+      "sources": 83,
+      "hot": 10
+    },
+    {
+      "id": 29,
+      "name": "Bronx",
+      "state": "NY",
+      "props_in_file": 139,
+      "total_props": 431,
+      "sources": 149,
+      "hot": 10
+    },
+    {
+      "id": 6,
+      "name": "Brooklyn",
+      "state": "NY",
+      "props_in_file": 108,
+      "total_props": 482,
+      "sources": 185,
+      "hot": 10
+    },
+    {
+      "id": 51,
+      "name": "Buenos Aires",
+      "state": "BA",
+      "props_in_file": 158,
+      "total_props": 835,
+      "sources": 175,
+      "hot": 10
+    },
+    {
+      "id": 133,
+      "name": "Cape Town",
+      "state": "WC",
+      "props_in_file": 133,
+      "total_props": 2806,
+      "sources": 122,
+      "hot": 10
+    },
+    {
+      "id": 10,
+      "name": "Chicago",
+      "state": "IL",
+      "props_in_file": 109,
+      "total_props": 2369,
+      "sources": 224,
+      "hot": 10
+    },
+    {
+      "id": 11,
+      "name": "Cleveland",
+      "state": "OH",
+      "props_in_file": 109,
+      "total_props": 259,
+      "sources": 123,
+      "hot": 10
+    },
+    {
+      "id": 40,
+      "name": "Dallas",
+      "state": "TX",
+      "props_in_file": 106,
+      "total_props": 585,
+      "sources": 189,
+      "hot": 10
+    },
+    {
+      "id": 33,
+      "name": "Detroit",
+      "state": "MI",
+      "props_in_file": 123,
+      "total_props": 1896,
+      "sources": 235,
+      "hot": 10
+    },
+    {
+      "id": 137,
+      "name": "Florence",
+      "state": "TS",
+      "props_in_file": 100,
+      "total_props": 873,
+      "sources": 96,
+      "hot": 10
+    },
+    {
+      "id": 94,
+      "name": "Frederick",
+      "state": "MD",
+      "props_in_file": 114,
+      "total_props": 276,
+      "sources": 105,
+      "hot": 10
+    },
+    {
+      "id": 5,
+      "name": "Fresno",
+      "state": "CA",
+      "props_in_file": 113,
+      "total_props": 407,
+      "sources": 182,
+      "hot": 10
+    },
+    {
+      "id": 113,
+      "name": "Hong Kong",
+      "state": "HK",
+      "props_in_file": 143,
+      "total_props": 458,
+      "sources": 167,
+      "hot": 10
+    },
+    {
+      "id": 144,
+      "name": "Istanbul",
+      "state": "IST",
+      "props_in_file": 60,
+      "total_props": 231,
+      "sources": 103,
+      "hot": 10
+    },
+    {
+      "id": 14,
+      "name": "Kansas City",
+      "state": "MO",
+      "props_in_file": 152,
+      "total_props": 949,
+      "sources": 188,
+      "hot": 10
+    },
+    {
+      "id": 35,
+      "name": "Las Vegas",
+      "state": "NV",
+      "props_in_file": 68,
+      "total_props": 2231,
+      "sources": 311,
+      "hot": 10
+    },
+    {
+      "id": 59,
+      "name": "London",
+      "state": "EN",
+      "props_in_file": 149,
+      "total_props": 1093,
+      "sources": 160,
+      "hot": 10
+    },
+    {
+      "id": 32,
+      "name": "Los Angeles",
+      "state": "CA",
+      "props_in_file": 68,
+      "total_props": 8582,
+      "sources": 310,
+      "hot": 10
+    },
+    {
+      "id": 43,
+      "name": "Lusail",
+      "state": "QA",
+      "props_in_file": 2,
+      "total_props": 2,
+      "sources": 4,
+      "hot": 2
+    },
+    {
+      "id": 117,
+      "name": "Madrid",
+      "state": "MD",
+      "props_in_file": 157,
+      "total_props": 616,
+      "sources": 140,
+      "hot": 10
+    },
+    {
+      "id": 3,
+      "name": "Manhattan",
+      "state": "NY",
+      "props_in_file": 98,
+      "total_props": 831,
+      "sources": 212,
+      "hot": 10
+    },
+    {
+      "id": 70,
+      "name": "Miami",
+      "state": "FL",
+      "props_in_file": 133,
+      "total_props": 1742,
+      "sources": 232,
+      "hot": 10
+    },
+    {
+      "id": 87,
+      "name": "Miami Beach",
+      "state": "FL",
+      "props_in_file": 132,
+      "total_props": 614,
+      "sources": 189,
+      "hot": 10
+    },
+    {
+      "id": 16,
+      "name": "Nashville",
+      "state": "TN",
+      "props_in_file": 102,
+      "total_props": 1378,
+      "sources": 237,
+      "hot": 10
+    },
+    {
+      "id": 15,
+      "name": "New Orleans",
+      "state": "LA",
+      "props_in_file": 112,
+      "total_props": 1357,
+      "sources": 239,
+      "hot": 10
+    },
+    {
+      "id": 7,
+      "name": "Oakland",
+      "state": "CA",
+      "props_in_file": 117,
+      "total_props": 400,
+      "sources": 142,
+      "hot": 10
+    },
+    {
+      "id": 138,
+      "name": "Omaha",
+      "state": "NE",
+      "props_in_file": 108,
+      "total_props": 994,
+      "sources": 220,
+      "hot": 10
+    },
+    {
+      "id": 91,
+      "name": "Paris",
+      "state": "FR",
+      "props_in_file": 158,
+      "total_props": 997,
+      "sources": 141,
+      "hot": 10
+    },
+    {
+      "id": 102,
+      "name": "Park City",
+      "state": "UT",
+      "props_in_file": 96,
+      "total_props": 176,
+      "sources": 111,
+      "hot": 10
+    },
+    {
+      "id": 37,
+      "name": "Porto",
+      "state": "PT",
+      "props_in_file": 138,
+      "total_props": 355,
+      "sources": 117,
+      "hot": 10
+    },
+    {
+      "id": 4,
+      "name": "Queens",
+      "state": "NY",
+      "props_in_file": 57,
+      "total_props": 3253,
+      "sources": 275,
+      "hot": 10
+    },
+    {
+      "id": 36,
+      "name": "Rio de Janeiro",
+      "state": "RJ",
+      "props_in_file": 162,
+      "total_props": 1154,
+      "sources": 176,
+      "hot": 10
+    },
+    {
+      "id": 115,
+      "name": "Rome",
+      "state": "RM",
+      "props_in_file": 125,
+      "total_props": 2152,
+      "sources": 221,
+      "hot": 10
+    },
+    {
+      "id": 13,
+      "name": "Rutherford",
+      "state": "NJ",
+      "props_in_file": 52,
+      "total_props": 63,
+      "sources": 49,
+      "hot": 10
+    },
+    {
+      "id": 92,
+      "name": "Saint-Denis",
+      "state": "FR",
+      "props_in_file": 111,
+      "total_props": 233,
+      "sources": 138,
+      "hot": 10
+    },
+    {
+      "id": 1,
+      "name": "San Francisco",
+      "state": "CA",
+      "props_in_file": 81,
+      "total_props": 1081,
+      "sources": 250,
+      "hot": 10
+    },
+    {
+      "id": 12,
+      "name": "Santa Clara",
+      "state": "CA",
+      "props_in_file": 110,
+      "total_props": 382,
+      "sources": 140,
+      "hot": 10
+    },
+    {
+      "id": 125,
+      "name": "Seattle",
+      "state": "WA",
+      "props_in_file": 151,
+      "total_props": 408,
+      "sources": 174,
+      "hot": 10
+    },
+    {
+      "id": 120,
+      "name": "Singapore",
+      "state": "SG",
+      "props_in_file": 127,
+      "total_props": 412,
+      "sources": 139,
+      "hot": 10
+    },
+    {
+      "id": 88,
+      "name": "Slough",
+      "state": "EN",
+      "props_in_file": 52,
+      "total_props": 104,
+      "sources": 44,
+      "hot": 10
+    },
+    {
+      "id": 72,
+      "name": "South Lake Tahoe",
+      "state": "CA",
+      "props_in_file": 109,
+      "total_props": 250,
+      "sources": 111,
+      "hot": 10
+    },
+    {
+      "id": 8,
+      "name": "Staten Island",
+      "state": "NY",
+      "props_in_file": 107,
+      "total_props": 253,
+      "sources": 90,
+      "hot": 10
+    },
+    {
+      "id": 46,
+      "name": "Stockton",
+      "state": "CA",
+      "props_in_file": 136,
+      "total_props": 743,
+      "sources": 214,
+      "hot": 10
+    },
+    {
+      "id": 111,
+      "name": "Sydney",
+      "state": "NSW",
+      "props_in_file": 136,
+      "total_props": 506,
+      "sources": 127,
+      "hot": 10
+    },
+    {
+      "id": 48,
+      "name": "São Paulo",
+      "state": "SP",
+      "props_in_file": 151,
+      "total_props": 890,
+      "sources": 181,
+      "hot": 10
+    },
+    {
+      "id": 139,
+      "name": "Takasaki",
+      "state": "JP",
+      "props_in_file": 71,
+      "total_props": 450,
+      "sources": 76,
+      "hot": 10
+    },
+    {
+      "id": 66,
+      "name": "Tokyo",
+      "state": "JP",
+      "props_in_file": 149,
+      "total_props": 689,
+      "sources": 130,
+      "hot": 10
+    },
+    {
+      "id": 44,
+      "name": "Trenton",
+      "state": "NJ",
+      "props_in_file": 78,
+      "total_props": 193,
+      "sources": 162,
+      "hot": 10
+    },
+    {
+      "id": 122,
+      "name": "Vancouver",
+      "state": "BC",
+      "props_in_file": 137,
+      "total_props": 428,
+      "sources": 173,
+      "hot": 10
+    },
+    {
+      "id": 85,
+      "name": "Washington",
+      "state": "D.C.",
+      "props_in_file": 122,
+      "total_props": 1561,
+      "sources": 237,
+      "hot": 10
+    }
+  ],
+  "note": "Free public sample (top 5 per trove). Full per-city files are members-only."
+}
