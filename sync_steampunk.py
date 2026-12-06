@@ -76,6 +76,8 @@ PRIORITY_CITIES = [46, 32, 33]  # Stockton, Los Angeles, South Lake Tahoe first
 
 def fetch_json(url, headers=None):
     """GET a JSON URL, with 3 attempts."""
+    if url.startswith("/"):
+        url = BASE + url
     last_err = None
     for _ in range(3):
         try:
@@ -86,6 +88,26 @@ def fetch_json(url, headers=None):
             last_err = e
             time.sleep(2)
     raise RuntimeError("failed to fetch %s: %s" % (url, last_err))
+
+
+def fetch_json_curl(url, headers=None):
+    """GET JSON via curl --compressed.
+
+    Plain urllib reads from api.upland.me truncate mid-transfer here
+    (IncompleteRead / connection closed - same failure as the Hyperion
+    watchers; proven fix is curl --compressed). Use curl first for the
+    official API; urllib stays the fallback.
+    """
+    hdrs = headers or HEADERS
+    cmd = ["curl", "-sS", "--compressed", "--max-time", "25"]
+    for k, v in hdrs.items():
+        cmd += ["-H", "%s: %s" % (k, v)]
+    cmd.append(url)
+    out = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
+    if out.returncode != 0:
+        raise RuntimeError("curl failed (%s): %s"
+                           % (out.returncode, out.stderr.strip()[:200]))
+    return json.loads(out.stdout)
 
 
 def slug(name):
@@ -105,7 +127,10 @@ def resolve_prop(pid, cache):
     if pid in cache:
         return cache[pid], False
     try:
-        d = fetch_json("%s/%s" % (UPLAND_API, pid), headers=HEADERS)
+        try:
+            d = fetch_json_curl("%s/%s" % (UPLAND_API, pid))
+        except Exception:
+            d = fetch_json("%s/%s" % (UPLAND_API, pid), headers=HEADERS)
     except Exception as e:  # noqa: BLE001 - keep the prop, unresolved
         print("  resolve %s failed: %s" % (pid, e))
         return None, False
@@ -167,8 +192,10 @@ def build_addresses(cities_dir, meta, cache, resolve_all=False):
             out_props.append({
                 "pid": pid,
                 "address": p[1],
-                "lat": p[3],
-                "lng": p[4],
+                # 2,013 of 6,220 props (32%) are 3-element [id, address,
+                # sources] with NO lat/lng - guard, don't crash (2026-12-05).
+                "lat": p[3] if len(p) > 3 else None,
+                "lng": p[4] if len(p) > 4 else None,
                 "building": (entry or {}).get("building"),
                 "building_type": (entry or {}).get("building_type"),
                 "construction_status": (entry or {}).get("construction_status"),
