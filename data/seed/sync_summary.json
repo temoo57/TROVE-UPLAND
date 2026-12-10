@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-10T02:45:17.480779+00:00",
+  "synced_at": "2026-12-10T04:57:30.687254+00:00",
   "published_at": "2026-12-09T07:32:35+00:00",
   "feed_changed": false,
   "cities_synced": 58,
@@ -13,8 +13,8 @@
   "build_types": 367,
   "build_cities": 58,
   "types_resolved_this_run": 500,
-  "types_cached_total": 3000,
-  "props_unresolved": 3295,
+  "types_cached_total": 3500,
+  "props_unresolved": 2795,
   "cities": [
     {
       "id": 30,
