@@ -59,8 +59,14 @@ from datetime import datetime, timezone
 
 BASE = "https://steampunk.upland.ro"
 UPLAND_API = "https://api.upland.me/properties"
-SUPABASE_URL = os.environ.get("SUPABASE_URL",
-                              "https://pkgwutcgxjhystweyexz.supabase.co").rstrip("/")
+# NOTE (2026-12-09 fix 1): GitHub passes an empty string for an unset
+# vars.SUPABASE_URL, and os.environ.get(x, default) does NOT use the
+# default when the var exists-but-empty -- that produced EDGE_URL
+# "/functions/v1/api" and the "unknown url type" Apply failure.
+# `or` makes an empty var fall back to the default, so this can never
+# break the Apply step again.
+SUPABASE_URL = (os.environ.get("SUPABASE_URL") or
+                "https://pkgwutcgxjhystweyexz.supabase.co").rstrip("/")
 EDGE_URL = SUPABASE_URL + "/functions/v1/api"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -285,7 +291,10 @@ def trigger(out, dry_run_only=False, apply_only=False):
 
     def call(dry):
         last = None
-        for attempt in range(3):
+        # NOTE (2026-12-09 fix 2): raw.githubusercontent.com can take
+        # several minutes to serve a fresh commit; 3x30s was not enough
+        # (run #6 failed seed_fetch_failed). 10 attempts = up to ~5 min.
+        for attempt in range(10):
             try:
                 last = post_edge(key, {
                     "source": "free-sample",
@@ -296,11 +305,11 @@ def trigger(out, dry_run_only=False, apply_only=False):
                 if last.get("status") != "seed_fetch_failed":
                     return last
                 print("  seed not yet visible on raw.githubusercontent "
-                      "(attempt %d/3); retrying in 30s ..." % (attempt + 1))
+                      "(attempt %d/10); retrying in 30s ..." % (attempt + 1))
                 time.sleep(30)
             except Exception as e:  # noqa: BLE001
                 last = {"error": str(e)}
-                print("  trigger attempt %d/3 failed: %s" % (attempt + 1, e))
+                print("  trigger attempt %d/10 failed: %s" % (attempt + 1, e))
                 time.sleep(30)
         return last
 
