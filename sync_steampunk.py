@@ -270,13 +270,18 @@ def trigger(out, dry_run_only=False, apply_only=False):
         return 2
     summary = json.load(open(summary_path))
     published_at = summary.get("published_at")
-    sha = os.environ.get("GITHUB_SHA", "").strip()
+    # NOTE (2026-12-11 fix): GITHUB_SHA is the commit that STARTED the
+    # workflow, not the fresh seed commit created by the previous step.
+    # Run #11 therefore sent the old SHA with the new published_at and
+    # the Edge Function correctly rejected it as seed_fetch_failed.
+    # Always prefer the repository's current HEAD after the commit step.
+    try:
+        sha = subprocess.check_output(
+            ["git", "rev-parse", "HEAD"], text=True).strip()
+    except Exception:
+        sha = ""
     if not sha:
-        try:
-            sha = subprocess.check_output(
-                ["git", "rev-parse", "HEAD"], text=True).strip()
-        except Exception:
-            sha = ""
+        sha = os.environ.get("GITHUB_SHA", "").strip()
     if not sha:
         print("no commit SHA found (set GITHUB_SHA or run inside the repo).")
         return 2
