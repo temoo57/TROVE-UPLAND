@@ -1,0 +1,2659 @@
+{
+  "id": "stockton",
+  "name": "Stockton",
+  "buildings": [
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "5155 CHEROKEE RD",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "3625 STEVENSON AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "1075 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "2002 ANGELICO CIR",
+          "owner": "rogson2000"
+        },
+        {
+          "address": "2333 RAYMOND AVE",
+          "owner": "gemfever"
+        },
+        {
+          "address": "4443 DENBY LN",
+          "owner": "jedismo"
+        },
+        {
+          "address": "529 E DOWNS ST",
+          "owner": "chuckyb7600"
+        },
+        {
+          "address": "551 E HARDING WAY",
+          "owner": "witness3rdi"
+        },
+        {
+          "address": "668 SPIROU ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "76 W MONTEREY AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Art Gallery",
+      "addresses": [
+        {
+          "address": "4132 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Assisted Living Center",
+      "addresses": [
+        {
+          "address": "4228 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "1055 ELMWOOD AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "231 W FULTON ST",
+          "owner": "hilfe"
+        },
+        {
+          "address": "2489 WATERLOO RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "2635 W FREMONT ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "2902 PIXIE DR",
+          "owner": "leflof2p"
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "1075 OXFORD WAY",
+          "owner": "mokah"
+        },
+        {
+          "address": "2484 WATERLOO RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Backyard Storage Shed",
+      "addresses": [
+        {
+          "address": "465 BRISTOL AVE",
+          "owner": "jamespyatt02"
+        },
+        {
+          "address": "471 BRISTOL AVE",
+          "owner": "jamespyatt02"
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "1631 N NEWPORT AVE",
+          "owner": "mickisback"
+        },
+        {
+          "address": "1832 N BERKELEY AVE",
+          "owner": "hypnos"
+        },
+        {
+          "address": "2203 CHEROKEE RD",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "2510 MANCHESTER AVE",
+          "owner": "albert33"
+        },
+        {
+          "address": "420 S TUXEDO AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4262 STEPHANIE ST",
+          "owner": "anders68"
+        },
+        {
+          "address": "4441 DENBY LN",
+          "owner": "jedismo"
+        },
+        {
+          "address": "4922 TIAMO ST",
+          "owner": "dhandesh123"
+        },
+        {
+          "address": "653 W MONTEREY AVE",
+          "owner": "darknew2"
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1047 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "2482 STEWART ST",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "1720 PACIFIC AVE",
+          "owner": "miss1tex"
+        },
+        {
+          "address": "2807 TWIN BRIDGES LN",
+          "owner": "roemellov"
+        },
+        {
+          "address": "69 W MCKENZIE AVE",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "Beachside Taco's",
+      "addresses": [
+        {
+          "address": "442 E FARGO ST",
+          "owner": "saikishan"
+        }
+      ]
+    },
+    {
+      "name": "Big Fish Balls",
+      "addresses": [
+        {
+          "address": "110 W MONTEREY AVE",
+          "owner": "celopv"
+        }
+      ]
+    },
+    {
+      "name": "Bike Shop",
+      "addresses": [
+        {
+          "address": "1017 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "2135 LAKESIDE AVE",
+          "owner": "darknew2"
+        },
+        {
+          "address": "687 BRISTOL AVE",
+          "owner": "scientist"
+        }
+      ]
+    },
+    {
+      "name": "Black Cat Curiosities Shop",
+      "addresses": [
+        {
+          "address": "1855 E BIANCHI RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "1441 BELVEDERE AVE",
+          "owner": "gucciwolf1"
+        },
+        {
+          "address": "1563 ROSEMARIE LN",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "2319 SANGUINETTI LN",
+          "owner": "gameprince"
+        },
+        {
+          "address": "2324 MANCHESTER AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "2334 BENNETS MILL WAY",
+          "owner": "blindfury"
+        },
+        {
+          "address": "2434 HAYDEN BROOK DR",
+          "owner": "chocnsoda"
+        },
+        {
+          "address": "2535 PACIFIC AVE",
+          "owner": "jamespyatt02"
+        },
+        {
+          "address": "432 E BARRYMORE ST",
+          "owner": "dhandesh123"
+        },
+        {
+          "address": "4517 WOODBINE DR",
+          "owner": "wainy30"
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "1001 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "1779 HIAWATHA AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "2811 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4228 NEWTON RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4447 DENBY LN",
+          "owner": "jedismo"
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "2130 PACIFIC AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Brewery",
+      "addresses": [
+        {
+          "address": "2181 PICCARDO CIR",
+          "owner": "tazzerella"
+        },
+        {
+          "address": "3266 E MCALLEN RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Bus Parking",
+      "addresses": [
+        {
+          "address": "3321 COUNTRY CLUB BLVD",
+          "owner": "mickisback"
+        },
+        {
+          "address": "3736 TOWERS PL",
+          "owner": "archipelago"
+        },
+        {
+          "address": "4208 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "1037 W MARIPOSA AVE",
+          "owner": "wolfraiser"
+        },
+        {
+          "address": "1078 OXFORD WAY",
+          "owner": "mokah"
+        },
+        {
+          "address": "120 E CLEVELAND ST",
+          "owner": "mickisback"
+        },
+        {
+          "address": "1563 ROSEMARIE LN",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "1621 ARGONNE DR",
+          "owner": "life369"
+        },
+        {
+          "address": "1646 E REGAL ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "1651 E REGAL ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "1664 BONAIRE CI",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "1715 E REGAL ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "1715 SUTRO AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "1720 SCHOOL AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "1722 W REGAL ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "1722 W REGAL ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "1766 FONTANELLA WAY",
+          "owner": "durfduivel"
+        },
+        {
+          "address": "1787 DEL RIO DR",
+          "owner": "mokah"
+        },
+        {
+          "address": "1889 W ROSE ST",
+          "owner": "life369"
+        },
+        {
+          "address": "1923 N FILBERT ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "1931 N FILBERT ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "1962 W WILLOW ST",
+          "owner": "saikishan"
+        },
+        {
+          "address": "2201 E ALPINE AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "2206 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "2212 N SUTTER ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "2235 N YOSEMITE ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "2244 ROSEMARIE LN",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "2299 STEWART ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "236 E CHURCHILL ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "236 E CHURCHILL ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "247 E DOWNS ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "2606 BELVEDERE AVE",
+          "owner": "usernametbd"
+        },
+        {
+          "address": "2633 PACIFIC AVE",
+          "owner": "jamespyatt02"
+        },
+        {
+          "address": "2635 W FREMONT ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "265 E DOWNS ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "2811 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3032 WATERLOO RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3075 CANAL DR",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "3075 CANAL DR",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "3174 E MCALLEN RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "321 REGENT CT",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3215 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "37 E WYANDOTTE ST",
+          "owner": "teamteo974"
+        },
+        {
+          "address": "41 W SONOMA AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "412 S TUXEDO AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4146 CHEROKEE RD",
+          "owner": "durfduivel"
+        },
+        {
+          "address": "4740 GARIBALDI AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "4915 CLOWES ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "492 BRISTOL AVE",
+          "owner": "neloangelo21"
+        },
+        {
+          "address": "539 E ATLEE ST",
+          "owner": "grimghost1"
+        },
+        {
+          "address": "603 SAN JUAN AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "648 W MONTEREY AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "65 W MONTEREY AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "657 BRISTOL AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "812 E BARRYMORE ST",
+          "owner": "dhandesh123"
+        },
+        {
+          "address": "815 E BARRYMORE ST",
+          "owner": "dhandesh123"
+        },
+        {
+          "address": "815 KING AVE",
+          "owner": "durfduivel"
+        },
+        {
+          "address": "84 W NOBLE ST",
+          "owner": "apple1171"
+        },
+        {
+          "address": "87 W ALPINE AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "1001 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Car Rental",
+      "addresses": [
+        {
+          "address": "1206 BUENA VISTA AVE",
+          "owner": "life369"
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1711 N COMMERCE ST",
+          "owner": "mickisback"
+        },
+        {
+          "address": "2102 PLYMOUTH RD",
+          "owner": "vegas2015"
+        },
+        {
+          "address": "2181 PICCARDO CIR",
+          "owner": "tazzerella"
+        },
+        {
+          "address": "2241 HAYDEN BROOK DR",
+          "owner": "dannyboy26a"
+        },
+        {
+          "address": "2433 LUCERNE AVE",
+          "owner": "mickisback"
+        },
+        {
+          "address": "3721 N STANISLAUS ST",
+          "owner": "nf_holdings"
+        },
+        {
+          "address": "3809 BONNIE LN",
+          "owner": "tazzerella"
+        },
+        {
+          "address": "4022 ALVARADO AVE",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "4226 CORONADO AVE",
+          "owner": "tazzerella"
+        },
+        {
+          "address": "60 W MARIPOSA AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "611 REGENT N ST",
+          "owner": "hilfe"
+        },
+        {
+          "address": "645 BRISTOL AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "816 W MONTEREY AVE",
+          "owner": "darknew2"
+        }
+      ]
+    },
+    {
+      "name": "Cinnaboom",
+      "addresses": [
+        {
+          "address": "617 S TUXEDO AVE",
+          "owner": "saikishan"
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "1836 N HUNTER ST",
+          "owner": "whosehouse"
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "2120 WILCOX RD",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "4228 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Clinic",
+      "addresses": [
+        {
+          "address": "3215 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4740 GARIBALDI AVE",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "2624 PACIFIC AVE",
+          "owner": "jamespyatt02"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "1534 CHRISTINA AVE",
+          "owner": "coreyou"
+        },
+        {
+          "address": "154 W ADAMS ST",
+          "owner": "hilfe"
+        },
+        {
+          "address": "1541 CHRISTINA AVE",
+          "owner": "drtrips"
+        },
+        {
+          "address": "1631 N NEWPORT AVE",
+          "owner": "mickisback"
+        },
+        {
+          "address": "2828 N HUNTER ST",
+          "owner": "t3xastrip101"
+        },
+        {
+          "address": "324 REGENT CT",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4441 DENBY LN",
+          "owner": "jedismo"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1075 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "1453 CHRONICLE AVE",
+          "owner": "darknew2"
+        },
+        {
+          "address": "1859 CARMEL AVE",
+          "owner": "darknew2"
+        },
+        {
+          "address": "1933 W ROSE ST",
+          "owner": "darknew2"
+        },
+        {
+          "address": "2141 N SAN JOSE ST",
+          "owner": "lehmi"
+        },
+        {
+          "address": "2143 N YOSEMITE ST",
+          "owner": "darknew2"
+        },
+        {
+          "address": "2150 BALLEW DR",
+          "owner": "richfarshid"
+        },
+        {
+          "address": "3508 N HUNTER ST",
+          "owner": "raf0777"
+        },
+        {
+          "address": "4922 TIAMO ST",
+          "owner": "dhandesh123"
+        },
+        {
+          "address": "714 SPIROU ST",
+          "owner": "dhandesh123"
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "3301 PACIFIC AVE",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "Community Center",
+      "addresses": [
+        {
+          "address": "3362 E MCALLEN RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4424 IJAMS RD",
+          "owner": "tazzerella"
+        }
+      ]
+    },
+    {
+      "name": "Coney Island Franks",
+      "addresses": [
+        {
+          "address": "2701 COUNTRY CLUB BL",
+          "owner": "crypto78"
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "1451 TELEGRAPH AVE",
+          "owner": "miss1tex"
+        },
+        {
+          "address": "178 W ADAMS ST",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "1717 BONAIRE CI",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "DMV",
+      "addresses": [
+        {
+          "address": "4132 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "1068 MIDDLEFIELD AVE",
+          "owner": "darknew2"
+        },
+        {
+          "address": "1626 W POPLAR ST",
+          "owner": "darknew2"
+        },
+        {
+          "address": "2120 LAKESIDE AVE",
+          "owner": "darknew2"
+        },
+        {
+          "address": "2425 MANCHESTER AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "3174 E MCALLEN RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Deep Fillings Empanadas",
+      "addresses": [
+        {
+          "address": "442 E FARGO ST",
+          "owner": "saikishan"
+        }
+      ]
+    },
+    {
+      "name": "Delicatessen shop",
+      "addresses": [
+        {
+          "address": "957 ELENA LN",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "1041 ELMWOOD AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "1563 ROSEMARIE LN",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "3214 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4146 CHEROKEE RD",
+          "owner": "durfduivel"
+        },
+        {
+          "address": "722 S REGENT ST",
+          "owner": "alexz6359"
+        }
+      ]
+    },
+    {
+      "name": "Department store",
+      "addresses": [
+        {
+          "address": "1919 GRAND CANAL BLVD",
+          "owner": "mmleng11"
+        }
+      ]
+    },
+    {
+      "name": "Dry Cleaner",
+      "addresses": [
+        {
+          "address": "718 BEELER ST",
+          "owner": "scientist"
+        }
+      ]
+    },
+    {
+      "name": "Dunder Office Supplies",
+      "addresses": [
+        {
+          "address": "3600 E CALAVERAS AV",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop",
+      "addresses": [
+        {
+          "address": "138 E CLEVELAND ST",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique",
+      "addresses": [
+        {
+          "address": "138 E CLEVELAND ST",
+          "owner": "mickisback"
+        },
+        {
+          "address": "3362 COVE CI",
+          "owner": "scientist"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store",
+      "addresses": [
+        {
+          "address": "1629 W REGAL ST",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Money Exchange Edition",
+      "addresses": [
+        {
+          "address": "420 BRISTOL AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon",
+      "addresses": [
+        {
+          "address": "107 E CLEVELAND ST",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Yeehaw Outfitters Edition",
+      "addresses": [
+        {
+          "address": "420 BRISTOL AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Store",
+      "addresses": [
+        {
+          "address": "1078 OXFORD WAY",
+          "owner": "mokah"
+        },
+        {
+          "address": "1563 ROSEMARIE LN",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "3174 E MCALLEN RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "2299 STEWART ST",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "1129 W WALNUT ST",
+          "owner": "ironambre"
+        },
+        {
+          "address": "138 E CLEVELAND ST",
+          "owner": "mickisback"
+        },
+        {
+          "address": "1570 PICARDY DR",
+          "owner": "arthurrmit"
+        }
+      ]
+    },
+    {
+      "name": "Farmers Market",
+      "addresses": [
+        {
+          "address": "1563 ROSEMARIE LN",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "2705 COUNTRY CLUB BLVD",
+          "owner": "vegas2015"
+        },
+        {
+          "address": "611 SAN JUAN AVE",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Fast Food Joint",
+      "addresses": [
+        {
+          "address": "1065 ELMWOOD AVE",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "117 E KNOLES WAY",
+          "owner": "varcosis"
+        },
+        {
+          "address": "2051 PACIFIC AVE",
+          "owner": "jamespyatt02"
+        },
+        {
+          "address": "2428 MANCHESTER AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "3032 WATERLOO RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "2206 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3131 N SUTTER ST",
+          "owner": "harrych"
+        },
+        {
+          "address": "3202 GRANGE AVE",
+          "owner": "miss1tex"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station Headquarters",
+      "addresses": [
+        {
+          "address": "3625 STEVENSON AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "4228 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "4228 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Fish Market",
+      "addresses": [
+        {
+          "address": "4228 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Fresh Pick Fruit Stand",
+      "addresses": [
+        {
+          "address": "2102 PLYMOUTH RD",
+          "owner": "vegas2015"
+        },
+        {
+          "address": "3224 N CHERRYLAND AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "465 BRISTOL AVE",
+          "owner": "jamespyatt02"
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "3278 E MCALLEN RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "621 BEDFORD RD",
+          "owner": "harrych"
+        }
+      ]
+    },
+    {
+      "name": "Glazed & Confused Donuts",
+      "addresses": [
+        {
+          "address": "2102 PLYMOUTH RD",
+          "owner": "vegas2015"
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1612 W FLORA ST",
+          "owner": "dbarcci"
+        },
+        {
+          "address": "2540 PACIFIC AVE",
+          "owner": "jamespyatt02"
+        },
+        {
+          "address": "4730 NEWTON FALLS LN",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "648 W MONTEREY AVE",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Hardware Store",
+      "addresses": [
+        {
+          "address": "3174 E MCALLEN RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "4915 CLOWES ST",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "1090 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "2159 GREENAN CT",
+          "owner": "anders68"
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1001 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "2811 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "2811 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "447 BRISTOL AVE",
+          "owner": "jahreshaud"
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "1563 ROSEMARIE LN",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "2324 MANCHESTER AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "2433 W HARDING WAY",
+          "owner": "gemfever"
+        },
+        {
+          "address": "2709 BONNIE LN",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4208 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "4228 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "2102 PLYMOUTH RD",
+          "owner": "vegas2015"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "1843 N HUNTER ST",
+          "owner": "rebelyell48"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "1839 WEST LN",
+          "owner": "witness3rdi"
+        },
+        {
+          "address": "3059 WATERLOO RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1117 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "120 E CLEVELAND ST",
+          "owner": "mickisback"
+        },
+        {
+          "address": "2211 N WILSON WAY",
+          "owner": "kicza"
+        },
+        {
+          "address": "3214 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4441 DENBY LN",
+          "owner": "jedismo"
+        },
+        {
+          "address": "911 S TUXEDO AVE",
+          "owner": "neloangelo21"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "1117 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "1631 N NEWPORT AVE",
+          "owner": "mickisback"
+        },
+        {
+          "address": "1920 DEL RIO DR",
+          "owner": "mwagamizi"
+        },
+        {
+          "address": "2631 DWIGHT WAY",
+          "owner": "vlyadsssss"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "1117 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "154 W ADAMS ST",
+          "owner": "hilfe"
+        },
+        {
+          "address": "1631 N NEWPORT AVE",
+          "owner": "mickisback"
+        },
+        {
+          "address": "2206 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "2631 DWIGHT WAY",
+          "owner": "vlyadsssss"
+        },
+        {
+          "address": "2918 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4030 N PERSHING AV",
+          "owner": "mmleng11"
+        },
+        {
+          "address": "4226 CORONADO AVE",
+          "owner": "tazzerella"
+        },
+        {
+          "address": "804 N TUXEDO AVE",
+          "owner": "zezimarune"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "1117 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "2211 N WILSON WAY",
+          "owner": "kicza"
+        },
+        {
+          "address": "2215 BARTRAM RUN WAY",
+          "owner": "mrben"
+        },
+        {
+          "address": "2918 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3214 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "432 E BARRYMORE ST",
+          "owner": "dhandesh123"
+        },
+        {
+          "address": "670 BRISTOL AVE",
+          "owner": "vlyadsssss"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "1916 N BROADWAY AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "2211 N WILSON WAY",
+          "owner": "kicza"
+        },
+        {
+          "address": "718 W ROSE ST",
+          "owner": "l03k5"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "1117 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "718 W ROSE ST",
+          "owner": "l03k5"
+        }
+      ]
+    },
+    {
+      "name": "Large Assisted Living Center",
+      "addresses": [
+        {
+          "address": "1426 TELEGRAPH AVE",
+          "owner": "coreyou"
+        }
+      ]
+    },
+    {
+      "name": "Large Day care",
+      "addresses": [
+        {
+          "address": "1916 N BROADWAY AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "2007 PACIFIC AVE",
+          "owner": "spycmdr007"
+        },
+        {
+          "address": "2635 W FREMONT ST",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "2520 PACIFIC AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Live Jams Stage",
+      "addresses": [
+        {
+          "address": "3224 N CHERRYLAND AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Live Theater",
+      "addresses": [
+        {
+          "address": "3362 E MCALLEN RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Luxury Fashion Boutique",
+      "addresses": [
+        {
+          "address": "420 BRISTOL AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "2120 WILCOX RD",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "1719 SIERRA LN",
+          "owner": "tinaaa2024"
+        },
+        {
+          "address": "2102 PLYMOUTH RD",
+          "owner": "vegas2015"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "120 E CLEVELAND ST",
+          "owner": "mickisback"
+        },
+        {
+          "address": "4304 MANCHESTER AVE",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "2217 CRAFTON WAY",
+          "owner": "snitram_esoj"
+        },
+        {
+          "address": "4228 NEWTON RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4437 DENBY LN",
+          "owner": "jedismo"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Uppany & Co. Edition",
+      "addresses": [
+        {
+          "address": "1226 N STOCKTON ST",
+          "owner": "l03k5"
+        },
+        {
+          "address": "1229 N BAKER ST",
+          "owner": "l03k5"
+        },
+        {
+          "address": "1229 N BAKER ST",
+          "owner": "l03k5"
+        },
+        {
+          "address": "4304 MANCHESTER AVE",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "4304 MANCHESTER AVE",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "120 E CLEVELAND ST",
+          "owner": "mickisback"
+        },
+        {
+          "address": "1929 W ROSE ST",
+          "owner": "atkeno"
+        },
+        {
+          "address": "4304 MANCHESTER AVE",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "2606 BELVEDERE AVE",
+          "owner": "usernametbd"
+        },
+        {
+          "address": "4304 MANCHESTER AVE",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition building",
+      "addresses": [
+        {
+          "address": "1629 W REGAL ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "1722 W REGAL ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "3059 WATERLOO RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3310 DUTART CT",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3611 STEVENSON AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3809 BONNIE LN",
+          "owner": "tazzerella"
+        },
+        {
+          "address": "670 BRISTOL AVE",
+          "owner": "vlyadsssss"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique",
+      "addresses": [
+        {
+          "address": "1229 N BAKER ST",
+          "owner": "l03k5"
+        },
+        {
+          "address": "1722 W REGAL ST",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "3059 WATERLOO RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3362 COVE CI",
+          "owner": "scientist"
+        },
+        {
+          "address": "3611 STEVENSON AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Farmer Supply Editions",
+      "addresses": [
+        {
+          "address": "4304 MANCHESTER AVE",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "4304 MANCHESTER AVE",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition building",
+      "addresses": [
+        {
+          "address": "3174 E MCALLEN RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3600 E CALAVERAS AV",
+          "owner": "hilfe"
+        },
+        {
+          "address": "3611 STEVENSON AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4304 MANCHESTER AVE",
+          "owner": "mickisback"
+        },
+        {
+          "address": "4437 DENBY LN",
+          "owner": "jedismo"
+        },
+        {
+          "address": "670 BRISTOL AVE",
+          "owner": "vlyadsssss"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Uppie Outfitters Edition",
+      "addresses": [
+        {
+          "address": "4304 MANCHESTER AVE",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
+      "addresses": [
+        {
+          "address": "4304 MANCHESTER AVE",
+          "owner": "mickisback"
+        }
+      ]
+    },
+    {
+      "name": "Martial Arts Dojo",
+      "addresses": [
+        {
+          "address": "2118 N WILCOX RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "2540 PACIFIC AVE",
+          "owner": "jamespyatt02"
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "2110 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "2146 N YOSEMITE ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "2181 PICCARDO CIR",
+          "owner": "tazzerella"
+        },
+        {
+          "address": "2635 W FREMONT ST",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "Mile’s Popcorn",
+      "addresses": [
+        {
+          "address": "1151 S COUNTRY CLUB BLVD",
+          "owner": "jrami1"
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "2181 PICCARDO CIR",
+          "owner": "tazzerella"
+        },
+        {
+          "address": "3059 WATERLOO RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Motel",
+      "addresses": [
+        {
+          "address": "1916 N BROADWAY AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "603 SAN JUAN AVE",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Mother Putters",
+      "addresses": [
+        {
+          "address": "3224 N CHERRYLAND AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "2181 PICCARDO CIR",
+          "owner": "tazzerella"
+        },
+        {
+          "address": "2327 MANCHESTER AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "3032 WATERLOO RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Musical Instrument Store",
+      "addresses": [
+        {
+          "address": "4736 GARIBALDI AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "1069 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "1431 W MENDOCINO AVE",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "2020 LUCERNE AVE",
+          "owner": "hamechiz"
+        },
+        {
+          "address": "2143 N YOSEMITE ST",
+          "owner": "darknew2"
+        },
+        {
+          "address": "317 E BIANCHI RD",
+          "owner": "mokah"
+        },
+        {
+          "address": "492 BRISTOL AVE",
+          "owner": "neloangelo21"
+        },
+        {
+          "address": "718 W ROSE ST",
+          "owner": "l03k5"
+        }
+      ]
+    },
+    {
+      "name": "Natural History Museum",
+      "addresses": [
+        {
+          "address": "3600 E CALAVERAS AV",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Market",
+      "addresses": [
+        {
+          "address": "4708 GARIBALDI AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "1889 W ROSE ST",
+          "owner": "life369"
+        },
+        {
+          "address": "2335 W FREMONT ST",
+          "owner": "mickisback"
+        },
+        {
+          "address": "3625 STEVENSON AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Headquarters",
+      "addresses": [
+        {
+          "address": "3330 N AD ART RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "84 W NOBLE ST",
+          "owner": "apple1171"
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "1174 BRISTOL AVE",
+          "owner": "mokah"
+        },
+        {
+          "address": "3174 E MCALLEN RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Off the Wall Skate Park",
+      "addresses": [
+        {
+          "address": "2118 N WILCOX RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Oil Change center",
+      "addresses": [
+        {
+          "address": "1062 OXFORD WAY",
+          "owner": "mokah"
+        },
+        {
+          "address": "3030 WATERLOO RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Old Asylum",
+      "addresses": [
+        {
+          "address": "3278 E MCALLEN RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Optometrist",
+      "addresses": [
+        {
+          "address": "1069 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "1945 DEL RIO DR",
+          "owner": "suasplt"
+        }
+      ]
+    },
+    {
+      "name": "Paintball Upland",
+      "addresses": [
+        {
+          "address": "2118 N WILCOX RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "2312 PACIFIC AVE",
+          "owner": "jamespyatt02"
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "4022 ALVARADO AVE",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "2128 N ARGONAUT ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "3266 E MCALLEN RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4138 CROWN AVE",
+          "owner": "sana33426"
+        }
+      ]
+    },
+    {
+      "name": "Physical Therapy Clinic",
+      "addresses": [
+        {
+          "address": "1054 ELMWOOD AVE",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "714 SPIROU ST",
+          "owner": "dhandesh123"
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "1916 N BROADWAY AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "2364 ETCHEVERRY DR",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Planetarium",
+      "addresses": [
+        {
+          "address": "3290 N AD ART RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Police Detention center",
+      "addresses": [
+        {
+          "address": "1621 ARGONNE DR",
+          "owner": "life369"
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "3606 MICHIGAN AVE",
+          "owner": "lightningleg"
+        },
+        {
+          "address": "4145 CALLOWAY CT",
+          "owner": "lightningleg"
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "2244 ROSEMARIE LN",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "2607 MANCHESTER AVE",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "1123 E COLLEGE AVE",
+          "owner": "harrych"
+        },
+        {
+          "address": "3611 STEVENSON AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "411 N REGENT ST",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "2203 CHEROKEE RD",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "2510 MANCHESTER AVE",
+          "owner": "albert33"
+        }
+      ]
+    },
+    {
+      "name": "Public Pool",
+      "addresses": [
+        {
+          "address": "3330 N AD ART RD",
+          "owner": "hilfe"
+        },
+        {
+          "address": "39 GATEWAY CT",
+          "owner": "mmleng11"
+        },
+        {
+          "address": "611 SAN JUAN AVE",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "QuickRinse Self-Serve Carwash",
+      "addresses": [
+        {
+          "address": "2504 WATERLOO RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "4736 GARIBALDI AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Ramen Restaurant",
+      "addresses": [
+        {
+          "address": "1076 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Regal Roots Salon",
+      "addresses": [
+        {
+          "address": "2979 COUNTRY CLUB BLVD",
+          "owner": "saikishan"
+        }
+      ]
+    },
+    {
+      "name": "Royal Nutcracker Shop",
+      "addresses": [
+        {
+          "address": "530 W ACACIA ST",
+          "owner": "7211tom"
+        }
+      ]
+    },
+    {
+      "name": "Salem Shawarma Kiosk",
+      "addresses": [
+        {
+          "address": "2230 NISPEROS ST",
+          "owner": "tinaaa2024"
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "1747 LA JOLLA DR",
+          "owner": "icecreamman3"
+        },
+        {
+          "address": "4761 CAYMAN CT",
+          "owner": "k0ts3v"
+        },
+        {
+          "address": "565 E ATLEE ST",
+          "owner": "dhandesh123"
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "1225 E COLLEGE AVE",
+          "owner": "richfarshid"
+        },
+        {
+          "address": "1615 E ALPINE AVE",
+          "owner": "harrych"
+        },
+        {
+          "address": "4146 CHEROKEE RD",
+          "owner": "durfduivel"
+        },
+        {
+          "address": "492 BRISTOL AVE",
+          "owner": "neloangelo21"
+        },
+        {
+          "address": "5084 WEST LN",
+          "owner": "saikishan"
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "11 W ARCADE ST",
+          "owner": "wainy30"
+        },
+        {
+          "address": "1764 W ROSE ST",
+          "owner": "life369"
+        },
+        {
+          "address": "2345 HAYDEN BROOK DR",
+          "owner": "mokah"
+        },
+        {
+          "address": "465 BRISTOL AVE",
+          "owner": "jamespyatt02"
+        },
+        {
+          "address": "4708 GARIBALDI AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "2323 CHAMBERLAIN ST",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Sports Courts",
+      "addresses": [
+        {
+          "address": "2907 WATERLOO RD",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "Starlite Precinct",
+      "addresses": [
+        {
+          "address": "243 E STADIUM DR",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "2160 N WILSON WAY",
+          "owner": "subsunksales"
+        },
+        {
+          "address": "2211 N WILSON WAY",
+          "owner": "kicza"
+        },
+        {
+          "address": "2448 N FILBERT ST",
+          "owner": "mokah"
+        },
+        {
+          "address": "2802 COUNTRY CLUB BLVD",
+          "owner": "gemfever"
+        },
+        {
+          "address": "3215 PACIFIC AVE",
+          "owner": "hilfe"
+        },
+        {
+          "address": "4902 JOSEPH LEON LN",
+          "owner": "cryptorooky"
+        },
+        {
+          "address": "622 BUENA VISTA AVE",
+          "owner": "patricklwd"
+        },
+        {
+          "address": "939 E BIANCHI RD",
+          "owner": "giljack"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "1563 ROSEMARIE LN",
+          "owner": "patricklwd"
+        }
+      ]
+    },
+    {
+      "name": "SynthTag Laser Tag",
+      "addresses": [
+        {
+          "address": "2365 E ALPINE AVE",
+          "owner": "scientist"
+        }
+      ]
+    },
+    {
+      "name": "Taco Stand",
+      "addresses": [
+        {
+          "address": "2353 PACIFIC AVE",
+          "owner": "apple1171"
+        }
+      ]
+    },
+    {
+      "name": "Tandoor House",
+      "addresses": [
+        {
+          "address": "420 S TUXEDO AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "3600 E CALAVERAS AV",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Oven Bakery",
+      "addresses": [
+        {
+          "address": "203 E SONOMA AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "The Burger Stop",
+      "addresses": [
+        {
+          "address": "442 E FARGO ST",
+          "owner": "saikishan"
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Escape",
+      "addresses": [
+        {
+          "address": "1861 CHRISTINA AVE",
+          "owner": "neloangelo21"
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Empanada Kiosk",
+      "addresses": [
+        {
+          "address": "2102 PLYMOUTH RD",
+          "owner": "vegas2015"
+        },
+        {
+          "address": "718 W ROSE ST",
+          "owner": "l03k5"
+        }
+      ]
+    },
+    {
+      "name": "The Crooked Cod",
+      "addresses": [
+        {
+          "address": "1151 S COUNTRY CLUB BLVD",
+          "owner": "jrami1"
+        }
+      ]
+    },
+    {
+      "name": "The Curious Cauldron",
+      "addresses": [
+        {
+          "address": "3611 STEVENSON AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "The Flickering Wick",
+      "addresses": [
+        {
+          "address": "3611 STEVENSON AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "The Harvest Oven",
+      "addresses": [
+        {
+          "address": "3611 STEVENSON AVE",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "1605 PRINCETON AVE",
+          "owner": "saikishan"
+        },
+        {
+          "address": "2312 LUCERNE AVE",
+          "owner": "hkgxqwr51sqo"
+        },
+        {
+          "address": "492 BRISTOL AVE",
+          "owner": "neloangelo21"
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "2353 PACIFIC AVE",
+          "owner": "apple1171"
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "2142 ORWOOD ST",
+          "owner": "saikishan"
+        },
+        {
+          "address": "670 BRISTOL AVE",
+          "owner": "vlyadsssss"
+        }
+      ]
+    },
+    {
+      "name": "The Tipsy Teapot Cafe",
+      "addresses": [
+        {
+          "address": "1855 E BIANCHI RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "The Totally Official Cup Flag Stand",
+      "addresses": [
+        {
+          "address": "492 BRISTOL AVE",
+          "owner": "neloangelo21"
+        }
+      ]
+    },
+    {
+      "name": "Thee Olde Spaghetti Factory",
+      "addresses": [
+        {
+          "address": "4208 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "1151 S COUNTRY CLUB BLVD",
+          "owner": "jrami1"
+        },
+        {
+          "address": "492 BRISTOL AVE",
+          "owner": "neloangelo21"
+        }
+      ]
+    },
+    {
+      "name": "Toy Store",
+      "addresses": [
+        {
+          "address": "1090 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        },
+        {
+          "address": "2342 N FUNSTON AVE",
+          "owner": "3dwonder"
+        }
+      ]
+    },
+    {
+      "name": "Try Harder Gym",
+      "addresses": [
+        {
+          "address": "2216 N CALIFORNIA ST",
+          "owner": "ko_ninja"
+        }
+      ]
+    },
+    {
+      "name": "UPhone Store",
+      "addresses": [
+        {
+          "address": "1041 N COUNTRY CLUB BLVD",
+          "owner": "mokah"
+        }
+      ]
+    },
+    {
+      "name": "Upland Axes",
+      "addresses": [
+        {
+          "address": "718 W ROSE ST",
+          "owner": "l03k5"
+        }
+      ]
+    },
+    {
+      "name": "Uppie Research Lab",
+      "addresses": [
+        {
+          "address": "1348 W OAK ST",
+          "owner": "7211tom"
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "2705 COUNTRY CLUB BLVD",
+          "owner": "vegas2015"
+        },
+        {
+          "address": "4132 NEWTON RD",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Welcome Point Travel Center",
+      "addresses": [
+        {
+          "address": "2701 COUNTRY CLUB BL",
+          "owner": "crypto78"
+        }
+      ]
+    },
+    {
+      "name": "ÜPKEA",
+      "addresses": [
+        {
+          "address": "4332 N CHERRYLAND AVE",
+          "owner": "hilfe"
+        }
+      ]
+    }
+  ]
+}
