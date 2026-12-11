@@ -1,0 +1,42 @@
+name: Sync Stockton exact addresses
+
+on:
+  schedule:
+    # Every 6 hours, offset from the daily Steampunk workflow.
+    - cron: '17 1,7,13,19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-stockton
+  cancel-in-progress: false
+
+jobs:
+  stockton:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check Stockton completions
+        run: python3 stockton_sync.py
+      - name: Commit Stockton state and addresses
+        run: |
+          git config user.name "trove-sync-bot"
+          git config user.email "trove-sync-bot@users.noreply.github.com"
+          git add data/stockton
+          git diff --cached --quiet || git commit -m "chore: sync Stockton exact addresses $(date -u +%F)"
+          pushed=0
+          for i in 1 2 3; do
+            if git push; then pushed=1; break; fi
+            git pull --rebase
+          done
+          test "$pushed" = 1
+      - name: Apply Stockton to live site
+        run: python3 stockton_sync.py --trigger-only
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
