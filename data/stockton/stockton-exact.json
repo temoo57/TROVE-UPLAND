@@ -330,6 +330,15 @@
       ]
     },
     {
+      "name": "Burger Pavilion",
+      "addresses": [
+        {
+          "address": "530 W ACACIA ST",
+          "owner": "7211tom"
+        }
+      ]
+    },
+    {
       "name": "Bus Parking",
       "addresses": [
         {
@@ -2271,6 +2280,10 @@
         {
           "address": "1615 E ALPINE AVE",
           "owner": "harrych"
+        },
+        {
+          "address": "2326 W ROSE ST",
+          "owner": "gemfever"
         },
         {
           "address": "4146 CHEROKEE RD",
