@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-11T09:35:30.514387+00:00",
+  "synced_at": "2026-12-12T06:59:16.486573+00:00",
   "published_at": "2026-12-11T08:05:49+00:00",
-  "feed_changed": true,
+  "feed_changed": false,
   "cities_synced": 58,
   "cities_failed": 0,
   "props_in_files": 6258,
@@ -13,8 +13,8 @@
   "build_types": 371,
   "build_cities": 58,
   "types_resolved_this_run": 500,
-  "types_cached_total": 4500,
-  "props_unresolved": 1834,
+  "types_cached_total": 5000,
+  "props_unresolved": 1334,
   "cities": [
     {
       "id": 30,
