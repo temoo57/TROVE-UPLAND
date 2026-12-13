@@ -1,0 +1,2268 @@
+{
+  "id": "santa-clara",
+  "name": "Santa Clara",
+  "buildings": [
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "1185 MARYANN DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "1746 JACKSON ST",
+          "owner": "mrsutnarom"
+        },
+        {
+          "address": "2144 KINGSBURY CIR",
+          "owner": "acierto"
+        },
+        {
+          "address": "2251 NOBILI AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2420 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2705 THE ALAMEDA",
+          "owner": "cbucka"
+        },
+        {
+          "address": "3565 MACGREGOR LN",
+          "owner": "razzledazzl"
+        },
+        {
+          "address": "4990 AVENIDA DE CARMEN",
+          "owner": "nickmcgill"
+        },
+        {
+          "address": "858 BING DR",
+          "owner": "grud09"
+        }
+      ]
+    },
+    {
+      "name": "Art Museum",
+      "addresses": [
+        {
+          "address": "2420 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2503 BORAX DR",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Assisted Living Center",
+      "addresses": [
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "1590 FRANKLIN ST",
+          "owner": "cryptojedi"
+        },
+        {
+          "address": "4403 CHEENEY ST",
+          "owner": "joshuu"
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "300 MARTIN AVE",
+          "owner": "jamieson"
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "1744 JONES AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2279 CROCKER WAY",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2304 GIANERA ST",
+          "owner": "bigjerms"
+        },
+        {
+          "address": "2420 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2705 THE ALAMEDA",
+          "owner": "cbucka"
+        },
+        {
+          "address": "3385 FOWLER AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3469 CABRILLO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "574 ROBIN DR",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1696 BETTY CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "1720 JEFFERY CT",
+          "owner": "saphrith"
+        },
+        {
+          "address": "2834 AUGUSTA CT",
+          "owner": "blackbass"
+        },
+        {
+          "address": "3672 BETH CT",
+          "owner": "tonisan"
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "1337 BLACKFIELD DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "1736 HARRISON ST",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "1930 BRIARWOOD DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "201 BEL AYRE DR",
+          "owner": "ambitman"
+        },
+        {
+          "address": "2236 FORBES AVE",
+          "owner": "trypticrypt"
+        },
+        {
+          "address": "266 CYPRESS AVE",
+          "owner": "iamgodiam"
+        },
+        {
+          "address": "3240 EL SOBRANTE ST",
+          "owner": "ambitman"
+        },
+        {
+          "address": "3450 BELLA VISTA AVE",
+          "owner": "ambitman"
+        },
+        {
+          "address": "65 RODONOVAN DR",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Barn & Nobles",
+      "addresses": [
+        {
+          "address": "2420 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "671 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "1029 WOOD DUCK AVE",
+          "owner": "happyfly2"
+        },
+        {
+          "address": "1043 DI GIULIO AVE",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "1057 LAS PALMAS DR",
+          "owner": "tonisan"
+        },
+        {
+          "address": "1173 INVERNESS AVE",
+          "owner": "turich"
+        },
+        {
+          "address": "197 BEL AYRE DR",
+          "owner": "saphrith"
+        },
+        {
+          "address": "1987 HOMESTEAD RD",
+          "owner": "jbindustries"
+        },
+        {
+          "address": "2069 LARSEN PL",
+          "owner": "scottieboom"
+        },
+        {
+          "address": "2193 HOMESTEAD RD",
+          "owner": "master2911"
+        },
+        {
+          "address": "2372 NOBILI AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3093 CABRILLO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "313 BROKAW RD",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "3509 HOMESTEAD RD",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "3520 TRACY DR",
+          "owner": "mpg83"
+        },
+        {
+          "address": "3554 MAURICIA AVE",
+          "owner": "tonisan"
+        },
+        {
+          "address": "3700 LILLICK DR",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "3700 LILLICK DR",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "635 HAMILTON LN",
+          "owner": "tonisan"
+        },
+        {
+          "address": "665 MALARIN AVE",
+          "owner": "ambitman"
+        },
+        {
+          "address": "708 ORKNEY AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "984 REEVE ST",
+          "owner": "scottieboom"
+        },
+        {
+          "address": "986 WHITE DR",
+          "owner": "mstullis"
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "1481 OLIVER PL",
+          "owner": "acierto"
+        },
+        {
+          "address": "2384 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2420 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3083 CABRILLO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "3156 SAN JUAN AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "986 WOOD DUCK AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "2705 THE ALAMEDA",
+          "owner": "cbucka"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Brewery",
+      "addresses": [
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "1236 BLACKFIELD DR",
+          "owner": "missmarlow"
+        },
+        {
+          "address": "1316 KARMEN CT",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "1481 OLIVER PL",
+          "owner": "acierto"
+        },
+        {
+          "address": "1651 SHORE PL UNIT 1",
+          "owner": "saphrith"
+        },
+        {
+          "address": "1690 HOOD CT",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "1696 BETTY CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "1701 SHORE PL UNIT 2",
+          "owner": "madmac2016"
+        },
+        {
+          "address": "1763 LAINE AVE",
+          "owner": "ambitman"
+        },
+        {
+          "address": "1770 JEFFERY CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "1904 MIRAPLAZA CT APT 19",
+          "owner": "thor015"
+        },
+        {
+          "address": "1904 MORSE ST",
+          "owner": "187ml"
+        },
+        {
+          "address": "2053 ROTH PL",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2158 SAN RAFAEL AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2197 KINGSBURY CIR",
+          "owner": "acierto"
+        },
+        {
+          "address": "2219 3RD ST",
+          "owner": "mcard1"
+        },
+        {
+          "address": "2238 BRAY AVE",
+          "owner": "l_slack"
+        },
+        {
+          "address": "2384 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2402 BOWERS AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2533 BORAX DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2558 ELLIOT CT",
+          "owner": "saphrith"
+        },
+        {
+          "address": "2610 CASTELLO WAY",
+          "owner": "187ml"
+        },
+        {
+          "address": "2630 BOWERS AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2931 ROMA CT",
+          "owner": "thor015"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3050 EL CAMINO REAL",
+          "owner": "kevinluxury"
+        },
+        {
+          "address": "3055 HUMBOLT AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3173 CABRILLO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "3267 SAN JUAN AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3382 WARBURTON AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3390 VICTORIA AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3431 TRACY DR",
+          "owner": "ambitman"
+        },
+        {
+          "address": "3457 SANTA BARBARA AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3494 LONDONDERRY DR",
+          "owner": "madmac2016"
+        },
+        {
+          "address": "3500 FLORA VISTA AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "626 SALBERG AVE",
+          "owner": "scientist"
+        },
+        {
+          "address": "754 JILL AVE",
+          "owner": "tonisan"
+        },
+        {
+          "address": "986 WOOD DUCK AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "3113 CABRILLO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "700 ALDO AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "739 HAMILTON LN",
+          "owner": "wagon_master"
+        }
+      ]
+    },
+    {
+      "name": "Car Rental",
+      "addresses": [
+        {
+          "address": "300 MARTIN AVE",
+          "owner": "jamieson"
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1386 BLOCK DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2120 MONROE ST",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2491 MONROE ST",
+          "owner": "ymime1974"
+        },
+        {
+          "address": "265 TYLER AVE",
+          "owner": "iamgodiam"
+        },
+        {
+          "address": "2705 THE ALAMEDA",
+          "owner": "cbucka"
+        },
+        {
+          "address": "2928 MARIETTA DR",
+          "owner": "ambitman"
+        },
+        {
+          "address": "3445 CABRILLO AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3517 MACHADO AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3746 PINEWOOD PL",
+          "owner": "saphrith"
+        },
+        {
+          "address": "4708 GILLMOR ST",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "589 LOS PADRES BLVD",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "647 FALLON AVE",
+          "owner": "ambitman"
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "1700 HALFORD AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "5390 GREAT AMERICA PKWY",
+          "owner": "joe528"
+        }
+      ]
+    },
+    {
+      "name": "Cobweb & Co Antiques",
+      "addresses": [
+        {
+          "address": "2422 BOWERS AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "1977 MONROE ST",
+          "owner": "thor015"
+        },
+        {
+          "address": "201 BEL AYRE DR",
+          "owner": "ambitman"
+        },
+        {
+          "address": "2068 WARBURTON AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "2420 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2705 THE ALAMEDA",
+          "owner": "cbucka"
+        },
+        {
+          "address": "3083 CABRILLO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "671 ALDO AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "705 REED ST",
+          "owner": "travkl"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1042 LEWIS ST",
+          "owner": "dentist"
+        },
+        {
+          "address": "1502 POMEROY AVE",
+          "owner": "happyfly2"
+        },
+        {
+          "address": "1821 LAINE AVE",
+          "owner": "guima"
+        },
+        {
+          "address": "1865 BENTON ST",
+          "owner": "doolittle7"
+        },
+        {
+          "address": "1867 GRAHAM LN",
+          "owner": "turich"
+        },
+        {
+          "address": "1961 BRIARWOOD DR",
+          "owner": "1darkwater"
+        },
+        {
+          "address": "1971 HOMESTEAD RD",
+          "owner": "jbindustries"
+        },
+        {
+          "address": "2165 LAUREL DR",
+          "owner": "choppede"
+        },
+        {
+          "address": "2215 VENTURA PL",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "2215 VENTURA PL",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "2221 ESPERANCA AVE",
+          "owner": "mpg83"
+        },
+        {
+          "address": "2270 DE PAUL PL",
+          "owner": "thor015"
+        },
+        {
+          "address": "2350 HARRISON ST",
+          "owner": "nickmcgill"
+        },
+        {
+          "address": "3360 TRACY DR",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "3509 HOMESTEAD RD",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "3509 HOMESTEAD RD",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "3509 HOMESTEAD RD",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "4656 SNEAD DR",
+          "owner": "scottieboom"
+        },
+        {
+          "address": "583 FRANKLIN ST",
+          "owner": "yk2012"
+        },
+        {
+          "address": "646 FLANNERY ST",
+          "owner": "superstunter"
+        },
+        {
+          "address": "677 FLANNERY ST",
+          "owner": "sunrise"
+        },
+        {
+          "address": "762 POMEROY AVE",
+          "owner": "tonisan"
+        },
+        {
+          "address": "991 ELIZABETH DR",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Cornerstone Barbershop",
+      "addresses": [
+        {
+          "address": "694 CLARA VISTA AVE",
+          "owner": "poortycoon"
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "3382 WARBURTON AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "574 ROBIN DR",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "2195 SAN RAFAEL AVE",
+          "owner": "poortycoon"
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "1043 DI GIULIO AVE",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "1378 LAS PALMAS DR",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "1935 DE LA PENA AVE",
+          "owner": "jbindustries"
+        },
+        {
+          "address": "2035 WARBURTON AVE",
+          "owner": "scottieboom"
+        },
+        {
+          "address": "2174 WARBURTON AVE",
+          "owner": "scottieboom"
+        },
+        {
+          "address": "2308 SAWYER CT",
+          "owner": "tonisan"
+        },
+        {
+          "address": "2330 RAGGIO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "2527 PILOT KNOB DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "313 BROKAW RD",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "3411 FLORA VISTA AVE",
+          "owner": "happyfly2"
+        },
+        {
+          "address": "3509 HOMESTEAD RD",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "3700 LILLICK DR",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "3700 LILLICK DR",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "990 WOOD DUCK AVE",
+          "owner": "poortycoon"
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "1301 WASHINGTON ST",
+          "owner": "dentist"
+        },
+        {
+          "address": "3280 CABRILLO AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "2415 PACIFIC DR",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "2308 SAWYER CT",
+          "owner": "tonisan"
+        },
+        {
+          "address": "3398 VICTORIA AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop",
+      "addresses": [
+        {
+          "address": "2415 PACIFIC DR",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant",
+      "addresses": [
+        {
+          "address": "1570 CABRILLO AVE",
+          "owner": "tonisan"
+        },
+        {
+          "address": "3463 FOWLER AVE",
+          "owner": "thor015"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique",
+      "addresses": [
+        {
+          "address": "2308 SAWYER CT",
+          "owner": "tonisan"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store",
+      "addresses": [
+        {
+          "address": "2308 SAWYER CT",
+          "owner": "tonisan"
+        },
+        {
+          "address": "2705 THE ALAMEDA",
+          "owner": "cbucka"
+        },
+        {
+          "address": "3398 VICTORIA AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy",
+      "addresses": [
+        {
+          "address": "1236 BLACKFIELD DR",
+          "owner": "missmarlow"
+        },
+        {
+          "address": "197 BEL AYRE DR",
+          "owner": "saphrith"
+        },
+        {
+          "address": "2384 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3014 CAMERON WAY",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3398 VICTORIA AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "564 ALVISO ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "986 WOOD DUCK AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "3434 NOTRE DAME DR",
+          "owner": "tonisan"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Yeehaw Outfitters Edition",
+      "addresses": [
+        {
+          "address": "3672 BETH CT",
+          "owner": "tonisan"
+        }
+      ]
+    },
+    {
+      "name": "El Plate-o Grande",
+      "addresses": [
+        {
+          "address": "1895 BENTON ST",
+          "owner": "turich"
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "1998 RUSSELL AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2384 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "3825 EASTWOOD CIR",
+          "owner": "saphrith"
+        },
+        {
+          "address": "592 SARATOGA AVE",
+          "owner": "poortycoon"
+        }
+      ]
+    },
+    {
+      "name": "Euro Hot Dog Kiosk",
+      "addresses": [
+        {
+          "address": "1935 MONTEREY CT",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Farmers Market",
+      "addresses": [
+        {
+          "address": "671 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "3536 MONROE ST",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "2047 EL CAPITAN AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "2087 DEL MONTE AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2462 SCANLAN PL",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3550 EL CAMINO REAL",
+          "owner": "bignick"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station Headquarters",
+      "addresses": [
+        {
+          "address": "701 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "2043 ACACIA CT",
+          "owner": "l_slack"
+        },
+        {
+          "address": "291 CALVERT DR",
+          "owner": "bouldermagic"
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "986 WOOD DUCK AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "2190 BRAY AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "2217 SANTA CRUZ AVE",
+          "owner": "madmac2016"
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "2604 PEBBLE BEACH DR",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "1051 RICHARD AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "2420 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2570 EL CAMINO REAL",
+          "owner": "kevinluxury"
+        }
+      ]
+    },
+    {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "701 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "3123 CABRILLO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "700 ALDO AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "991 ELIZABETH DR",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1185 LOS PADRES BLVD",
+          "owner": "madmac2016"
+        },
+        {
+          "address": "1906 WORTHINGTON CIR",
+          "owner": "bleurain"
+        },
+        {
+          "address": "2061 ROCKHURST CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2277 LOS PADRES BLVD",
+          "owner": "saphrith"
+        },
+        {
+          "address": "2625 MEADOWBROOK DR",
+          "owner": "tonisan"
+        },
+        {
+          "address": "3066 VIA SIENA PL",
+          "owner": "tonisan"
+        },
+        {
+          "address": "3672 BETH CT",
+          "owner": "tonisan"
+        },
+        {
+          "address": "643 BUCHER AVE",
+          "owner": "tonisan"
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "1961 HASTINGS CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2858 BARKLEY AVE",
+          "owner": "olviedo"
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "2383 PACIFIC DR",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "2239 CROCKER WAY",
+          "owner": "thor015"
+        },
+        {
+          "address": "3029 AGATE DR",
+          "owner": "mellemel1004"
+        },
+        {
+          "address": "3118 VIA SIENA PL",
+          "owner": "thor015"
+        },
+        {
+          "address": "3484 WARBURTON AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "985 CAMINO DR",
+          "owner": "mellemel1004"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "417 LUTHER DR",
+          "owner": "saphrith"
+        },
+        {
+          "address": "472 N WINCHESTER BLVD APT 2",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "809 BOND PL",
+          "owner": "thor015"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1200 BLACKFIELD DR",
+          "owner": "scottieboom"
+        },
+        {
+          "address": "1632 SANTA CLARA ST",
+          "owner": "fakhrizk"
+        },
+        {
+          "address": "2118 VALENCIA PL",
+          "owner": "ambitman"
+        },
+        {
+          "address": "4658 WILCOX AVE",
+          "owner": "scottieboom"
+        },
+        {
+          "address": "671 ALDO AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "891 SUNLITE DR",
+          "owner": "poortycoon"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "2075 MADAN LN",
+          "owner": "gitterdude"
+        },
+        {
+          "address": "2213 LENOX PL",
+          "owner": "thor015"
+        },
+        {
+          "address": "2239 CROCKER WAY",
+          "owner": "thor015"
+        },
+        {
+          "address": "3118 VIA SIENA PL",
+          "owner": "thor015"
+        },
+        {
+          "address": "583 FRANKLIN ST",
+          "owner": "yk2012"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "2075 MADAN LN",
+          "owner": "gitterdude"
+        },
+        {
+          "address": "561 FRANKLIN ST",
+          "owner": "gitterdude"
+        },
+        {
+          "address": "65 RODONOVAN DR",
+          "owner": "saphrith"
+        },
+        {
+          "address": "765 LOCUST ST",
+          "owner": "madmac2016"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "1464 LEXINGTON ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "1708 JACKSON ST",
+          "owner": "ambitman"
+        },
+        {
+          "address": "2257 ROSITA AVE",
+          "owner": "ambitman"
+        },
+        {
+          "address": "3700 LILLICK DR",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "3746 PINEWOOD PL",
+          "owner": "saphrith"
+        },
+        {
+          "address": "705 REED ST",
+          "owner": "travkl"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "1555 HOMESTEAD RD",
+          "owner": "cryptojedi"
+        },
+        {
+          "address": "2880 MARK AVE",
+          "owner": "hamechiz"
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "1043 DI GIULIO AVE",
+          "owner": "superdesign1"
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "2169 BENTON ST",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "3385 FOWLER AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "2383 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2384 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2415 PACIFIC DR",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Live Theater",
+      "addresses": [
+        {
+          "address": "671 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "3423 FOWLER AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "5390 GREAT AMERICA PKWY",
+          "owner": "joe528"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "3517 MACHADO AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "2053 ROTH PL",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3409 CREIGHTON PL",
+          "owner": "blanchskee"
+        },
+        {
+          "address": "3500 FLORA VISTA AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3750 BASSETT ST",
+          "owner": "jamieson"
+        },
+        {
+          "address": "643 BUCHER AVE",
+          "owner": "tonisan"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "2823 CABRILLO AVE",
+          "owner": "tonisan"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "2071 LITCHFIELD PL",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition building",
+      "addresses": [
+        {
+          "address": "1771 MAIN ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "1771 MAIN ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "1961 HASTINGS CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2061 ROCKHURST CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2372 NOBILI AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2384 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2420 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3280 CABRILLO AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3500 FLORA VISTA AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "417 LUTHER DR",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique",
+      "addresses": [
+        {
+          "address": "2053 ROTH PL",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2384 PACIFIC DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3536 MONROE ST",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition building",
+      "addresses": [
+        {
+          "address": "1770 JEFFERY CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2010 COOLIDGE DR",
+          "owner": "madmac2016"
+        },
+        {
+          "address": "2973 MILLAR AVE",
+          "owner": "madmac2016"
+        },
+        {
+          "address": "5251 STEVENS CREEK BLVD",
+          "owner": "delboy"
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "1145 JACKSON ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "2279 CROCKER WAY",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3103 CABRILLO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "3746 PINEWOOD PL",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "3568 AGATE DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "701 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Moonbeam Diner",
+      "addresses": [
+        {
+          "address": "1961 SANTA ROSA CT",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "1200 FRANKLIN MALL",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "2705 THE ALAMEDA",
+          "owner": "cbucka"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3500 FLORA VISTA AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3798 FLORA VISTA AVE",
+          "owner": "utokendealer"
+        }
+      ]
+    },
+    {
+      "name": "Musical Instrument Store",
+      "addresses": [
+        {
+          "address": "561 FRANKLIN ST",
+          "owner": "gitterdude"
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "906 BAIRD AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Natural History Museum",
+      "addresses": [
+        {
+          "address": "1700 HALFORD AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "3484 WARBURTON AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "1970 FRANCIS AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "2071 LITCHFIELD PL",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2420 PACIFIC DR",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "3484 WARBURTON AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Nomi Sushi Bar",
+      "addresses": [
+        {
+          "address": "2629 CASTELLO WAY",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
+          "address": "700 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "3585 AGATE DR",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Oil Change center",
+      "addresses": [
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Optometrist",
+      "addresses": [
+        {
+          "address": "2823 CABRILLO AVE",
+          "owner": "tonisan"
+        },
+        {
+          "address": "3280 CABRILLO AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "197 BEL AYRE DR",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Performing Arts Center",
+      "addresses": [
+        {
+          "address": "3536 MONROE ST",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "3014 CAMERON WAY",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Physical Therapy Clinic",
+      "addresses": [
+        {
+          "address": "2160 FORDHAM DR",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "1043 DI GIULIO AVE",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "5390 GREAT AMERICA PKWY",
+          "owner": "joe528"
+        },
+        {
+          "address": "587 BANCROFT ST",
+          "owner": "blackbass"
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "1935 MONTEREY CT",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "2777 EL CAMINO REAL",
+          "owner": "maikn1"
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "2231 CABRILLO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "934 QUINCE AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "2155 SAN RAFAEL AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "2470 MONROE ST",
+          "owner": "madmac2016"
+        },
+        {
+          "address": "3156 SAN JUAN AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "671 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "1176 LINCOLN ST",
+          "owner": "dentist"
+        },
+        {
+          "address": "1510 HARRISON ST",
+          "owner": "dentist"
+        },
+        {
+          "address": "1904 MORSE ST",
+          "owner": "187ml"
+        },
+        {
+          "address": "2068 WARBURTON AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "2092 ROCKHURST CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "215 BRET HARTE CT",
+          "owner": "saphrith"
+        },
+        {
+          "address": "2870 MARK AVE",
+          "owner": "tonisan"
+        },
+        {
+          "address": "3133 CABRILLO AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "365 SARATOGA AVE",
+          "owner": "bernie1988"
+        },
+        {
+          "address": "373 JEFFERSON ST",
+          "owner": "lilli_field"
+        },
+        {
+          "address": "805 BELLOMY ST",
+          "owner": "dentist"
+        }
+      ]
+    },
+    {
+      "name": "Ramen Restaurant",
+      "addresses": [
+        {
+          "address": "373 JEFFERSON ST",
+          "owner": "lilli_field"
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "2133 SANTA CRUZ AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "2306 AMETHYST DR",
+          "owner": "tonisan"
+        },
+        {
+          "address": "2625 MEADOWBROOK DR",
+          "owner": "tonisan"
+        },
+        {
+          "address": "658 HUDSON DR",
+          "owner": "tonisan"
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "1775 HILLEBRANT PL",
+          "owner": "thor015"
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "1125 MEMOREX DR",
+          "owner": "snowone"
+        },
+        {
+          "address": "3267 SAN JUAN AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3267 SAN JUAN AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "3641 WARBLER AVE",
+          "owner": "poortycoon"
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "1043 DI GIULIO AVE",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "1840 CHESTNUT ST",
+          "owner": "scottieboom"
+        },
+        {
+          "address": "1840 NELSON DR",
+          "owner": "scottieboom"
+        },
+        {
+          "address": "1950 SANTA ROSA CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2051 MISSION COLLEGE BLVD",
+          "owner": "sorpha"
+        },
+        {
+          "address": "3414 LAGUNA CT",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "3554 MAURICIA AVE",
+          "owner": "tonisan"
+        },
+        {
+          "address": "3830 DE LA CRUZ BLVD",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "580 BELLWOOD DR",
+          "owner": "scottieboom"
+        },
+        {
+          "address": "964 LOS PADRES BLVD",
+          "owner": "turich"
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "3445 CABRILLO AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Starlite Precinct",
+      "addresses": [
+        {
+          "address": "3480 GRANADA AVE",
+          "owner": "bignick"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "2940 BOWERS AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Swiggly Soda Shop",
+      "addresses": [
+        {
+          "address": "671 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "The Curious Cauldron",
+      "addresses": [
+        {
+          "address": "2422 BOWERS AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "The Flickering Wick",
+      "addresses": [
+        {
+          "address": "2422 BOWERS AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "The Grimwood Hotel",
+      "addresses": [
+        {
+          "address": "2422 BOWERS AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "The Rocket Cup Cafe",
+      "addresses": [
+        {
+          "address": "3384 FOWLER AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "313 BROKAW RD",
+          "owner": "superdesign1"
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "1043 DI GIULIO AVE",
+          "owner": "superdesign1"
+        },
+        {
+          "address": "2133 MONROE ST",
+          "owner": "amuserix"
+        },
+        {
+          "address": "2438 NOBILI AVE",
+          "owner": "thor015"
+        },
+        {
+          "address": "3424 DE LA CRUZ BLVD",
+          "owner": "aanuubeing"
+        },
+        {
+          "address": "3455 KENYON DR",
+          "owner": "thor015"
+        }
+      ]
+    },
+    {
+      "name": "The Tipsy Teapot Cafe",
+      "addresses": [
+        {
+          "address": "2422 BOWERS AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "2549 AMETHYST DR",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "The Upland Needle",
+      "addresses": [
+        {
+          "address": "2061 ROCKHURST CT",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "700 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "The Victory Gym",
+      "addresses": [
+        {
+          "address": "1770 JEFFERY CT",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "3424 DE LA CRUZ BLVD",
+          "owner": "aanuubeing"
+        },
+        {
+          "address": "671 ALDO AVE",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "Toy Store",
+      "addresses": [
+        {
+          "address": "2195 SAN RAFAEL AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "3055 HUMBOLT AVE",
+          "owner": "saphrith"
+        },
+        {
+          "address": "3441 BELLA VISTA AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "UPhone Store",
+      "addresses": [
+        {
+          "address": "2840 PRUNERIDGE AVE",
+          "owner": "robbm"
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "2065 WARBURTON AVE",
+          "owner": "poortycoon"
+        },
+        {
+          "address": "2436 KAREN DR",
+          "owner": "ryrari1"
+        }
+      ]
+    },
+    {
+      "name": "Wheel Alignment center",
+      "addresses": [
+        {
+          "address": "3433 WHEELING DR",
+          "owner": "dizzydski"
+        }
+      ]
+    }
+  ]
+}

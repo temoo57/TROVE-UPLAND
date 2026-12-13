@@ -1,0 +1,4870 @@
+{
+  "id": "vancouver",
+  "name": "Vancouver",
+  "buildings": [
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "1657 HOWE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "1059 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1100 LAMEY'S MILL ROAD",
+          "owner": null
+        },
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1180 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1231 WOODLAND DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "15 E 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "1783 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "1975 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "471 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "657 W 7TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "111 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1134 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "1210 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "1311 CONTINENTAL ST",
+          "owner": null
+        },
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "1325 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1355 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "15 E 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "1508 MARINER WALK",
+          "owner": null
+        },
+        {
+          "address": "1598 E 26TH AV",
+          "owner": null
+        },
+        {
+          "address": "1657 NANAIMO ST",
+          "owner": null
+        },
+        {
+          "address": "1722 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1975 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "2202 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "2211 WALL ST",
+          "owner": null
+        },
+        {
+          "address": "2276 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2305 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2310 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2314 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2317 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2343 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2360 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2636 PRINCE ALBERT ST",
+          "owner": null
+        },
+        {
+          "address": "306 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "3310 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "347 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "3566 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "3660 CAMERON AV",
+          "owner": null
+        },
+        {
+          "address": "415 W 5TH AV",
+          "owner": null
+        },
+        {
+          "address": "550 BEATTY ST",
+          "owner": null
+        },
+        {
+          "address": "595 HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "6 POWELL ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "750 E 37TH AV",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "798 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "830 JACKSON AV",
+          "owner": null
+        },
+        {
+          "address": "832 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "930 HOMER ST, VANCOUVER,",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "5088 VICTORIA DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Atomic Auto Service",
+      "addresses": [
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Avocado Tree",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1167 FORGE WALK",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "1784 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "1016 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "1050 W PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "2495 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "2657 YORK AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1148 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "2381 E HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "572 BEATTY ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "888 W 13TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "1981 MACDONALD ST",
+          "owner": null
+        },
+        {
+          "address": "848 SEYMOUR ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "2904 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "44 W 2ND AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Barn & Nobles",
+      "addresses": [
+        {
+          "address": "2200 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "795 POWELL ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Begonia Rex",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1210 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "15 E 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "1502 SALSBURY DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1951 GLEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "2295 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "4556 HARRIET ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Birch Tree",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "1783 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "1962 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "525 WHEELHOUSE SQUARE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bird Of Paradise",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1448 COMMERCIAL DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1725 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1783 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "208 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "2320 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "addresses": [
+        {
+          "address": "1128 IRONWORK PASSAGE",
+          "owner": null
+        },
+        {
+          "address": "1177 FORGE WALK",
+          "owner": null
+        },
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1450 VENABLES ST",
+          "owner": null
+        },
+        {
+          "address": "1725 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "206 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "2251 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2305 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2310 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2316 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2325 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2343 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2360 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2398 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "471 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "1 WATER ST",
+          "owner": null
+        },
+        {
+          "address": "1065 HORNBY ST",
+          "owner": null
+        },
+        {
+          "address": "1635 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "1656 W 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "177 ROBSON ST",
+          "owner": null
+        },
+        {
+          "address": "1867 POWELL ST",
+          "owner": null
+        },
+        {
+          "address": "2006 VENABLES ST",
+          "owner": null
+        },
+        {
+          "address": "2306 E 5TH AV",
+          "owner": null
+        },
+        {
+          "address": "2414 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "2833 FRASER ST",
+          "owner": null
+        },
+        {
+          "address": "3515B W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "475 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "680 INDUSTRIAL AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "1725 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "2710 YUKON ST",
+          "owner": null
+        },
+        {
+          "address": "3045 W 7TH AV",
+          "owner": null
+        },
+        {
+          "address": "681 GLEN DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bougainvillea",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "2343 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2632 HEMLOCK ST",
+          "owner": null
+        },
+        {
+          "address": "525 WHEELHOUSE SQUARE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "2398 E 1ST AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1134 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1470 VENABLES ST",
+          "owner": null
+        },
+        {
+          "address": "15 E 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "160 WALTER HARDWICK AVE",
+          "owner": null
+        },
+        {
+          "address": "1657 NANAIMO ST",
+          "owner": null
+        },
+        {
+          "address": "1725 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1975 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "2305 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2310 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2314 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2317 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2320 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2343 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2360 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "595 HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "6 POWELL ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "777A W 7TH AV",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "832 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        },
+        {
+          "address": "900 HEATLEY AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Brewery",
+      "addresses": [
+        {
+          "address": "740 CAMBIE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "1061 HORNBY ST",
+          "owner": null
+        },
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1190 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "1215 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1388 W 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "1496 CARTWRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "15 E 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "1624 GRANT ST",
+          "owner": null
+        },
+        {
+          "address": "1658 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1775 NANAIMO ST",
+          "owner": null
+        },
+        {
+          "address": "1787 E 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "1867 POWELL ST",
+          "owner": null
+        },
+        {
+          "address": "190 ALEXANDER ST",
+          "owner": null
+        },
+        {
+          "address": "1900B MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1962 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "2211 E 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "2231 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "2295 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2305 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2306 E 5TH AV",
+          "owner": null
+        },
+        {
+          "address": "2398 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2530 MANITOBA ST",
+          "owner": null
+        },
+        {
+          "address": "2633 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "2916 MANITOBA ST",
+          "owner": null
+        },
+        {
+          "address": "2928 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "2929 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "2980 MANITOBA ST",
+          "owner": null
+        },
+        {
+          "address": "3046 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "305 ALEXANDER ST",
+          "owner": null
+        },
+        {
+          "address": "3084 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "325 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "347 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "3506 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "3515B W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "415 NELSON ST",
+          "owner": null
+        },
+        {
+          "address": "70 ATHLETES WAY",
+          "owner": null
+        },
+        {
+          "address": "700 W 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "746 W PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "771 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "786 SEYMOUR ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "818 E 18TH AV",
+          "owner": null
+        },
+        {
+          "address": "833 SEYMOUR ST",
+          "owner": null
+        },
+        {
+          "address": "950 MAIN ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "2306 E 5TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Candy shop",
+      "addresses": [
+        {
+          "address": "905 W PENDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "2414 MAIN ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Cinnaboom",
+      "addresses": [
+        {
+          "address": "1722 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1725 DUNBAR ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "112 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "1215 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "2625 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "957 GRANVILLE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "1189 HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "1010 HOWE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "1128 IRONWORK PASSAGE",
+          "owner": null
+        },
+        {
+          "address": "1180 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "1451 HORNBY ST",
+          "owner": null
+        },
+        {
+          "address": "1722 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "2057 CYPRESS ST",
+          "owner": null
+        },
+        {
+          "address": "2200 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "2225 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "2902 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "422 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "611 E 11TH AV",
+          "owner": null
+        },
+        {
+          "address": "795 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "834 GRANVILLE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1021 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1038 CANADA PLACE",
+          "owner": null
+        },
+        {
+          "address": "1040 W 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "1083 HORNBY ST",
+          "owner": null
+        },
+        {
+          "address": "1235 E 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "1725 DUNBAR ST",
+          "owner": null
+        },
+        {
+          "address": "1776 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "2070 ADANAC ST",
+          "owner": null
+        },
+        {
+          "address": "2115 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "2633 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "2983 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "36 WATER ST",
+          "owner": null
+        },
+        {
+          "address": "393 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "745 PRIOR ST",
+          "owner": null
+        },
+        {
+          "address": "806 W 15TH AV",
+          "owner": null
+        },
+        {
+          "address": "900 SCHOOL GREEN",
+          "owner": null
+        },
+        {
+          "address": "918 COOPERAGE WAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "99 W PENDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Comic Book Store",
+      "addresses": [
+        {
+          "address": "669 HOWE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Cornerstone Barbershop",
+      "addresses": [
+        {
+          "address": "1657 NANAIMO ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "2422 BIRCH ST",
+          "owner": null
+        },
+        {
+          "address": "426 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "746 W PENDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "1215 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "1910 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2155 GRANT ST",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Dairy King Ice Cream",
+      "addresses": [
+        {
+          "address": "2295 E 1ST AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "1061 HORNBY ST",
+          "owner": null
+        },
+        {
+          "address": "1100 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "1766 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "211 ROBSON ST",
+          "owner": null
+        },
+        {
+          "address": "2929 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "528 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Dreamspace VR",
+      "addresses": [
+        {
+          "address": "1045 IRONWORK PASSAGE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "87 E PENDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop Edition",
+      "addresses": [
+        {
+          "address": "1293 HOWE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant Edition",
+      "addresses": [
+        {
+          "address": "1293 HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "4737 VICTORIA DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique Edition",
+      "addresses": [
+        {
+          "address": "2335 WALL ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store Edition",
+      "addresses": [
+        {
+          "address": "1293 HOWE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon Edition",
+      "addresses": [
+        {
+          "address": "1040 W 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "1293 HOWE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy Edition",
+      "addresses": [
+        {
+          "address": "425 CARRALL ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "87 E PENDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Yeehaw Outfitters Edition",
+      "addresses": [
+        {
+          "address": "118 ALEXANDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular: Liquor Store Edition",
+      "addresses": [
+        {
+          "address": "2165 E 39TH AV",
+          "owner": null
+        },
+        {
+          "address": "3084 W 4TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "675 PACIFIC ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Exclusive Hockey Store Service Structure",
+      "addresses": [
+        {
+          "address": "1069 W 16TH AV",
+          "owner": null
+        },
+        {
+          "address": "1470 VENABLES ST",
+          "owner": null
+        },
+        {
+          "address": "1490 JOHNSTON ST",
+          "owner": null
+        },
+        {
+          "address": "2233 COLUMBIA ST",
+          "owner": null
+        },
+        {
+          "address": "2404 GUELPH ST",
+          "owner": null
+        },
+        {
+          "address": "2708 ALBERTA ST",
+          "owner": null
+        },
+        {
+          "address": "3036 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "61 W CORDOVA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1177 FORGE WALK",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "107 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "1081 W 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "1455 W 10TH AV",
+          "owner": null
+        },
+        {
+          "address": "2020 ALMA ST",
+          "owner": null
+        },
+        {
+          "address": "2460 BALACLAVA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "2281 E 2ND AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "1873 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "2232 HEMLOCK ST",
+          "owner": null
+        },
+        {
+          "address": "3506 POINT GREY ROAD",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fish Market",
+      "addresses": [
+        {
+          "address": "66 W CORDOVA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Forsythia",
+      "addresses": [
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "2398 E 1ST AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fresh Pick Fruit Stand",
+      "addresses": [
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "1451 HORNBY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "56 E 5TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Gardenia",
+      "addresses": [
+        {
+          "address": "2306 E 5TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1114 E 12TH AV",
+          "owner": null
+        },
+        {
+          "address": "3606 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "High School",
+      "addresses": [
+        {
+          "address": "1951 GLEN DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Hook & Tackle Bait Shop",
+      "addresses": [
+        {
+          "address": "1451 HORNBY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "1625 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "999 W BROADWAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "1190 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "768 PRIOR ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1079 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1220 CARTWRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "1562 GRAVELEY ST",
+          "owner": null
+        },
+        {
+          "address": "1595 E 26TH AV",
+          "owner": null
+        },
+        {
+          "address": "3045 W 7TH AV",
+          "owner": null
+        },
+        {
+          "address": "431 MCLEAN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "496 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "683 NICOLA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "150 WATER ST",
+          "owner": null
+        },
+        {
+          "address": "900 SCHOOL GREEN",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "900 SCHOOL GREEN",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "1065 HORNBY ST",
+          "owner": null
+        },
+        {
+          "address": "1215 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "1996 WILLIAM ST",
+          "owner": null
+        },
+        {
+          "address": "2156 E 32ND AV",
+          "owner": null
+        },
+        {
+          "address": "2649 FRASER ST",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "496 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "1029 E 12TH AV",
+          "owner": null
+        },
+        {
+          "address": "1678 E 5TH AV",
+          "owner": null
+        },
+        {
+          "address": "305 ALEXANDER ST",
+          "owner": null
+        },
+        {
+          "address": "3566 W 13TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1784 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "2616 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "957 GRANVILLE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "1215 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "1325 CARTWRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "510 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "714 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "77 E BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "957 GRANVILLE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "1090 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "2565 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "2603 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "3640 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "1215 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "957 GRANVILLE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "1215 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "1836 COMMERCIAL DRIVE",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "6 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "634 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "928 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "1016 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "496 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "795 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "957 GRANVILLE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "1128 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1265 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "460 RAILWAY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Large Sports Bar",
+      "addresses": [
+        {
+          "address": "2131 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "800 W PENDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "2651 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "349 RAILWAY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1134 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "1180 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "15 E 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "1525 W 7TH AV",
+          "owner": null
+        },
+        {
+          "address": "1775 NANAIMO ST",
+          "owner": null
+        },
+        {
+          "address": "2006 WHYTE AV",
+          "owner": null
+        },
+        {
+          "address": "208 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "2425 MANITOBA ST",
+          "owner": null
+        },
+        {
+          "address": "325 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "347 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "561 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "757 E 20TH AV",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "111 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1131 FRANKLIN ST",
+          "owner": null
+        },
+        {
+          "address": "1134 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1150 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "1167 FORGE WALK",
+          "owner": null
+        },
+        {
+          "address": "1180 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1206 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "1210 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "131 ALEXANDER ST",
+          "owner": null
+        },
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1359 CARTWRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "1424 MCLEAN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "160 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "1844 VICTORIA DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1951 GLEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1962 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "1972 VENABLES ST",
+          "owner": null
+        },
+        {
+          "address": "2155 GRANT ST",
+          "owner": null
+        },
+        {
+          "address": "2202 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "2338 PRINCE ALBERT ST",
+          "owner": null
+        },
+        {
+          "address": "2529 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "2530 MANITOBA ST",
+          "owner": null
+        },
+        {
+          "address": "2636 PRINCE ALBERT ST",
+          "owner": null
+        },
+        {
+          "address": "2929 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "33 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "3310 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "347 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "388 ABBOTT ST",
+          "owner": null
+        },
+        {
+          "address": "4556 HARRIET ST",
+          "owner": null
+        },
+        {
+          "address": "5216 FRASER ST",
+          "owner": null
+        },
+        {
+          "address": "5313 COMMERCIAL ST",
+          "owner": null
+        },
+        {
+          "address": "595 HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "615 SEMLIN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "638 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "639 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "734 JACKSON AV",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "745 PRIOR ST",
+          "owner": null
+        },
+        {
+          "address": "746 W PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "757 E 20TH AV",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "832 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "833 SEYMOUR ST",
+          "owner": null
+        },
+        {
+          "address": "834 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        },
+        {
+          "address": "900 TERMINAL AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Lemon Tree",
+      "addresses": [
+        {
+          "address": "1059 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1210 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "1783 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "1962 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "2002 WHYTE AV",
+          "owner": null
+        },
+        {
+          "address": "2251 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "471 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "777A W 7TH AV",
+          "owner": null
+        },
+        {
+          "address": "819 HAMILTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Lilac",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "1301 INDUSTRIAL AV",
+          "owner": null
+        },
+        {
+          "address": "1527 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "555 CARRALL ST",
+          "owner": null
+        },
+        {
+          "address": "595 BURRARD ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "1 WATER ST",
+          "owner": null
+        },
+        {
+          "address": "1016 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "111 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1167 FORGE WALK",
+          "owner": null
+        },
+        {
+          "address": "1180 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1293 HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1448 COMMERCIAL DRIVE",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "1595 E 26TH AV",
+          "owner": null
+        },
+        {
+          "address": "1598 E 26TH AV",
+          "owner": null
+        },
+        {
+          "address": "2202 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "236 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "370A RAILWAY ST",
+          "owner": null
+        },
+        {
+          "address": "757 E 20TH AV",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "2002 WHYTE AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "1079 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1311 CONTINENTAL ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pier Pressure Fish Market Edition",
+      "addresses": [
+        {
+          "address": "1324 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "3084 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "4539 INVERNESS ST",
+          "owner": null
+        },
+        {
+          "address": "6 POWELL ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "1328 GLEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1902 STEPHENS ST",
+          "owner": null
+        },
+        {
+          "address": "194 W 3RD AV",
+          "owner": null
+        },
+        {
+          "address": "3464 POINT GREY ROAD",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Shoe Store Edition",
+      "addresses": [
+        {
+          "address": "1079 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "2249 COMMERCIAL DRIVE",
+          "owner": null
+        },
+        {
+          "address": "3465 VICTORIA DRIVE",
+          "owner": null
+        },
+        {
+          "address": "6 POWELL ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Uppany & Co. Edition",
+      "addresses": [
+        {
+          "address": "1079 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "6 POWELL ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "105 W CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "1150 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "4539 VICTORIA DRIVE",
+          "owner": null
+        },
+        {
+          "address": "540 SEYMOUR ST",
+          "owner": null
+        },
+        {
+          "address": "555 HOMER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "1311 CONTINENTAL ST",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "1079 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1111 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "1716 W 14TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition",
+      "addresses": [
+        {
+          "address": "1079 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1204 W 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "1210 W 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "1311 CONTINENTAL ST",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1445 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "1784 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "196 W 3RD AV",
+          "owner": null
+        },
+        {
+          "address": "2010 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "289 ABBOTT ST",
+          "owner": null
+        },
+        {
+          "address": "4811 KNIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "888 W 13TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique Edition",
+      "addresses": [
+        {
+          "address": "1111 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "1311 CONTINENTAL ST",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "2840 W 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2929 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "3021 PINE ST",
+          "owner": null
+        },
+        {
+          "address": "3036 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "5060 FRASER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Farmer Supply Edition",
+      "addresses": [
+        {
+          "address": "118 ALEXANDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "3084 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "6 POWELL ST",
+          "owner": null
+        },
+        {
+          "address": "924 COMMERCIAL DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pawn Shop Edition",
+      "addresses": [
+        {
+          "address": "1079 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "3084 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition",
+      "addresses": [
+        {
+          "address": "1079 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1311 CONTINENTAL ST",
+          "owner": null
+        },
+        {
+          "address": "1766 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "1794 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "2220 HEATHER ST",
+          "owner": null
+        },
+        {
+          "address": "2770 WATERLOO ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "8 W CORDOVA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
+      "addresses": [
+        {
+          "address": "1758 W 8TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "1050 E 12TH AV",
+          "owner": null
+        },
+        {
+          "address": "1059 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1128 IRONWORK PASSAGE",
+          "owner": null
+        },
+        {
+          "address": "1311 CONTINENTAL ST",
+          "owner": null
+        },
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1400 JOHNSTON ST",
+          "owner": null
+        },
+        {
+          "address": "1450 VENABLES ST",
+          "owner": null
+        },
+        {
+          "address": "1470 VENABLES ST",
+          "owner": null
+        },
+        {
+          "address": "1566 HOMER MEWS",
+          "owner": null
+        },
+        {
+          "address": "163 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "1731 CYPRESS ST",
+          "owner": null
+        },
+        {
+          "address": "1772 MCSPADDEN AV",
+          "owner": null
+        },
+        {
+          "address": "194 W 3RD AV",
+          "owner": null
+        },
+        {
+          "address": "2002 WHYTE AV",
+          "owner": null
+        },
+        {
+          "address": "208 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "2131 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "2148 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "2155 GRANT ST",
+          "owner": null
+        },
+        {
+          "address": "2200 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "2202 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "2232 HEMLOCK ST",
+          "owner": null
+        },
+        {
+          "address": "2306 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "236 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "2404 GUELPH ST",
+          "owner": null
+        },
+        {
+          "address": "2929 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "3006 W 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "3009 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "3112 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "3150 WATERLOO ST",
+          "owner": null
+        },
+        {
+          "address": "3525 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "3557 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "3607 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "415 W 5TH AV",
+          "owner": null
+        },
+        {
+          "address": "431 MCLEAN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "435 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "436 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "45 W CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "5313 COMMERCIAL ST",
+          "owner": null
+        },
+        {
+          "address": "561 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "562 UNION ST",
+          "owner": null
+        },
+        {
+          "address": "633 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "657 W 7TH AV",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "746 W PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "757 E 20TH AV",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "79 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "832 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        },
+        {
+          "address": "88 E PENDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Marigold",
+      "addresses": [
+        {
+          "address": "15 E 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "1144 E 28TH AV",
+          "owner": null
+        },
+        {
+          "address": "1794 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "2414 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "321 PRINCESS AV",
+          "owner": null
+        },
+        {
+          "address": "5088 VICTORIA DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mile’s Popcorn",
+      "addresses": [
+        {
+          "address": "2006 WHYTE AV",
+          "owner": null
+        },
+        {
+          "address": "2305 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "657 W 7TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "1038 CANADA PLACE",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1483 HOMER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Monstera",
+      "addresses": [
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "15 E 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "2310 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "388 ABBOTT ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Moonbeam Diner",
+      "addresses": [
+        {
+          "address": "1159 MAIN ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "1066 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "220 E 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "928 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "1217 E 22ND AV",
+          "owner": null
+        },
+        {
+          "address": "1784 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "2200 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "2398 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2655 W 3RD AV",
+          "owner": null
+        },
+        {
+          "address": "2983 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "325 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "496 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Market",
+      "addresses": [
+        {
+          "address": "540 VICTORIA DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "1235 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "786 SEYMOUR ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Headquarters",
+      "addresses": [
+        {
+          "address": "1068 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "475 HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "610 GORE AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "1328 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "2398 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "533 E GEORGIA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "833 SEYMOUR ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1844 VICTORIA DRIVE",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Olive Tree",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Optometrist",
+      "addresses": [
+        {
+          "address": "1725 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "888 W 13TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Orange Calla Lily",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "1722 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1725 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1783 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "1962 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "2305 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2320 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2330 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "3045 W 7TH AV",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "832 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Orange Daisy",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1167 FORGE WALK",
+          "owner": null
+        },
+        {
+          "address": "1210 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "1311 CONTINENTAL ST",
+          "owner": null
+        },
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "2006 WHYTE AV",
+          "owner": null
+        },
+        {
+          "address": "208 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "325 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "347 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "757 E 20TH AV",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "798 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "830 E 10TH AV",
+          "owner": null
+        },
+        {
+          "address": "832 HOMER ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        },
+        {
+          "address": "87 E PENDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "1045 IRONWORK PASSAGE",
+          "owner": null
+        },
+        {
+          "address": "3631 CAMERON AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "2305 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "703 KINGSWAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Petunia",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1725 GARDEN DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "1842 VINE ST",
+          "owner": null
+        },
+        {
+          "address": "745 W BROADWAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pho Whoa",
+      "addresses": [
+        {
+          "address": "1134 ABBOTT ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Physical Therapy Clinic",
+      "addresses": [
+        {
+          "address": "175 W CORDOVA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "1035 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "1059 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1150 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "1598 E 26TH AV",
+          "owner": null
+        },
+        {
+          "address": "1800 COMMERCIAL DRIVE",
+          "owner": null
+        },
+        {
+          "address": "2006 WHYTE AV",
+          "owner": null
+        },
+        {
+          "address": "2155 GRANT ST",
+          "owner": null
+        },
+        {
+          "address": "2206 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "2256 E 30TH AV",
+          "owner": null
+        },
+        {
+          "address": "2262 E 37TH AV",
+          "owner": null
+        },
+        {
+          "address": "2316 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "2316 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "2404 GUELPH ST",
+          "owner": null
+        },
+        {
+          "address": "3032 FRASER ST",
+          "owner": null
+        },
+        {
+          "address": "306 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "3092 FRASER ST",
+          "owner": null
+        },
+        {
+          "address": "325 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "347 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "3479 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "368 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "525 WHEELHOUSE SQUARE",
+          "owner": null
+        },
+        {
+          "address": "595 HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "6 POWELL ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "777 E 15TH AV",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "79 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "15 E 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "1725 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1775 NANAIMO ST",
+          "owner": null
+        },
+        {
+          "address": "1820 COMMERCIAL DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1951 GLEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "208 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "2202 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "2305 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2314 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "45 E BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "61 W CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "626 ALEXANDER ST",
+          "owner": null
+        },
+        {
+          "address": "680 W 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "757 E 20TH AV",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "1470 COMMERCIAL DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "2010 GLEN DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "856 HOMER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "2291 GRAVELEY ST",
+          "owner": null
+        },
+        {
+          "address": "2310 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2414 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "2615 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "329 RAILWAY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Purple Tulip",
+      "addresses": [
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "746 W PENDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Purple-White Calla Lily",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1722 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1783 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "2305 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2317 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2330 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2398 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "3045 W 7TH AV",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "832 HOMER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Ramen Restaurant",
+      "addresses": [
+        {
+          "address": "928 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Recycling center",
+      "addresses": [
+        {
+          "address": "888 DAVIE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1134 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "1134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1135 E HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "124 DUNLEVY AV",
+          "owner": null
+        },
+        {
+          "address": "1293 HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "1470 VENABLES ST",
+          "owner": null
+        },
+        {
+          "address": "1566 HOMER MEWS",
+          "owner": null
+        },
+        {
+          "address": "1775 NANAIMO ST",
+          "owner": null
+        },
+        {
+          "address": "2202 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "2314 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "746 W PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Red Tulip",
+      "addresses": [
+        {
+          "address": "1134 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1165 W 7TH AV",
+          "owner": null
+        },
+        {
+          "address": "1311 CONTINENTAL ST",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "208 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "61 W CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "746 W PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Regal Roots Salon",
+      "addresses": [
+        {
+          "address": "1804 W 13TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "STEM Foundry",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "239 E GEORGIA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "2121 ST. GEORGE ST",
+          "owner": null
+        },
+        {
+          "address": "3036 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "3085 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "900 SCHOOL GREEN",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "1311 CHESTNUT ST",
+          "owner": null
+        },
+        {
+          "address": "2200 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "3045 W 7TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "1359 CARTWRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "471 E PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "564 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "1083 HORNBY ST",
+          "owner": null
+        },
+        {
+          "address": "1325 CARTWRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "2281 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "2565 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "281 CENTRAL ST",
+          "owner": null
+        },
+        {
+          "address": "460 RAILWAY ST",
+          "owner": null
+        },
+        {
+          "address": "501 W GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "798 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "850 POWELL ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        },
+        {
+          "address": "890 W PENDER ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "2676 BALACLAVA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 2x2",
+      "addresses": [
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1206 MAPLE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 4x4",
+      "addresses": [
+        {
+          "address": "1131 FRANKLIN ST",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Sparklet Refinery",
+      "addresses": [
+        {
+          "address": "1245 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "3455 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "703 NATIONAL AV",
+          "owner": null
+        },
+        {
+          "address": "900 HEATLEY AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Starlite Precinct",
+      "addresses": [
+        {
+          "address": "1189 MAIN ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Sunflower",
+      "addresses": [
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "289 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "2983 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "3080 W BROADWAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Taco Stand",
+      "addresses": [
+        {
+          "address": "1131 FRANKLIN ST",
+          "owner": null
+        },
+        {
+          "address": "2398 E 1ST AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "11 W PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "2425 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "438 BEACH CRESCENT",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Tennis court",
+      "addresses": [
+        {
+          "address": "1058 SCANTLINGS",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Arcade",
+      "addresses": [
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Firehouse",
+      "addresses": [
+        {
+          "address": "953 LAMEY'S MILL ROAD",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Oven Bakery",
+      "addresses": [
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1657 NANAIMO ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Corner Drugstore",
+      "addresses": [
+        {
+          "address": "2010 BALACLAVA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Escape",
+      "addresses": [
+        {
+          "address": "2213 BALACLAVA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Crust Pizza",
+      "addresses": [
+        {
+          "address": "3045 W 7TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Empanada Kiosk",
+      "addresses": [
+        {
+          "address": "1079 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "2121 ST. GEORGE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Flickering Wick",
+      "addresses": [
+        {
+          "address": "2295 E 1ST AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Lobster Shack",
+      "addresses": [
+        {
+          "address": "1820 MAST TOWER LN",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "1215 W BROADWAY",
+          "owner": null
+        },
+        {
+          "address": "2200 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "2306 E 5TH AV",
+          "owner": null
+        },
+        {
+          "address": "325 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "3415 W 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "3515A W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "900 SCHOOL GREEN",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "1079 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1722 GARDEN DRIVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "2200 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "2306 E 5TH AV",
+          "owner": null
+        },
+        {
+          "address": "2361 PRINCE ALBERT ST",
+          "owner": null
+        },
+        {
+          "address": "2983 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "325 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "3661 W 4TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Starlight Senior Home",
+      "addresses": [
+        {
+          "address": "3161 W 4TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Sugar Ring Donut Kiosk",
+      "addresses": [
+        {
+          "address": "3045 W 7TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Tipsy Teapot Cafe",
+      "addresses": [
+        {
+          "address": "532 W BROADWAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Totally Official Cup Flag Stand",
+      "addresses": [
+        {
+          "address": "109 W 3RD AV",
+          "owner": null
+        },
+        {
+          "address": "2010 BALACLAVA ST",
+          "owner": null
+        },
+        {
+          "address": "975 RICHARDS ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Twisted Pretzel",
+      "addresses": [
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Upland Needle",
+      "addresses": [
+        {
+          "address": "1379 HOWE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "513 CARRALL ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "3475 W 8TH AV",
+          "owner": null
+        },
+        {
+          "address": "768 PRIOR ST",
+          "owner": null
+        },
+        {
+          "address": "975 RICHARDS ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Toy store",
+      "addresses": [
+        {
+          "address": "1535 TRAFALGAR ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "UPX Mint",
+      "addresses": [
+        {
+          "address": "1981 MACDONALD ST",
+          "owner": null
+        },
+        {
+          "address": "306 TERMINAL AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Ultra Beauty Co",
+      "addresses": [
+        {
+          "address": "321 PRINCESS AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "University",
+      "addresses": [
+        {
+          "address": "900 TERMINAL AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Uppie Research Lab",
+      "addresses": [
+        {
+          "address": "900 MALKIN AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Violets",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1321A SHOREPINE WALK",
+          "owner": null
+        },
+        {
+          "address": "1775 NANAIMO ST",
+          "owner": null
+        },
+        {
+          "address": "208 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "2310 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2398 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "757 E 20TH AV",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "1059 SCANTLINGS",
+          "owner": null
+        },
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1180 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "208 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "657 W 7TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "1150 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "1206 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "1210 MAPLE ST",
+          "owner": null
+        },
+        {
+          "address": "1334 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "1424 MCLEAN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "15 E 6TH AV",
+          "owner": null
+        },
+        {
+          "address": "1975 TURNER ST",
+          "owner": null
+        },
+        {
+          "address": "213 CARRALL ST",
+          "owner": null
+        },
+        {
+          "address": "236 E CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "2718 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "2929 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "325 W 4TH AV",
+          "owner": null
+        },
+        {
+          "address": "388 ABBOTT ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Wheel Alignment center",
+      "addresses": [
+        {
+          "address": "2983 W 4TH AV",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "White Rose",
+      "addresses": [
+        {
+          "address": "1134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "2305 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2314 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "746 W PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "White Tulip",
+      "addresses": [
+        {
+          "address": "1134 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "1139 MAIN ST",
+          "owner": null
+        },
+        {
+          "address": "1383 MARINASIDE CRESCENT",
+          "owner": null
+        },
+        {
+          "address": "150 DRAKE ST",
+          "owner": null
+        },
+        {
+          "address": "208 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "3436 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "388 ABBOTT ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "746 W PENDER ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Yellow Calla Lily",
+      "addresses": [
+        {
+          "address": "1121 RICHARDS ST",
+          "owner": null
+        },
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1722 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1783 W 14TH AV",
+          "owner": null
+        },
+        {
+          "address": "2305 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2330 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "2360 E 2ND AV",
+          "owner": null
+        },
+        {
+          "address": "3045 W 7TH AV",
+          "owner": null
+        },
+        {
+          "address": "4556 HARRIET ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "757 E 20TH AV",
+          "owner": null
+        },
+        {
+          "address": "789 DRAKE ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "1134 BURRARD ST",
+          "owner": null
+        },
+        {
+          "address": "134 W HASTINGS ST",
+          "owner": null
+        },
+        {
+          "address": "1725 GARDEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "1951 GLEN DRIVE",
+          "owner": null
+        },
+        {
+          "address": "2006 VENABLES ST",
+          "owner": null
+        },
+        {
+          "address": "208 E GEORGIA ST",
+          "owner": null
+        },
+        {
+          "address": "2145 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "2202 ARBUTUS ST",
+          "owner": null
+        },
+        {
+          "address": "223 E 16TH AV",
+          "owner": null
+        },
+        {
+          "address": "2314 E 1ST AV",
+          "owner": null
+        },
+        {
+          "address": "3112 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "3525 POINT GREY ROAD",
+          "owner": null
+        },
+        {
+          "address": "519 ATLANTIC ST",
+          "owner": null
+        },
+        {
+          "address": "58 W 13TH AV",
+          "owner": null
+        },
+        {
+          "address": "61 W CORDOVA ST",
+          "owner": null
+        },
+        {
+          "address": "626 ALEXANDER ST",
+          "owner": null
+        },
+        {
+          "address": "736 GRANVILLE ST",
+          "owner": null
+        },
+        {
+          "address": "8 SMITHE ST",
+          "owner": null
+        },
+        {
+          "address": "857 BEATTY ST",
+          "owner": null
+        }
+      ]
+    }
+  ]
+}

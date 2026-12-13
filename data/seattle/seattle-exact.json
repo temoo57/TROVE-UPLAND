@@ -1,0 +1,4234 @@
+{
+  "id": "seattle",
+  "name": "Seattle",
+  "buildings": [
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "4901 PHINNEY AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "2005 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "4017 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4315 11TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "601 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "107 HAYES ST",
+          "owner": null
+        },
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "1412 WILLARD AVE W",
+          "owner": null
+        },
+        {
+          "address": "16 W GARFIELD ST",
+          "owner": null
+        },
+        {
+          "address": "1702 WARREN AVE N",
+          "owner": null
+        },
+        {
+          "address": "1902 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "1954 4TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "2024 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "2030 DEXTER AVE N",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "2145 6TH AVE",
+          "owner": null
+        },
+        {
+          "address": "2474 DEXTER AVE N",
+          "owner": null
+        },
+        {
+          "address": "2573 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "2614 14TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "2916 FAIRVIEW AVE E",
+          "owner": null
+        },
+        {
+          "address": "318 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "325 WESTLAKE AVE N",
+          "owner": null
+        },
+        {
+          "address": "3501 ALBION PL N",
+          "owner": null
+        },
+        {
+          "address": "3617 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4017 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4223 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "4227 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "428 N 35TH ST",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "4600 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "4718 LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "505 W KINNEAR PL",
+          "owner": null
+        },
+        {
+          "address": "511 2ND AVE W",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "920 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "1604 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "2352 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "320 QUEEN ANNE AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Atomic Auto Service",
+      "addresses": [
+        {
+          "address": "3512 ALBION PL N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Avocado Tree",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "2024 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "2425 3RD AVE W",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4017 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "102 BOSTON ST",
+          "owner": null
+        },
+        {
+          "address": "216 E ROANOKE ST",
+          "owner": null
+        },
+        {
+          "address": "2714 11TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "4213 PHINNEY AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1601 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "4222 8TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "660 W LEE ST",
+          "owner": null
+        },
+        {
+          "address": "810 DEXTER AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "2420 WESTERN AVE",
+          "owner": null
+        },
+        {
+          "address": "309 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "469 NW BOWDOIN PL",
+          "owner": null
+        },
+        {
+          "address": "588 BELL ST",
+          "owner": null
+        },
+        {
+          "address": "620 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "2044 YALE AVE E",
+          "owner": null
+        },
+        {
+          "address": "705 N 46TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Barn & Nobles",
+      "addresses": [
+        {
+          "address": "1721 TAYLOR AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Beachside Tacos",
+      "addresses": [
+        {
+          "address": "914 N 40TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Begonia Rex",
+      "addresses": [
+        {
+          "address": "4017 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Big Fish Balls",
+      "addresses": [
+        {
+          "address": "601 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Birch Tree",
+      "addresses": [
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "401 N 46TH ST",
+          "owner": null
+        },
+        {
+          "address": "4017 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "459 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "810 DEXTER AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bird Of Paradise",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "2001 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "2005 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "319 SMITH PL",
+          "owner": null
+        },
+        {
+          "address": "4017 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "900 QUEEN ANNE AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "1902 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2001 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "4017 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "1630 E LYNN ST",
+          "owner": null
+        },
+        {
+          "address": "2541 13TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "2576 AURORA AVE N",
+          "owner": null
+        },
+        {
+          "address": "352 W OLYMPIC PL",
+          "owner": null
+        },
+        {
+          "address": "3649 13TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "3800 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "3828 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4026 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4028A LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "503 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "508 N 46TH ST",
+          "owner": null
+        },
+        {
+          "address": "5803 3RD AVE NW",
+          "owner": null
+        },
+        {
+          "address": "802 N 42ND ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "15 W BLAINE ST",
+          "owner": null
+        },
+        {
+          "address": "4001 GREENWOOD AVE N",
+          "owner": null
+        },
+        {
+          "address": "562 GALER ST",
+          "owner": null
+        },
+        {
+          "address": "921 N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bougainvillea",
+      "addresses": [
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "2221 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "4017 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "911 FREMONT AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "1253 THOMAS ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "107 HAYES ST",
+          "owner": null
+        },
+        {
+          "address": "1607 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "1902 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "1954 4TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "2012 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2024 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "218 HAYES ST",
+          "owner": null
+        },
+        {
+          "address": "2200 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "318 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "3617 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4221 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "4223 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "4227 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "4307 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "4469 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "451 CROCKETT ST",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "4808 LINDEN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Brewery",
+      "addresses": [
+        {
+          "address": "1916 DEXTER AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "1015 QUEEN ANNE AVE N",
+          "owner": null
+        },
+        {
+          "address": "1170 REPUBLICAN ST",
+          "owner": null
+        },
+        {
+          "address": "120 NW CANAL ST",
+          "owner": null
+        },
+        {
+          "address": "1426 ELLIOTT AVE W",
+          "owner": null
+        },
+        {
+          "address": "1529 QUEEN ANNE AVE N",
+          "owner": null
+        },
+        {
+          "address": "1601 2ND AVE",
+          "owner": null
+        },
+        {
+          "address": "1708 3RD AVE N",
+          "owner": null
+        },
+        {
+          "address": "1819 3RD AVE W",
+          "owner": null
+        },
+        {
+          "address": "2021 4TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "21 MERCER ST",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "212A BOSTON ST",
+          "owner": null
+        },
+        {
+          "address": "216 E ROANOKE ST",
+          "owner": null
+        },
+        {
+          "address": "2213 FRANKLIN AVE E",
+          "owner": null
+        },
+        {
+          "address": "2241 13TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "2408C DEXTER AVE N",
+          "owner": null
+        },
+        {
+          "address": "2412 3RD AVE W",
+          "owner": null
+        },
+        {
+          "address": "2425 3RD AVE W",
+          "owner": null
+        },
+        {
+          "address": "320 QUEEN ANNE AVE N",
+          "owner": null
+        },
+        {
+          "address": "325 WESTLAKE AVE N",
+          "owner": null
+        },
+        {
+          "address": "3614 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "4114 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "4203 5TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "4222 8TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "4313 6TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "4808 LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4814 LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "517 NW 65TH ST",
+          "owner": null
+        },
+        {
+          "address": "5810 8TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "601 N 34TH ST",
+          "owner": null
+        },
+        {
+          "address": "6400 8TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "722 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "731 N 35TH ST",
+          "owner": null
+        },
+        {
+          "address": "844 NW 48TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "1601 8TH AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Candy shop",
+      "addresses": [
+        {
+          "address": "2428 QUEEN ANNE AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1015 QUEEN ANNE AVE N",
+          "owner": null
+        },
+        {
+          "address": "109 W BOSTON ST",
+          "owner": null
+        },
+        {
+          "address": "3637 13TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "810 DEXTER AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Cinnaboom",
+      "addresses": [
+        {
+          "address": "601 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "4903 3RD AVE NW",
+          "owner": null
+        },
+        {
+          "address": "810 DEXTER AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Circus",
+      "addresses": [
+        {
+          "address": "620 NW BRIGHT ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "2200 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "2716 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "3417 EVANSTON AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Cobweb & Co Antiques",
+      "addresses": [
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "103 PIKE ST",
+          "owner": null
+        },
+        {
+          "address": "1426 ELLIOTT AVE W",
+          "owner": null
+        },
+        {
+          "address": "1500 FAIRVIEW AVE E",
+          "owner": null
+        },
+        {
+          "address": "1611 11TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "1708 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "304 BOSTON ST",
+          "owner": null
+        },
+        {
+          "address": "320 QUEEN ANNE AVE N",
+          "owner": null
+        },
+        {
+          "address": "39 W ETRURIA ST",
+          "owner": null
+        },
+        {
+          "address": "4022 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "6126 8TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "654 NW 53RD ST",
+          "owner": null
+        },
+        {
+          "address": "827 NW 65TH ST",
+          "owner": null
+        },
+        {
+          "address": "911 WESTERN AVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1001 LENORA ST",
+          "owner": null
+        },
+        {
+          "address": "1009 W RUFFNER ST",
+          "owner": null
+        },
+        {
+          "address": "103 PIKE ST",
+          "owner": null
+        },
+        {
+          "address": "108 20TH AVE",
+          "owner": null
+        },
+        {
+          "address": "1126 NW 64TH ST",
+          "owner": null
+        },
+        {
+          "address": "1144 ELLIOTT AVE W",
+          "owner": null
+        },
+        {
+          "address": "1208 W BERTONA ST",
+          "owner": null
+        },
+        {
+          "address": "1708 3RD AVE N",
+          "owner": null
+        },
+        {
+          "address": "1912 PIKE PL",
+          "owner": null
+        },
+        {
+          "address": "2221 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "2447 5TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "3813 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "3831 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "605 THOMAS ST",
+          "owner": null
+        },
+        {
+          "address": "609 NW 56TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "2221 ALASKAN WAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Comic Book Store",
+      "addresses": [
+        {
+          "address": "400 YALE AVE N",
+          "owner": null
+        },
+        {
+          "address": "615 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Community Center",
+      "addresses": [
+        {
+          "address": "3921 LINDEN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Coney Island Franks",
+      "addresses": [
+        {
+          "address": "601 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "1012 WESTERN AVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "5811 3RD AVE NW",
+          "owner": null
+        },
+        {
+          "address": "801 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "911 N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "1122 NW 64TH ST",
+          "owner": null
+        },
+        {
+          "address": "2623 3RD AVE N",
+          "owner": null
+        },
+        {
+          "address": "365 W EWING ST",
+          "owner": null
+        },
+        {
+          "address": "400 W MERCER ST",
+          "owner": null
+        },
+        {
+          "address": "500 BOREN AVE N",
+          "owner": null
+        },
+        {
+          "address": "516 4TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "6400 8TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "719 4TH AVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Delicatessen shop",
+      "addresses": [
+        {
+          "address": "4203 5TH AVE NW",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "365 W EWING ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Department store",
+      "addresses": [
+        {
+          "address": "1749 DEXTER AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "218 HAYES ST",
+          "owner": null
+        },
+        {
+          "address": "3017 13TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "4126 LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "814 W MCGRAW ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "2123 E JAMES ST",
+          "owner": null
+        },
+        {
+          "address": "4215 PALATINE AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop Edition",
+      "addresses": [
+        {
+          "address": "1058 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "805 NW 65TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant Edition",
+      "addresses": [
+        {
+          "address": "421 NW 42ND ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique Edition",
+      "addresses": [
+        {
+          "address": "3417 EVANSTON AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store Edition",
+      "addresses": [
+        {
+          "address": "3417 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "3614 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "417 NW 42ND ST",
+          "owner": null
+        },
+        {
+          "address": "918 TAYLOR AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon Edition",
+      "addresses": [
+        {
+          "address": "218 HAYES ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy Edition",
+      "addresses": [
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "1622 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "2123 E JAMES ST",
+          "owner": null
+        },
+        {
+          "address": "2714 11TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "920 6TH AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Yeehaw Outfitters Edition",
+      "addresses": [
+        {
+          "address": "330 YALE AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Electronic Store",
+      "addresses": [
+        {
+          "address": "301 W KINNEAR PL",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "3601 FREMONT AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "1116 4TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "1825 5TH AVE W",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Euro Hot Dog Kiosk",
+      "addresses": [
+        {
+          "address": "467 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "2200 ALASKAN WAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "535 WESTLAKE AVE N",
+          "owner": null
+        },
+        {
+          "address": "6316 14TH AVE NW",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "1920 1ST AVE",
+          "owner": null
+        },
+        {
+          "address": "2232 QUEEN ANNE AVE N",
+          "owner": null
+        },
+        {
+          "address": "807 N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "1024 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "108 W PROSPECT ST",
+          "owner": null
+        },
+        {
+          "address": "1115 8TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "514 W SMITH ST",
+          "owner": null
+        },
+        {
+          "address": "925 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fish Market",
+      "addresses": [
+        {
+          "address": "601 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Forsythia",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "1902 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "4017 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Fresh Pick Fruit Stand",
+      "addresses": [
+        {
+          "address": "4315 11TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "914 N 40TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "1226 3RD AVE N",
+          "owner": null
+        },
+        {
+          "address": "361 NW 46TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Gardenia",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1116 NW 64TH ST",
+          "owner": null
+        },
+        {
+          "address": "2201 6TH AVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "High School",
+      "addresses": [
+        {
+          "address": "436 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "2215 FEDERAL AVE E",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1505 1ST AVE",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2706 11TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "314 W CROCKETT ST",
+          "owner": null
+        },
+        {
+          "address": "731 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "601 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "361 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "3614 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "4022 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "746 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "2706 11TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "4223 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "805 N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1003 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "15 W BLAINE ST",
+          "owner": null
+        },
+        {
+          "address": "2223 FRANKLIN AVE E",
+          "owner": null
+        },
+        {
+          "address": "2706 11TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "37 W CREMONA ST",
+          "owner": null
+        },
+        {
+          "address": "4257 GREENWOOD AVE N",
+          "owner": null
+        },
+        {
+          "address": "916 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "1304 W NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "3652 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4014 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4232 5TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "4332 5TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "611 NW BRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "744 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "1007 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "213 NW 47TH ST",
+          "owner": null
+        },
+        {
+          "address": "2712 11TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "325 WESTLAKE AVE N",
+          "owner": null
+        },
+        {
+          "address": "3837 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4018 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4205 STONE WAY N",
+          "owner": null
+        },
+        {
+          "address": "611 NW BRIGHT ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "1702 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "4017 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "611 NW BRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "740 N 35TH ST",
+          "owner": null
+        },
+        {
+          "address": "925 N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "2200 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "4227 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "501 2ND AVE W",
+          "owner": null
+        },
+        {
+          "address": "506 20TH AVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "2010 MINOR AVE E",
+          "owner": null
+        },
+        {
+          "address": "315 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "4109 LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "418 N 35TH ST",
+          "owner": null
+        },
+        {
+          "address": "915 N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Large Court house",
+      "addresses": [
+        {
+          "address": "1287 WESTLAKE AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "2201 6TH AVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "900 QUEEN ANNE AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4219 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "4808 LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "5601 6TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "1157 NW 60TH ST",
+          "owner": null
+        },
+        {
+          "address": "1415 NW 52ND ST",
+          "owner": null
+        },
+        {
+          "address": "1902 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2024 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "2121 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "218 HAYES ST",
+          "owner": null
+        },
+        {
+          "address": "2425 3RD AVE W",
+          "owner": null
+        },
+        {
+          "address": "254 NEWELL ST",
+          "owner": null
+        },
+        {
+          "address": "2609 4TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "2912 WARREN AVE N",
+          "owner": null
+        },
+        {
+          "address": "318 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "325 WESTLAKE AVE N",
+          "owner": null
+        },
+        {
+          "address": "3510 TROLL AVE N",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "3612 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4221 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "4238 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "4808 LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4911 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "524 27TH AVE",
+          "owner": null
+        },
+        {
+          "address": "711 NW 62ND ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Lemon Tree",
+      "addresses": [
+        {
+          "address": "2001 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "2005 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "2425 3RD AVE W",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "451 CROCKETT ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "5614 6TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "731 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Lilac",
+      "addresses": [
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Local Brewery",
+      "addresses": [
+        {
+          "address": "3400 PHINNEY AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "4700 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "810 VIRGINIA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Zenith Terminal",
+      "addresses": [
+        {
+          "address": "2424 7TH AVE W",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Luxury Fashion Boutique",
+      "addresses": [
+        {
+          "address": "84 UNION ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "1000A N NORTHLAKE WAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "1127 NW 65TH ST",
+          "owner": null
+        },
+        {
+          "address": "1131 NW 65TH ST",
+          "owner": null
+        },
+        {
+          "address": "2012 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2200 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "2221 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "319 SMITH PL",
+          "owner": null
+        },
+        {
+          "address": "3637 13TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "3810 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "455 CROCKETT ST",
+          "owner": null
+        },
+        {
+          "address": "458 CROCKETT ST",
+          "owner": null
+        },
+        {
+          "address": "4808 LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "701 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "601 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pier Pressure Fish Market Edition",
+      "addresses": [
+        {
+          "address": "1607 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "2701 EASTLAKE AVE E",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "1619 NW BRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "2103 2ND AVE W",
+          "owner": null
+        },
+        {
+          "address": "2408C DEXTER AVE N",
+          "owner": null
+        },
+        {
+          "address": "328 W NICKERSON ST",
+          "owner": null
+        },
+        {
+          "address": "3417 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "3835 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "4014 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "411 NW 42ND ST",
+          "owner": null
+        },
+        {
+          "address": "4221 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "4223 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "4227 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "4808 LINDEN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Shoe Store Edition",
+      "addresses": [
+        {
+          "address": "1611 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "2712 11TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "4006 LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4010 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "415 NW 42ND ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "1601 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "1619 NW BRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "4026 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "405 NW 42ND ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "1614 TAYLOR AVE N",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "3417 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4808 LINDEN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "2425 3RD AVE W",
+          "owner": null
+        },
+        {
+          "address": "4030 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "502 N 46TH ST",
+          "owner": null
+        },
+        {
+          "address": "705 N 46TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition",
+      "addresses": [
+        {
+          "address": "1609 4TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "1614 4TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "1623 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "1910 1ST AVE",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique Edition",
+      "addresses": [
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "2425 3RD AVE W",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4004 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "403 NW 42ND ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Farmer Supply Edition",
+      "addresses": [
+        {
+          "address": "4333 LEARY WAY NW",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "1801 TERRY AVE",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pawn Shop Edition",
+      "addresses": [
+        {
+          "address": "4333 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "4814 LINDEN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition",
+      "addresses": [
+        {
+          "address": "1050 N 34TH ST",
+          "owner": null
+        },
+        {
+          "address": "1133 NW 64TH ST",
+          "owner": null
+        },
+        {
+          "address": "2010 WAVERLY PL N",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "2311 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "2425 3RD AVE W",
+          "owner": null
+        },
+        {
+          "address": "2706 11TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "938 NW 52ND ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Uppie Outfitters Edition",
+      "addresses": [
+        {
+          "address": "4333 LEARY WAY NW",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
+      "addresses": [
+        {
+          "address": "4333 LEARY WAY NW",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular: The Salty Anchor Marine Supply",
+      "addresses": [
+        {
+          "address": "4333 LEARY WAY NW",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "101 TAYLOR AVE N",
+          "owner": null
+        },
+        {
+          "address": "1011 W LEE ST",
+          "owner": null
+        },
+        {
+          "address": "1101 11TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "120 6TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "1522 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "1607 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "1611 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "1622 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "1628 6TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "1650 AURORA AVE N",
+          "owner": null
+        },
+        {
+          "address": "1708 3RD AVE N",
+          "owner": null
+        },
+        {
+          "address": "1901 8TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "2121 TERRY AVE",
+          "owner": null
+        },
+        {
+          "address": "2200 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "2221 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "2404 WARREN AVE N",
+          "owner": null
+        },
+        {
+          "address": "2568 7TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "2711 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "2712 11TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "2722 MAYFAIR AVE N",
+          "owner": null
+        },
+        {
+          "address": "2901 WESTERN AVE",
+          "owner": null
+        },
+        {
+          "address": "3614 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "3812 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "3840 FREMONT LN N",
+          "owner": null
+        },
+        {
+          "address": "4020 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "406 W HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "455 CROCKETT ST",
+          "owner": null
+        },
+        {
+          "address": "4608 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "4804 3RD AVE NW",
+          "owner": null
+        },
+        {
+          "address": "521 2ND AVE W",
+          "owner": null
+        },
+        {
+          "address": "5601 6TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "6126 8TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "810 DEXTER AVE N",
+          "owner": null
+        },
+        {
+          "address": "819 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "821 W BARRETT ST",
+          "owner": null
+        },
+        {
+          "address": "88 E NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Marigold",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "1613 4TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "1702 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "3509 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "4010 WHITMAN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mile’s Popcorn",
+      "addresses": [
+        {
+          "address": "914 N 40TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "1415 2ND AVE",
+          "owner": null
+        },
+        {
+          "address": "150 NICKERSON ST",
+          "owner": null
+        },
+        {
+          "address": "2000 1ST AVE",
+          "owner": null
+        },
+        {
+          "address": "708 N 35TH ST",
+          "owner": null
+        },
+        {
+          "address": "810 DEXTER AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Monstera",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2001 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "2005 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "2024 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "318 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "3501 ALBION PL N",
+          "owner": null
+        },
+        {
+          "address": "451 CROCKETT ST",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Motel",
+      "addresses": [
+        {
+          "address": "4114 AURORA AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Mother Cluckers Chicken",
+      "addresses": [
+        {
+          "address": "365 CROCKETT ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "2501 ELLIOTT AVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Musical Instrument Store",
+      "addresses": [
+        {
+          "address": "1144 ELLIOTT AVE W",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "3509 EVANSTON AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "1204A 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "2024 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "401 N 46TH ST",
+          "owner": null
+        },
+        {
+          "address": "4221 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "718 NOB HILL AVE N",
+          "owner": null
+        },
+        {
+          "address": "914 N 40TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "417 W NEWELL ST",
+          "owner": null
+        },
+        {
+          "address": "508 N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "1415 NW 62ND ST",
+          "owner": null
+        },
+        {
+          "address": "2021 4TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "314 W CROCKETT ST",
+          "owner": null
+        },
+        {
+          "address": "409 FAIRVIEW AVE",
+          "owner": null
+        },
+        {
+          "address": "4814 LINDEN AVE N",
+          "owner": null
+        },
+        {
+          "address": "916 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "951 N 42ND ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Nomi Sushi Bar",
+      "addresses": [
+        {
+          "address": "2142 DEXTER AVE N",
+          "owner": null
+        },
+        {
+          "address": "2200 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "4004 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4020 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "925 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "1908 3RD AVE",
+          "owner": null
+        },
+        {
+          "address": "301 W RAYE ST",
+          "owner": null
+        },
+        {
+          "address": "620 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "2001 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "2005 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "2147 8TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "308 HARRISON ST",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "451 CROCKETT ST",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "4911 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "501 2ND AVE W",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Old Asylum",
+      "addresses": [
+        {
+          "address": "819 N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Olde Wonder Toys",
+      "addresses": [
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Olive Tree",
+      "addresses": [
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Orange Calla Lily",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "2005 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "2024 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "3501 ALBION PL N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "451 CROCKETT ST",
+          "owner": null
+        },
+        {
+          "address": "4808 LINDEN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Orange Daisy",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "1902 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2024 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "218 HAYES ST",
+          "owner": null
+        },
+        {
+          "address": "2625 BOYLSTON AVE E",
+          "owner": null
+        },
+        {
+          "address": "325 WESTLAKE AVE N",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "5601 6TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "819 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "4219 PHINNEY AVE N",
+          "owner": null
+        },
+        {
+          "address": "722 N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Petunia",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "319 SMITH PL",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "810 DEXTER AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "1116 4TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "821 NW 51ST ST",
+          "owner": null
+        },
+        {
+          "address": "84 UNION ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "107 HAYES ST",
+          "owner": null
+        },
+        {
+          "address": "1140 ELLIOTT AVE W",
+          "owner": null
+        },
+        {
+          "address": "1144 ELLIOTT AVE W",
+          "owner": null
+        },
+        {
+          "address": "1170 ELLIOTT AVE W",
+          "owner": null
+        },
+        {
+          "address": "12 FLORENTIA ST",
+          "owner": null
+        },
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "1902 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "1919 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2004 NOB HILL AVE N",
+          "owner": null
+        },
+        {
+          "address": "2103 2ND AVE W",
+          "owner": null
+        },
+        {
+          "address": "2120 3RD AVE N",
+          "owner": null
+        },
+        {
+          "address": "213 NW 47TH ST",
+          "owner": null
+        },
+        {
+          "address": "222 YALE AVE N",
+          "owner": null
+        },
+        {
+          "address": "318 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4017 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4300 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4307 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "812 2ND AVE N",
+          "owner": null
+        },
+        {
+          "address": "819 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "1107 NW 65TH ST",
+          "owner": null
+        },
+        {
+          "address": "2722 MAYFAIR AVE N",
+          "owner": null
+        },
+        {
+          "address": "2919 FRANKLIN AVE E",
+          "owner": null
+        },
+        {
+          "address": "310 FLORENTIA ST",
+          "owner": null
+        },
+        {
+          "address": "418 N 35TH ST",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "4911 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "1615 4TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "215 W MERCER ST",
+          "owner": null
+        },
+        {
+          "address": "611 NW BRIGHT ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "844 NW 48TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Police Detention center",
+      "addresses": [
+        {
+          "address": "801 3RD AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "525 COLUMBIA ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "1702 WARREN AVE N",
+          "owner": null
+        },
+        {
+          "address": "1914 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "3912 MIDVALE AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "1050 N 34TH ST",
+          "owner": null
+        },
+        {
+          "address": "1148 NW 59TH ST",
+          "owner": null
+        },
+        {
+          "address": "1606 4TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "1816 4TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "1924 1ST AVE",
+          "owner": null
+        },
+        {
+          "address": "2012 8TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "212A BOSTON ST",
+          "owner": null
+        },
+        {
+          "address": "2200 ALASKAN WAY",
+          "owner": null
+        },
+        {
+          "address": "2621 NOB HILL AVE N",
+          "owner": null
+        },
+        {
+          "address": "315 N 36TH ST",
+          "owner": null
+        },
+        {
+          "address": "4030 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "611 NW BRIGHT ST",
+          "owner": null
+        },
+        {
+          "address": "810 DEXTER AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Purple Tulip",
+      "addresses": [
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Purple-White Calla Lily",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "2 W ROY ST",
+          "owner": null
+        },
+        {
+          "address": "2005 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "319 SMITH PL",
+          "owner": null
+        },
+        {
+          "address": "3501 ALBION PL N",
+          "owner": null
+        },
+        {
+          "address": "3510 TROLL AVE N",
+          "owner": null
+        },
+        {
+          "address": "3617 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "4808 LINDEN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "1518 QUEEN ANNE AVE N",
+          "owner": null
+        },
+        {
+          "address": "157 GALER ST",
+          "owner": null
+        },
+        {
+          "address": "1820 EASTLAKE AVE E",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Ramen Restaurant",
+      "addresses": [
+        {
+          "address": "1000A N NORTHLAKE WAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Red Hot Poker",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "1117 NW 65TH ST",
+          "owner": null
+        },
+        {
+          "address": "1437 NW 62ND ST",
+          "owner": null
+        },
+        {
+          "address": "1522 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "16 W GARFIELD ST",
+          "owner": null
+        },
+        {
+          "address": "1650 AURORA AVE N",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "2449 QUEEN ANNE AVE N",
+          "owner": null
+        },
+        {
+          "address": "2573 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "310 FLORENTIA ST",
+          "owner": null
+        },
+        {
+          "address": "4020 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "418 N 35TH ST",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "4911 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "5806 4TH AVE NW",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Red Tulip",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2514 YALE AVE E",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "3612 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "418 N 35TH ST",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "STEM Foundry",
+      "addresses": [
+        {
+          "address": "1420 5TH AVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "3629 FRANCIS AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Seattle Music Venue Service Structure",
+      "addresses": [
+        {
+          "address": "1524 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "309 HARRISON ST",
+          "owner": null
+        },
+        {
+          "address": "630 WESTLAKE AVE",
+          "owner": null
+        },
+        {
+          "address": "701 N 34TH ST",
+          "owner": null
+        },
+        {
+          "address": "850 REPUBLICAN ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "173 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "1127 NW 64TH ST",
+          "owner": null
+        },
+        {
+          "address": "1623 TAYLOR AVE N",
+          "owner": null
+        },
+        {
+          "address": "2200 ALASKAN WAY",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "1000 QUEEN ANNE AVE N",
+          "owner": null
+        },
+        {
+          "address": "128 W FLORENTIA ST",
+          "owner": null
+        },
+        {
+          "address": "1409 WILLARD AVE W",
+          "owner": null
+        },
+        {
+          "address": "1601 DEXTER AVE N",
+          "owner": null
+        },
+        {
+          "address": "1924 1ST AVE",
+          "owner": null
+        },
+        {
+          "address": "3200 15TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "405 HAYES ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 2x2",
+      "addresses": [
+        {
+          "address": "2425 3RD AVE W",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Sparklet Refinery",
+      "addresses": [
+        {
+          "address": "1420 5TH AVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Sunflower",
+      "addresses": [
+        {
+          "address": "451 CROCKETT ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "1109 DEXTER AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "3921 LINDEN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Tandoor House",
+      "addresses": [
+        {
+          "address": "1446 NW 53RD ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Tattoo Studio",
+      "addresses": [
+        {
+          "address": "1405 5TH AVE",
+          "owner": null
+        },
+        {
+          "address": "513A N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Tennis court",
+      "addresses": [
+        {
+          "address": "3618 FREMONT AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Firehouse",
+      "addresses": [
+        {
+          "address": "3829 LINDEN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Burger Stop",
+      "addresses": [
+        {
+          "address": "914 N 40TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Crust Pizza",
+      "addresses": [
+        {
+          "address": "1170 ELLIOTT AVE W",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Crooked Cod",
+      "addresses": [
+        {
+          "address": "601 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Curious Cauldron",
+      "addresses": [
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "3510 TROLL AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Flickering Wick",
+      "addresses": [
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Grimwood Hotel",
+      "addresses": [
+        {
+          "address": "1902 BIGELOW AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Harvest Oven",
+      "addresses": [
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "815 N 36TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "914 N 40TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "4223 PHINNEY AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Tipsy Teapot Cafe",
+      "addresses": [
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Twisted Pretzel",
+      "addresses": [
+        {
+          "address": "601 N 34TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Upland Needle",
+      "addresses": [
+        {
+          "address": "101 TAYLOR AVE N",
+          "owner": null
+        },
+        {
+          "address": "205 MARION ST",
+          "owner": null
+        },
+        {
+          "address": "2540 6TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "4011 WHITMAN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Thee Olde Spaghetti Factory",
+      "addresses": [
+        {
+          "address": "1621 WARREN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "1607 3RD AVE W",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "1525 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "173 N 35TH ST",
+          "owner": null
+        },
+        {
+          "address": "4808 LINDEN AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Try Harder Gym",
+      "addresses": [
+        {
+          "address": "600 W EMERSON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "1910 1ST AVE",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Violets",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "1905 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "318 1ST AVE W",
+          "owner": null
+        },
+        {
+          "address": "319 SMITH PL",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "451 CROCKETT ST",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "2005 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "319 SMITH PL",
+          "owner": null
+        },
+        {
+          "address": "731 N 35TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "1121 NW 65TH ST",
+          "owner": null
+        },
+        {
+          "address": "1415 NW 52ND ST",
+          "owner": null
+        },
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "319 SMITH PL",
+          "owner": null
+        },
+        {
+          "address": "467 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "900 QUEEN ANNE AVE N",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "White Rose",
+      "addresses": [
+        {
+          "address": "1005 9TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "1226 3RD AVE N",
+          "owner": null
+        },
+        {
+          "address": "2024 EASTLAKE AVE E",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "4911 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "White Tulip",
+      "addresses": [
+        {
+          "address": "1906 BIGELOW AVE N",
+          "owner": null
+        },
+        {
+          "address": "2562 4TH AVE W",
+          "owner": null
+        },
+        {
+          "address": "3515 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "909 N 39TH ST",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Yellow Calla Lily",
+      "addresses": [
+        {
+          "address": "102 N 41ST ST",
+          "owner": null
+        },
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "2005 5TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "3501 ALBION PL N",
+          "owner": null
+        },
+        {
+          "address": "3510 TROLL AVE N",
+          "owner": null
+        },
+        {
+          "address": "3617 WOODLAND PARK AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "1101 NW 65TH ST",
+          "owner": null
+        },
+        {
+          "address": "111 6TH AVE N",
+          "owner": null
+        },
+        {
+          "address": "120 W MCGRAW ST",
+          "owner": null
+        },
+        {
+          "address": "134 NW 39TH ST",
+          "owner": null
+        },
+        {
+          "address": "1436 NW 53RD ST",
+          "owner": null
+        },
+        {
+          "address": "2107 ELLIOTT AVE",
+          "owner": null
+        },
+        {
+          "address": "232 WARREN AVE N",
+          "owner": null
+        },
+        {
+          "address": "2711 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "310 FLORENTIA ST",
+          "owner": null
+        },
+        {
+          "address": "3840 FREMONT LN N",
+          "owner": null
+        },
+        {
+          "address": "4039 WHITMAN AVE N",
+          "owner": null
+        },
+        {
+          "address": "4321 LEARY WAY NW",
+          "owner": null
+        },
+        {
+          "address": "452 NEWTON ST",
+          "owner": null
+        },
+        {
+          "address": "4600 EVANSTON AVE N",
+          "owner": null
+        },
+        {
+          "address": "4911 FREMONT AVE N",
+          "owner": null
+        },
+        {
+          "address": "656 HOWE ST",
+          "owner": null
+        },
+        {
+          "address": "810 DEXTER AVE N",
+          "owner": null
+        },
+        {
+          "address": "907 1ST AVE N",
+          "owner": null
+        },
+        {
+          "address": "908 3RD AVE N",
+          "owner": null
+        }
+      ]
+    }
+  ]
+}
