@@ -1229,6 +1229,19 @@
       ]
     },
     {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "3431 EDEN DR",
+          "owner": "relevoland"
+        },
+        {
+          "address": "3447 BELLA VISTA AVE",
+          "owner": "wolfoupland"
+        }
+      ]
+    },
+    {
       "name": "Kiosk - Donuts",
       "addresses": [
         {
