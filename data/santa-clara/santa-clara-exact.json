@@ -1765,6 +1765,15 @@
       ]
     },
     {
+      "name": "Old Crow Farm Market",
+      "addresses": [
+        {
+          "address": "3447 BELLA VISTA AVE",
+          "owner": "wolfoupland"
+        }
+      ]
+    },
+    {
       "name": "Optometrist",
       "addresses": [
         {
@@ -1969,6 +1978,10 @@
           "owner": "tonisan"
         },
         {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
           "address": "658 HUDSON DR",
           "owner": "tonisan"
         }
@@ -2034,6 +2047,10 @@
         {
           "address": "3554 MAURICIA AVE",
           "owner": "tonisan"
+        },
+        {
+          "address": "3700 LILLICK DR",
+          "owner": "superdesign1"
         },
         {
           "address": "3830 DE LA CRUZ BLVD",
@@ -2239,6 +2256,15 @@
         {
           "address": "2840 PRUNERIDGE AVE",
           "owner": "robbm"
+        }
+      ]
+    },
+    {
+      "name": "Uppie Research Center",
+      "addresses": [
+        {
+          "address": "1700 HALFORD AVE",
+          "owner": "mentalhealst"
         }
       ]
     },
