@@ -1329,6 +1329,15 @@
       ]
     },
     {
+      "name": "European Cocoa Kiosk",
+      "addresses": [
+        {
+          "address": "4142 3RD AVE NW",
+          "owner": "thunder01"
+        }
+      ]
+    },
+    {
       "name": "Fine Dining Restaurant",
       "addresses": [
         {
@@ -2418,6 +2427,10 @@
     {
       "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
       "addresses": [
+        {
+          "address": "321 NW 42ND ST",
+          "owner": "thunder01"
+        },
         {
           "address": "4333 LEARY WAY NW",
           "owner": null
