@@ -3968,6 +3968,15 @@
       ]
     },
     {
+      "name": "Santa Sleigh House",
+      "addresses": [
+        {
+          "address": "301 INDUSTRIAL AV",
+          "owner": "unit1"
+        }
+      ]
+    },
+    {
       "name": "Santas Alpine House",
       "addresses": [
         {
@@ -4742,6 +4751,15 @@
         {
           "address": "8 SMITHE ST",
           "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Wonderland Cocoa House",
+      "addresses": [
+        {
+          "address": "1894 E 8TH AV",
+          "owner": "capedmadman"
         }
       ]
     },
