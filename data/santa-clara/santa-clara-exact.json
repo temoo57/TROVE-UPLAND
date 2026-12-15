@@ -1561,6 +1561,10 @@
           "owner": "saphrith"
         },
         {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
           "address": "3280 CABRILLO AVE",
           "owner": "mentalhealst"
         },
@@ -1588,6 +1592,15 @@
         {
           "address": "3536 MONROE ST",
           "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "2870 MARK AVE",
+          "owner": "tonisan"
         }
       ]
     },
