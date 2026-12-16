@@ -1323,6 +1323,10 @@
       "name": "Euro Hot Dog Kiosk",
       "addresses": [
         {
+          "address": "4142 3RD AVE NW",
+          "owner": "thunder01"
+        },
+        {
           "address": "467 NEWTON ST",
           "owner": null
         }
