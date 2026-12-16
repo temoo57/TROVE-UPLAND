@@ -3,14 +3,14 @@ name: Sync Santa Clara exact addresses
 on:
   schedule:
     # Every 6 hours, offset from the daily Steampunk workflow.
-    - cron: '57 1,7,13,19 * * *'
+    - cron: '50 1,7,13,19 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: sync-santa-clara
+  group: trove-data-writers
   cancel-in-progress: false
 
 jobs:

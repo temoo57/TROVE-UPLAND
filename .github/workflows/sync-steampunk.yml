@@ -31,6 +31,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: trove-data-writers
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
