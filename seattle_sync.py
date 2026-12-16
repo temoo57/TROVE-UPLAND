@@ -30,6 +30,7 @@ import os
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -292,13 +293,18 @@ def trigger():
                 headers={"apikey": key, "Authorization": f"Bearer {key}",
                          "Content-Type": "application/json"})
             try:
-                with urllib.request.urlopen(req, timeout=60) as resp:
+                with urllib.request.urlopen(req, timeout=180) as resp:
                     last = json.loads(resp.read().decode("utf-8"))
                 if last.get("status") != "seattle_fetch_failed":
                     return last
+            except urllib.error.HTTPError as e:
+                detail = e.read().decode("utf-8", "replace")[:1000]
+                last = {"error": str(e), "http_status": e.code,
+                        "response_body": detail}
             except Exception as e:
                 last = {"error": str(e)}
-            print(f"Seattle file not visible yet ({attempt + 1}/10); retrying")
+            print(f"sync attempt {attempt + 1}/10 not applied: "
+                  f"{json.dumps(last, ensure_ascii=False)}; retrying")
             time.sleep(30)
         return last
 

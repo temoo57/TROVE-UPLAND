@@ -259,7 +259,7 @@ def post_edge(key, args):
                  "Authorization": "Bearer %s" % key,
                  "Content-Type": "application/json"},
     )
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=180) as r:
         return json.loads(r.read().decode("utf-8"))
 
 
@@ -311,6 +311,13 @@ def trigger(out, dry_run_only=False, apply_only=False):
                     return last
                 print("  seed not yet visible on raw.githubusercontent "
                       "(attempt %d/10); retrying in 30s ..." % (attempt + 1))
+                time.sleep(30)
+            except urllib.error.HTTPError as e:
+                detail = e.read().decode("utf-8", "replace")[:1000]
+                last = {"error": str(e), "http_status": e.code,
+                        "response_body": detail}
+                print("  trigger attempt %d/10 failed: %s" %
+                      (attempt + 1, json.dumps(last, ensure_ascii=False)))
                 time.sleep(30)
             except Exception as e:  # noqa: BLE001
                 last = {"error": str(e)}
