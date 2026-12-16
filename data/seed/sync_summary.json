@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-15T11:14:56.178289+00:00",
+  "synced_at": "2026-12-16T06:53:21.478449+00:00",
   "published_at": "2026-12-15T09:47:05+00:00",
-  "feed_changed": true,
+  "feed_changed": false,
   "cities_synced": 58,
   "cities_failed": 0,
   "props_in_files": 6234,
@@ -12,7 +12,7 @@
   "plants": 46,
   "build_types": 376,
   "build_cities": 58,
-  "types_resolved_this_run": 450,
+  "types_resolved_this_run": 0,
   "types_cached_total": 6450,
   "props_unresolved": 0,
   "cities": [
