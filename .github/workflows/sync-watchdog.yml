@@ -1,0 +1,178 @@
+name: Sync watchdog (catch missed runs)
+
+# Why this exists (2026-12-16):
+# GitHub documents that scheduled workflows can be delayed under high load
+# and that some queued jobs may be dropped entirely. We saw exactly that:
+# Santa Clara's 23:50 and 05:50 PT runs never appeared, and Stockton's
+# morning run arrived hours late. The sync scripts were fine; the schedule
+# itself was the weak point.
+#
+# This watchdog checks twice an hour at odd minutes (:17 and :47, away from
+# the busy start of the hour). That gives 48 chances a day instead of 4.
+# On each check it looks at the five sync workflows and dispatches AT MOST
+# ONE of them, only when that workflow is genuinely overdue:
+#   - a city sync with no run started in the last 7 hours, or whose latest
+#     run failed/was canceled more than 2 hours ago;
+#   - the Steampunk feed with no run in the last 26 hours, or whose latest
+#     run failed/was canceled more than 3 hours ago.
+# If any sync workflow is already queued or running, the watchdog does
+# nothing. That matters: the five syncs share the `trove-data-writers`
+# concurrency group, and GitHub keeps only one running plus one pending run
+# per group by default - dispatching several at once would cancel the
+# pending one. One at a time, most overdue first, is the safe order.
+#
+# No personal token, no third-party service, no secret: dispatching a
+# workflow in this same repository works with the built-in GITHUB_TOKEN
+# (workflow_dispatch is the documented exception to the rule that
+# GITHUB_TOKEN events do not start new runs), with `actions: write`.
+#
+# This does not replace the existing schedules and does not edit any data.
+# It only starts an existing sync workflow that GitHub forgot to start.
+# It is still GitHub scheduling, so it is not a guarantee - it just makes a
+# long silent gap very unlikely.
+#
+# Install: place this ONE file at .github/workflows/sync-watchdog.yml
+# Nothing else changes: no scripts, no data, no Supabase.
+
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: sync-watchdog
+  cancel-in-progress: false
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Dispatch one overdue sync, if any
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import sys
+          import urllib.error
+          import urllib.request
+          from datetime import datetime, timezone
+
+          # (workflow file, label, max hours with no run, hours before a
+          # failed/canceled latest run may be retried)
+          WORKFLOWS = [
+              ("sync-stockton.yml", "Stockton", 7, 2),
+              ("sync-vancouver.yml", "Vancouver", 7, 2),
+              ("sync-seattle.yml", "Seattle", 7, 2),
+              ("sync-santa-clara.yml", "Santa Clara", 7, 2),
+              ("sync-steampunk.yml", "Steampunk feed", 26, 3),
+          ]
+          ACTIVE = {"queued", "in_progress", "waiting", "pending", "requested"}
+          REPO = os.environ["GITHUB_REPOSITORY"]
+          TOKEN = os.environ["GH_TOKEN"]
+          API = "https://api.github.com"
+
+
+          def api(method, path, body=None):
+              req = urllib.request.Request(
+                  API + path,
+                  method=method,
+                  data=json.dumps(body).encode() if body is not None else None,
+                  headers={
+                      "Authorization": "Bearer " + TOKEN,
+                      "Accept": "application/vnd.github+json",
+                      "X-GitHub-Api-Version": "2022-11-28",
+                      "Content-Type": "application/json",
+                  },
+              )
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  text = resp.read().decode()
+                  return resp.status, json.loads(text) if text else None
+
+
+          def parse(ts):
+              return datetime.fromisoformat(ts.replace("Z", "+00:00"))
+
+
+          def evaluate(runs, max_hours, retry_hours, now):
+              """Return (state, overdue_seconds, detail).
+
+              state is 'active', 'overdue', or 'ok'.
+              """
+              if any(r.get("status") in ACTIVE for r in runs):
+                  return "active", 0, "a run is queued or running"
+              if not runs:
+                  return "overdue", float("inf"), "no run has ever been recorded"
+              latest = runs[0]
+              age = (now - parse(latest["created_at"])).total_seconds()
+              if age > max_hours * 3600:
+                  return ("overdue", age - max_hours * 3600,
+                          f"latest run started {age / 3600:.1f}h ago "
+                          f"(limit {max_hours}h)")
+              if (latest.get("status") == "completed"
+                      and latest.get("conclusion") in ("failure", "cancelled")
+                      and age > retry_hours * 3600):
+                  return ("overdue", age - retry_hours * 3600,
+                          f"latest run {latest['conclusion']} "
+                          f"{age / 3600:.1f}h ago (retry after {retry_hours}h)")
+              return ("ok", 0,
+                      f"latest run {age / 3600:.1f}h ago, "
+                      f"{latest.get('status')}/{latest.get('conclusion')}")
+
+
+          def main():
+              now = datetime.now(timezone.utc)
+              results = []
+              for filename, label, max_hours, retry_hours in WORKFLOWS:
+                  _, data = api(
+                      "GET",
+                      f"/repos/{REPO}/actions/workflows/{filename}"
+                      f"/runs?branch=main&per_page=5",
+                  )
+                  state, overdue, detail = evaluate(
+                      data.get("workflow_runs", []), max_hours, retry_hours, now)
+                  results.append((filename, label, state, overdue, detail))
+                  print(f"{label:15s} {state:8s} {detail}")
+
+              active = [r for r in results if r[2] == "active"]
+              if active:
+                  print("\nA sync is already queued or running "
+                        f"({', '.join(r[1] for r in active)}); "
+                        "dispatching nothing this check.")
+                  return 0
+
+              overdue = sorted((r for r in results if r[2] == "overdue"),
+                               key=lambda r: r[3], reverse=True)
+              if not overdue:
+                  print("\nAll syncs are on schedule; nothing to dispatch.")
+                  return 0
+
+              filename, label, _, _, detail = overdue[0]
+              print(f"\nMost overdue: {label} ({detail}). Dispatching it now.")
+              if len(overdue) > 1:
+                  print("Still overdue, left for the next check so the shared "
+                        "concurrency group cannot cancel a pending run: "
+                        + ", ".join(r[1] for r in overdue[1:]))
+              status, _ = api(
+                  "POST",
+                  f"/repos/{REPO}/actions/workflows/{filename}/dispatches",
+                  {"ref": "main"},
+              )
+              print(f"Dispatch accepted (HTTP {status}): {filename}")
+              return 0
+
+
+          if __name__ == "__main__":
+              try:
+                  sys.exit(main())
+              except urllib.error.HTTPError as exc:
+                  body = exc.read().decode(errors="replace")[:500]
+                  print(f"GitHub API error HTTP {exc.code}: {body}")
+                  sys.exit(1)
+          PY
