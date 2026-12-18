@@ -1122,6 +1122,15 @@
       ]
     },
     {
+      "name": "Gingerbread Bakery",
+      "addresses": [
+        {
+          "address": "2308 SAWYER CT",
+          "owner": "tonisan"
+        }
+      ]
+    },
+    {
       "name": "Gym",
       "addresses": [
         {
@@ -2169,6 +2178,15 @@
         {
           "address": "2422 BOWERS AVE",
           "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "The Harvest Oven",
+      "addresses": [
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
         }
       ]
     },
