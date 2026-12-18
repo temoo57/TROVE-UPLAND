@@ -58,8 +58,8 @@
     "141": "Amsterdam",
     "144": "Istanbul"
   },
-  "watermark_build": "2026-12-18T17:54:15.000Z",
-  "watermark_n511": "2026-12-18T17:54:06.000Z",
+  "watermark_build": "2026-12-18T21:58:30.000Z",
+  "watermark_n511": "2026-12-18T21:53:06.000Z",
   "registry": {
     "9563089": {
       "build_id": "9563089",
@@ -1044,17 +1044,6 @@
       "started_at": "2026-11-27T03:57:59.000",
       "state": "in_progress"
     },
-    "9993995": {
-      "build_id": "9993995",
-      "property_id": "79651797611384",
-      "city_id": "46",
-      "city": "Stockton",
-      "model": "Mainstreet Modular Apartments: Farmer Supply Editions",
-      "address": "436 W SCOTTS AVE, Stockton, CA",
-      "building_type": "service",
-      "started_at": "2026-11-27T14:24:44.000",
-      "state": "in_progress"
-    },
     "9995262": {
       "build_id": "9995262",
       "property_id": "79677735188849",
@@ -1823,6 +1812,39 @@
       "address": "401 MERLE RD",
       "building_type": "nursery",
       "started_at": "2026-12-18T01:14:34.000",
+      "state": "in_progress"
+    },
+    "10174133": {
+      "build_id": "10174133",
+      "property_id": "79673339555711",
+      "city_id": "46",
+      "city": "Stockton",
+      "model": "East Coast Modular Apartments: Bank Edition",
+      "address": "2020 DEL RIO DR",
+      "building_type": "service",
+      "started_at": "2026-12-18T18:59:39.500",
+      "state": "in_progress"
+    },
+    "10175195": {
+      "build_id": "10175195",
+      "property_id": "79667417199997",
+      "city_id": "46",
+      "city": "Stockton",
+      "model": null,
+      "address": null,
+      "building_type": null,
+      "started_at": "2026-12-18T20:30:27.500",
+      "state": "in_progress"
+    },
+    "10175204": {
+      "build_id": "10175204",
+      "property_id": "79667417199997",
+      "city_id": "46",
+      "city": "Stockton",
+      "model": "Pawn shop",
+      "address": "1303 PINCHOT ST",
+      "building_type": "service",
+      "started_at": "2026-12-18T20:34:45.000",
       "state": "in_progress"
     }
   },
@@ -2617,15 +2639,24 @@
       "owner_eos": "zpajr4sf3pzu",
       "trx_id": "010cbcd1270ea74631b7e523a9f75171566d084517efc4e3277e05593983948f",
       "owner": "harrych"
+    },
+    {
+      "build_id": "9993995",
+      "property_id": "79651797611384",
+      "city_id": "46",
+      "city": "Stockton",
+      "model": "Mainstreet Modular Apartments: Farmer Supply Editions",
+      "address": "436 W SCOTTS AVE",
+      "building_type": "service",
+      "started_at": "2026-11-27T14:24:44.000",
+      "state": "completed",
+      "completed_at": "2026-12-18T20:17:05.500",
+      "owner_eos": "efua1ylepaue",
+      "trx_id": "5c775c99ecd3081e8800258083ff4a79485669e58b04263b7659695af0d01621",
+      "owner": "lordvanilla"
     }
   ],
   "seen_n511": [
-    "9687224",
-    "9687229",
-    "9687348",
-    "9687349",
-    "9687371",
-    "9687372",
     "9687378",
     "9687419",
     "9687420",
@@ -4995,6 +5026,7 @@
     "9857447",
     "9857454",
     "9857478",
+    "9857483",
     "9857498",
     "9857529",
     "9857537",
@@ -6219,6 +6251,7 @@
     "9905257",
     "9905349",
     "9905477",
+    "9905511",
     "9905557",
     "9905575",
     "9905579",
@@ -6454,6 +6487,7 @@
     "9921843",
     "9921891",
     "9921986",
+    "9922001",
     "9922012",
     "9922013",
     "9922021",
@@ -6541,6 +6575,7 @@
     "9927302",
     "9927376",
     "9927378",
+    "9927442",
     "9927455",
     "9927459",
     "9927460",
@@ -7375,6 +7410,7 @@
     "9982480",
     "9982550",
     "9982557",
+    "9982708",
     "9982750",
     "9982777",
     "9982798",
@@ -7539,6 +7575,7 @@
     "9993814",
     "9993912",
     "9993931",
+    "9993995",
     "9994007",
     "9994614",
     "9994658",
@@ -12680,7 +12717,8 @@
     "9949598",
     "9975994",
     "9982550",
-    "9990096"
+    "9990096",
+    "9993995"
   ],
   "pending_completions": {
     "9900063": {
