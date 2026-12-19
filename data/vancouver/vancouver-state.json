@@ -3,8 +3,8 @@
   "created_at": "2026-12-12T22:02:13.000Z",
   "backfill_days": 60,
   "vancouver_city_id": "122",
-  "watermark_build": "2026-12-19T20:32:37.000Z",
-  "watermark_n511": "2026-12-19T20:27:06.000Z",
+  "watermark_build": "2026-12-19T22:12:31.000Z",
+  "watermark_n511": "2026-12-19T22:11:06.000Z",
   "registry": {
     "10090902": {
       "build_id": "10090902",
@@ -2865,6 +2865,39 @@
       "building_type": "service",
       "started_at": "2026-12-19T19:35:46.000",
       "state": "in_progress"
+    },
+    "10182077": {
+      "build_id": "10182077",
+      "property_id": "86704301344719",
+      "city_id": "122",
+      "city": "Vancouver",
+      "model": null,
+      "address": null,
+      "building_type": null,
+      "started_at": "2026-12-19T21:06:56.000",
+      "state": "in_progress"
+    },
+    "10182086": {
+      "build_id": "10182086",
+      "property_id": "86704301344719",
+      "city_id": "122",
+      "city": "Vancouver",
+      "model": "Bus Stop",
+      "address": "220 TERMINAL AV",
+      "building_type": "service",
+      "started_at": "2026-12-19T21:09:24.500",
+      "state": "in_progress"
+    },
+    "10182093": {
+      "build_id": "10182093",
+      "property_id": "86704301344719",
+      "city_id": "122",
+      "city": "Vancouver",
+      "model": "Bus Stop",
+      "address": "220 TERMINAL AV",
+      "building_type": "service",
+      "started_at": "2026-12-19T21:12:16.000",
+      "state": "in_progress"
     }
   },
   "finished": [
@@ -3038,6 +3071,22 @@
       "trx_id": "7598bdce22c59ca5c0f454332ce314411bdfaf1adfce327d40807a18c6405805",
       "last_error": "official API does not show completed yet",
       "owner": "munny"
+    },
+    {
+      "build_id": "9936696",
+      "property_id": "86704301344719",
+      "city_id": "122",
+      "city": "Vancouver",
+      "model": "High-Rise Residential Tower",
+      "address": "220 TERMINAL AV",
+      "building_type": "residential",
+      "started_at": "2026-11-20T04:22:39.000",
+      "state": "completed",
+      "completed_at": "2026-12-18T05:23:06.000",
+      "owner_eos": "auwwf2pxrg3v",
+      "trx_id": "d398c529303c9a82069cbcfd576b4d9541525693ea21da06731eae5b24a4eb79",
+      "last_error": "official API does not show completed yet",
+      "owner": "green120"
     }
   ],
   "seen_n511": [
@@ -3622,6 +3671,7 @@
     "10068577",
     "10068623",
     "10068630",
+    "10068646",
     "10068652",
     "10068666",
     "10068667",
@@ -3749,6 +3799,7 @@
     "10081778",
     "10081779",
     "10081780",
+    "10081784",
     "10081787",
     "10081793",
     "10081796",
@@ -3800,6 +3851,7 @@
     "10084732",
     "10084795",
     "10084803",
+    "10084804",
     "10084806",
     "10084809",
     "10084914",
@@ -3959,6 +4011,7 @@
     "10100129",
     "10100177",
     "10100237",
+    "10100293",
     "10101464",
     "10101500",
     "10101583",
@@ -4017,6 +4070,7 @@
     "10122912",
     "10124774",
     "10124923",
+    "10137334",
     "10137338",
     "10151283",
     "10154694",
@@ -4074,6 +4128,7 @@
     "6531784",
     "6534071",
     "6534973",
+    "6536460",
     "6539242",
     "6541430",
     "6543826",
@@ -4210,6 +4265,7 @@
     "7090327",
     "7090852",
     "7093862",
+    "7094054",
     "7094241",
     "7095085",
     "7095950",
@@ -4244,6 +4300,7 @@
     "7186202",
     "7186812",
     "7188150",
+    "7188501",
     "7191713",
     "7192629",
     "7205667",
@@ -4253,6 +4310,7 @@
     "7216011",
     "7216015",
     "7219769",
+    "7221202",
     "7222108",
     "7227172",
     "7228560",
@@ -4287,6 +4345,7 @@
     "7329803",
     "7330381",
     "7331801",
+    "7332260",
     "7332898",
     "7334600",
     "7334671",
@@ -4309,6 +4368,7 @@
     "7432080",
     "7448621",
     "7483000",
+    "7500036",
     "7500106",
     "7501884",
     "7502921",
@@ -4454,6 +4514,7 @@
     "9173519",
     "9173784",
     "9173951",
+    "9174064",
     "9174522",
     "9176247",
     "9176447",
@@ -4531,6 +4592,7 @@
     "9359467",
     "9359560",
     "9359773",
+    "9369272",
     "9369876",
     "9369895",
     "9369900",
@@ -4631,6 +4693,7 @@
     "9585128",
     "9587643",
     "9588614",
+    "9591423",
     "9592365",
     "9593065",
     "9597027",
@@ -4941,6 +5004,7 @@
     "9876458",
     "9876551",
     "9876723",
+    "9876930",
     "9877068",
     "9877631",
     "9878402",
@@ -10304,23 +10368,7 @@
     "9999998"
   ],
   "pending": {},
-  "pending_completions": {
-    "9936696": {
-      "build_id": "9936696",
-      "property_id": "86704301344719",
-      "city_id": "122",
-      "city": "Vancouver",
-      "model": null,
-      "address": null,
-      "building_type": null,
-      "started_at": "2026-11-20T04:22:39.000",
-      "state": "in_progress",
-      "completed_at": "2026-12-18T05:23:06.000",
-      "owner_eos": "auwwf2pxrg3v",
-      "trx_id": "d398c529303c9a82069cbcfd576b4d9541525693ea21da06731eae5b24a4eb79",
-      "last_error": "official API does not show completed yet"
-    }
-  },
+  "pending_completions": {},
   "applied_build_ids": [
     "10034192",
     "10034726",
@@ -10332,7 +10380,8 @@
     "10092073",
     "10106676",
     "9861481",
-    "9861504"
+    "9861504",
+    "9936696"
   ],
   "automation_note": "Baseline is the verified 2026-12-12 file (192/976). Registry = Vancouver BUILD starts in the 60 days before package creation; watermarks start at package creation so baseline rows are never re-added. Older starts are never guessed."
 }
