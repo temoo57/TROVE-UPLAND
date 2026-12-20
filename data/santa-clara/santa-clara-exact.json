@@ -379,6 +379,10 @@
           "owner": "mentalhealst"
         },
         {
+          "address": "1791 CLAY ST",
+          "owner": "keegansj"
+        },
+        {
           "address": "1904 MIRAPLAZA CT APT 19",
           "owner": "thor015"
         },
@@ -2205,6 +2209,15 @@
         {
           "address": "3025 RAYMOND ST",
           "owner": "saphrith"
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "3447 BELLA VISTA AVE",
+          "owner": "wolfoupland"
         }
       ]
     },
