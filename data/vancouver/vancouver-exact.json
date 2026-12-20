@@ -1600,6 +1600,10 @@
       "name": "Gingerbread Bakery",
       "addresses": [
         {
+          "address": "301 INDUSTRIAL AV",
+          "owner": "unit1"
+        },
+        {
           "address": "701 NATIONAL AV",
           "owner": "munny"
         }
