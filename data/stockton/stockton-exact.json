@@ -2646,6 +2646,15 @@
       ]
     },
     {
+      "name": "The Willowbrook Grist Mill",
+      "addresses": [
+        {
+          "address": "2324 CANAL DR",
+          "owner": "vegas2015"
+        }
+      ]
+    },
+    {
       "name": "Thee Olde Spaghetti Factory",
       "addresses": [
         {
@@ -2735,6 +2744,15 @@
         {
           "address": "2701 COUNTRY CLUB BL",
           "owner": "crypto78"
+        }
+      ]
+    },
+    {
+      "name": "Wonderland Cocoa House",
+      "addresses": [
+        {
+          "address": "530 W ACACIA ST",
+          "owner": "7211tom"
         }
       ]
     },
