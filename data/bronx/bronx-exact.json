@@ -1,0 +1,2329 @@
+{
+  "id": "bronx",
+  "name": "Bronx",
+  "buildings": [
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "3135 JOHNSON AVE",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "3051 YOUNG AVE",
+          "owner": "mrmore"
+        },
+        {
+          "address": "3193 HATTING PL",
+          "owner": "slaweksk9"
+        },
+        {
+          "address": "3231 BARKER AVE",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "352 BAYCHESTER AVE",
+          "owner": "bossbabypurp"
+        },
+        {
+          "address": "609 KAPPOCK ST",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "2705 ARLINGTON AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "740 E 178TH ST",
+          "owner": "barberzjb"
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "1055 ESPLANADE AVE",
+          "owner": "morecheese"
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "185 BEACH ST",
+          "owner": "1324poof"
+        },
+        {
+          "address": "2274 VIRGIL PL",
+          "owner": "eddielie"
+        },
+        {
+          "address": "2711 HENRY HUDSON PKWY",
+          "owner": "happyjack"
+        },
+        {
+          "address": "2835 BARKLEY AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "403 TAYLOR AVE",
+          "owner": "akaimarshall"
+        },
+        {
+          "address": "4200 WHITE PLAINS RD",
+          "owner": "bossbabypurp"
+        },
+        {
+          "address": "4290 VIREO AVE",
+          "owner": "rittergil"
+        },
+        {
+          "address": "4682 PARK AVE",
+          "owner": "joe528"
+        },
+        {
+          "address": "660 W 237TH ST",
+          "owner": "wolliballa"
+        },
+        {
+          "address": "708 E 135TH ST",
+          "owner": "eddielie"
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "1515 SELWYN AVE",
+          "owner": "herry"
+        },
+        {
+          "address": "227 E 178TH ST",
+          "owner": "slaweksk9"
+        },
+        {
+          "address": "2601 SCHURZ AVE",
+          "owner": "thegoldsmith"
+        },
+        {
+          "address": "3039 NETHERLAND AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3510 DECATUR AVE",
+          "owner": "jvega3sixty"
+        },
+        {
+          "address": "79 WESTCHESTER SQ",
+          "owner": "slaweksk9"
+        }
+      ]
+    },
+    {
+      "name": "Barn & Nobles",
+      "addresses": [
+        {
+          "address": "1895 BRUCKNER BLVD",
+          "owner": "marcus0404"
+        }
+      ]
+    },
+    {
+      "name": "Beachside Taco's",
+      "addresses": [
+        {
+          "address": "381 E FORDHAM RD",
+          "owner": "barberzjb"
+        },
+        {
+          "address": "465 E 188TH ST",
+          "owner": "bx21"
+        }
+      ]
+    },
+    {
+      "name": "Big Fish Balls",
+      "addresses": [
+        {
+          "address": "3195 VALHALLA DR",
+          "owner": "munny"
+        },
+        {
+          "address": "833 VINCENT AVE",
+          "owner": "happymfr"
+        }
+      ]
+    },
+    {
+      "name": "Bike Shop",
+      "addresses": [
+        {
+          "address": "3209 PHILIP AVE",
+          "owner": "esero"
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "1 E 213TH ST",
+          "owner": "exmeta"
+        },
+        {
+          "address": "1107 BRYANT AVE",
+          "owner": "szachmat71"
+        },
+        {
+          "address": "1190 SHAKESPEARE AVE",
+          "owner": "clemens1337"
+        },
+        {
+          "address": "1265 OLMSTEAD AVE",
+          "owner": "adg0"
+        },
+        {
+          "address": "1435 DR MARTIN L KING JR BLVD",
+          "owner": "jahmoney"
+        },
+        {
+          "address": "1605 WALTON AVE",
+          "owner": "jfabian"
+        },
+        {
+          "address": "163 REVILLE ST",
+          "owner": "lilli_field"
+        },
+        {
+          "address": "1785 TOWNSEND AVE",
+          "owner": "pelzin"
+        },
+        {
+          "address": "1865 BRUCKNER BLVD",
+          "owner": "marcus0404"
+        },
+        {
+          "address": "1974 DR MARTIN L KING JR BLVD",
+          "owner": "tami03"
+        },
+        {
+          "address": "2058 MAYFLOWER AVE",
+          "owner": "swarley129"
+        },
+        {
+          "address": "2090 BRONXDALE AVE",
+          "owner": "hawaiianfish"
+        },
+        {
+          "address": "2125 CRUGER AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "2182 BARNES AVE",
+          "owner": "quick_flip"
+        },
+        {
+          "address": "2316 UNIVERSITY AVE",
+          "owner": "tomani"
+        },
+        {
+          "address": "2649 DAVIDSON AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "2771 EDGEHILL AVE",
+          "owner": "scythian"
+        },
+        {
+          "address": "279 LONGSTREET AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "3103 ARLINGTON AVE",
+          "owner": "crapulence"
+        },
+        {
+          "address": "3330 RADIO DR",
+          "owner": "mistermojave"
+        },
+        {
+          "address": "381 E FORDHAM RD",
+          "owner": "barberzjb"
+        },
+        {
+          "address": "4200 E TREMONT AVE",
+          "owner": "mulecow"
+        },
+        {
+          "address": "532 E 142ND ST",
+          "owner": "szachmat71"
+        },
+        {
+          "address": "669 CLARENCE AVE",
+          "owner": "musicmnd"
+        },
+        {
+          "address": "763 FOX ST",
+          "owner": "stevensotobx"
+        },
+        {
+          "address": "787 E 156TH ST",
+          "owner": "presumida"
+        },
+        {
+          "address": "916 PELHAM PKWY S",
+          "owner": "hawaiianfish"
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "1810 LORING PL S",
+          "owner": "visio1245"
+        },
+        {
+          "address": "2417 HOLLERS AVE",
+          "owner": "bossbabypurp"
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "1439 DR MARTIN L KING JR BLVD",
+          "owner": "silvercap718"
+        },
+        {
+          "address": "149 MEAGHER AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "1540 SAINT LAWRENCE AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "1553 MAYFLOWER AVE",
+          "owner": "galantos"
+        },
+        {
+          "address": "16 E 169TH ST",
+          "owner": "virtuallife1"
+        },
+        {
+          "address": "1835 BUSSING AVE",
+          "owner": "mjpaw"
+        },
+        {
+          "address": "1866 BATHGATE AVE",
+          "owner": "crashdelta"
+        },
+        {
+          "address": "2118 ELLIS AVE",
+          "owner": "buffalos70"
+        },
+        {
+          "address": "2118 ELLIS AVE",
+          "owner": "buffalos70"
+        },
+        {
+          "address": "2132 WALLACE AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "2259 EDSALL AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "229 SWINTON AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "2381 BATHGATE AVE",
+          "owner": "smith2vr"
+        },
+        {
+          "address": "240 BUTTRICK AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "2420 DAVIDSON AVE",
+          "owner": "tacocart"
+        },
+        {
+          "address": "2465 GRAND CONCOURSE",
+          "owner": "swisspower"
+        },
+        {
+          "address": "2546 BAILEY AVE",
+          "owner": "ronnmic"
+        },
+        {
+          "address": "2622 ARLINGTON AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "2700 NETHERLAND AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "2709 ARLINGTON AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "2716 FAIRFIELD AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "2735 HENRY HUDSON PKWY",
+          "owner": "happyjack"
+        },
+        {
+          "address": "2740 NETHERLAND AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "2765 EDGEHILL AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "2785 ARLINGTON AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "285 BALCOM AVE",
+          "owner": "wolfwarner"
+        },
+        {
+          "address": "2977 HARDING AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "3000 ARLINGTON AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3000 NETHERLAND AVE",
+          "owner": "crapulence"
+        },
+        {
+          "address": "3024 PALISADE AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3050 FAIRFIELD AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3101 HENRY HUDSON PKWY",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3103 ARLINGTON AVE",
+          "owner": "crapulence"
+        },
+        {
+          "address": "3103 FAIRFIELD AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3120 PALISADE AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3125 INDEPENDENCE AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3135 JOHNSON AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3500 WHITE PLAINS RD",
+          "owner": "jahmoney"
+        },
+        {
+          "address": "41 CITY ISLAND AVE",
+          "owner": "cypherburn"
+        },
+        {
+          "address": "465 E 188TH ST",
+          "owner": "bx21"
+        },
+        {
+          "address": "510 KAPPOCK ST",
+          "owner": "shaudi"
+        },
+        {
+          "address": "533 E 139TH ST",
+          "owner": "slaweksk9"
+        },
+        {
+          "address": "540 W 231ST ST",
+          "owner": "happyjack"
+        },
+        {
+          "address": "560 KAPPOCK ST",
+          "owner": "happyjack"
+        },
+        {
+          "address": "602 W 231ST ST",
+          "owner": "happyjack"
+        },
+        {
+          "address": "625 W 227TH ST",
+          "owner": "happyjack"
+        },
+        {
+          "address": "655 BURKE AVE",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "671 E 213TH ST",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "680 W 232ND ST",
+          "owner": "happyjack"
+        },
+        {
+          "address": "708 E 216TH ST",
+          "owner": "darkbloom"
+        },
+        {
+          "address": "730 COSTER ST",
+          "owner": "nf_holdings"
+        },
+        {
+          "address": "740 E 178TH ST",
+          "owner": "barberzjb"
+        },
+        {
+          "address": "747 W 231ST ST",
+          "owner": "happyjack"
+        },
+        {
+          "address": "75 E 190TH ST",
+          "owner": "gungaginga"
+        },
+        {
+          "address": "825 GARRISON AVE",
+          "owner": "drako1224"
+        },
+        {
+          "address": "85 MCCLELLAN ST",
+          "owner": "papaganouche"
+        },
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "819 HOLLYWOOD AVE",
+          "owner": "twilk"
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "160 MARINE ST",
+          "owner": "rittergil"
+        }
+      ]
+    },
+    {
+      "name": "Camp World",
+      "addresses": [
+        {
+          "address": "647 BRYANT AVE",
+          "owner": "happymfr"
+        }
+      ]
+    },
+    {
+      "name": "Candy shop",
+      "addresses": [
+        {
+          "address": "2776 PARKVIEW TER",
+          "owner": "rittergil"
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1155 EVERGREEN AVE",
+          "owner": "johnhall144"
+        },
+        {
+          "address": "1163 THROGGMORTON AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "1211 STADIUM AVE",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "240 BUTTRICK AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "2720 GRAND CONCOURSE",
+          "owner": "betz25"
+        },
+        {
+          "address": "2781 ARLINGTON AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3035 NETHERLAND AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3160 WISSMAN AVE",
+          "owner": "psychosays"
+        },
+        {
+          "address": "411 E 154TH ST",
+          "owner": "rittergil"
+        },
+        {
+          "address": "626 PELHAM PKWY S",
+          "owner": "morecheese"
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "374 W 255TH ST",
+          "owner": "johnwolt"
+        }
+      ]
+    },
+    {
+      "name": "Clinic",
+      "addresses": [
+        {
+          "address": "3001 HENRY HUDSON PKWY",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "121 BRUCKNER BLVD",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "163 W 231ST ST",
+          "owner": "vsilly"
+        },
+        {
+          "address": "227 E 178TH ST",
+          "owner": "slaweksk9"
+        },
+        {
+          "address": "279 E 149TH ST",
+          "owner": "thailaunt"
+        },
+        {
+          "address": "300 E FORDHAM RD",
+          "owner": "acid_pl"
+        },
+        {
+          "address": "3060 ALBANY CRES",
+          "owner": "jakibaruh"
+        },
+        {
+          "address": "3346 BRONX BLVD",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "384 GRAND CONCOURSE",
+          "owner": "bafzer"
+        },
+        {
+          "address": "626 W 254TH ST",
+          "owner": "fakhrizk"
+        },
+        {
+          "address": "631 E 221ST ST",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "631 E 221ST ST",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "717 SOUTHERN BLVD",
+          "owner": "smat5577"
+        },
+        {
+          "address": "80 SCHOFIELD ST",
+          "owner": "lilli_field"
+        },
+        {
+          "address": "900 VAN NEST AVE",
+          "owner": "rittes"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "122 PILOT ST",
+          "owner": "scholes"
+        },
+        {
+          "address": "1456 SHORE DR",
+          "owner": "ba88"
+        },
+        {
+          "address": "1630 KENNELLWORTH PL",
+          "owner": "tami03"
+        },
+        {
+          "address": "1865 BRUCKNER BLVD",
+          "owner": "marcus0404"
+        },
+        {
+          "address": "1975A BIRCHALL AVE",
+          "owner": "delpatrons"
+        },
+        {
+          "address": "2182 BARNES AVE",
+          "owner": "quick_flip"
+        },
+        {
+          "address": "2754 CLAFLIN AVE",
+          "owner": "rawal"
+        },
+        {
+          "address": "3031 BAILEY AVE",
+          "owner": "bendaughter"
+        },
+        {
+          "address": "3800 WALDO AVE",
+          "owner": "strucker"
+        },
+        {
+          "address": "4 PEACE ST",
+          "owner": "strucker"
+        },
+        {
+          "address": "4612 MURDOCK AVE",
+          "owner": "exmeta"
+        },
+        {
+          "address": "530 E 159TH ST",
+          "owner": "firestarter"
+        },
+        {
+          "address": "599 GRAND CONCOURSE",
+          "owner": "fair"
+        },
+        {
+          "address": "616 E 139TH ST",
+          "owner": "jl1848"
+        },
+        {
+          "address": "641 LYDIG AVE",
+          "owner": "hawaiianfish"
+        },
+        {
+          "address": "707 CLARENCE AVE",
+          "owner": "musicmnd"
+        },
+        {
+          "address": "708 E 216TH ST",
+          "owner": "darkbloom"
+        },
+        {
+          "address": "75 E 190TH ST",
+          "owner": "gungaginga"
+        },
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "3111 HENRY HUDSON PKWY",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Cornerstone Barbershop",
+      "addresses": [
+        {
+          "address": "1260 SEDGWICK AVE",
+          "owner": "matte128"
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "3135 JOHNSON AVE",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "1865 BRUCKNER BLVD",
+          "owner": "marcus0404"
+        },
+        {
+          "address": "2157 WHITE PLAINS RD",
+          "owner": "morecheese"
+        },
+        {
+          "address": "641 LYDIG AVE",
+          "owner": "hawaiianfish"
+        }
+      ]
+    },
+    {
+      "name": "Deep Fillings Empanadas",
+      "addresses": [
+        {
+          "address": "186 FORDHAM ST",
+          "owner": "flexrip"
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "2199 HOLLAND AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "3001 HENRY HUDSON PKWY",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Dollar Store",
+      "addresses": [
+        {
+          "address": "2157 WHITE PLAINS RD",
+          "owner": "morecheese"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "127 HORTON ST",
+          "owner": "kragar"
+        },
+        {
+          "address": "1948 POWELL AVE",
+          "owner": "clarky260"
+        },
+        {
+          "address": "2032 HERMANY AVE",
+          "owner": "andyfulmer7"
+        },
+        {
+          "address": "221 E 201ST ST",
+          "owner": "chiun307"
+        },
+        {
+          "address": "931 E 174TH ST",
+          "owner": "rawal"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "127 HORTON ST",
+          "owner": "kragar"
+        },
+        {
+          "address": "221 E 201ST ST",
+          "owner": "chiun307"
+        },
+        {
+          "address": "3230 RANDOLPH PL",
+          "owner": "munny"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant",
+      "addresses": [
+        {
+          "address": "123 HORTON ST",
+          "owner": "bildo"
+        },
+        {
+          "address": "740 E 178TH ST",
+          "owner": "barberzjb"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique",
+      "addresses": [
+        {
+          "address": "123 HORTON ST",
+          "owner": "bildo"
+        },
+        {
+          "address": "3230 RANDOLPH PL",
+          "owner": "munny"
+        },
+        {
+          "address": "533 MINNIEFORD AVE",
+          "owner": "happymfr"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Little Havana Grill Edition",
+      "addresses": [
+        {
+          "address": "740 E 178TH ST",
+          "owner": "barberzjb"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store",
+      "addresses": [
+        {
+          "address": "127 HORTON ST",
+          "owner": "kragar"
+        },
+        {
+          "address": "2005 MONTEREY AVE",
+          "owner": "rawal"
+        },
+        {
+          "address": "210 BLAIR AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Money Exchange Edition",
+      "addresses": [
+        {
+          "address": "81 WINTERS ST",
+          "owner": "bildo"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon",
+      "addresses": [
+        {
+          "address": "123 HORTON ST",
+          "owner": "bildo"
+        },
+        {
+          "address": "3230 RANDOLPH PL",
+          "owner": "munny"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy",
+      "addresses": [
+        {
+          "address": "252 BUTTRICK AVE",
+          "owner": "happymfr"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "3103 ARLINGTON AVE",
+          "owner": "crapulence"
+        },
+        {
+          "address": "81 WINTERS ST",
+          "owner": "bildo"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Yeehaw Outfitters Edition",
+      "addresses": [
+        {
+          "address": "81 WINTERS ST",
+          "owner": "bildo"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Store",
+      "addresses": [
+        {
+          "address": "160 BUSH ST",
+          "owner": "papaganouche"
+        },
+        {
+          "address": "2734 INDEPENDENCE AVE",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "2694 SCHURZ AVE",
+          "owner": "thegoldsmith"
+        },
+        {
+          "address": "2720 GRAND CONCOURSE",
+          "owner": "betz25"
+        },
+        {
+          "address": "601 KAPPOCK ST",
+          "owner": "happyjack"
+        },
+        {
+          "address": "750 PELHAM PKWY S",
+          "owner": "morecheese"
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "1007 BRINSMADE AVE",
+          "owner": "swarley129"
+        },
+        {
+          "address": "2157 WHITE PLAINS RD",
+          "owner": "morecheese"
+        },
+        {
+          "address": "239 HOSMER AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "415 CITY ISLAND AVE",
+          "owner": "kveinvest_"
+        },
+        {
+          "address": "70 FORDHAM ST",
+          "owner": "swarley129"
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "60 KNOLLS CRES",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "3135 JOHNSON AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3431 WHITE PLAINS RD",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "72 SCHOFIELD ST",
+          "owner": "swarley129"
+        },
+        {
+          "address": "737 HUNTS POINT AVE",
+          "owner": "nf_holdings"
+        },
+        {
+          "address": "953 ALDUS ST",
+          "owner": "lupros"
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "75 E 190TH ST",
+          "owner": "gungaginga"
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "2835 BARKLEY AVE",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "1053 E GUN HILL RD",
+          "owner": "slaweksk9"
+        },
+        {
+          "address": "2074 WALLACE AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "244 ROBINSON AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "2470 ROHR PL",
+          "owner": "happymfr"
+        },
+        {
+          "address": "2571 POPLAR ST",
+          "owner": "papaganouche"
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1001 HOME ST",
+          "owner": "rittergil"
+        },
+        {
+          "address": "1181 NELSON AVE",
+          "owner": "trendyprop"
+        },
+        {
+          "address": "1266 OLMSTEAD AVE",
+          "owner": "adg0"
+        },
+        {
+          "address": "2090 BARTOW AVE",
+          "owner": "bossbabypurp"
+        },
+        {
+          "address": "3133 ARLINGTON AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3547 WILLETT AVE",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "3800 WALDO AVE",
+          "owner": "strucker"
+        },
+        {
+          "address": "5776 PALISADE AVE",
+          "owner": "jagan1988"
+        }
+      ]
+    },
+    {
+      "name": "Hardware Store",
+      "addresses": [
+        {
+          "address": "2601 HENRY HUDSON PKWY",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "2074 WALLACE AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "3001 HENRY HUDSON PKWY",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "708 E 216TH ST",
+          "owner": "darkbloom"
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1107 BRYANT AVE",
+          "owner": "szachmat71"
+        },
+        {
+          "address": "2828 HARDING AVE",
+          "owner": "rooblemax"
+        },
+        {
+          "address": "62 PELL PL",
+          "owner": "rittergil"
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "1158 BOYNTON AVE",
+          "owner": "johnhall144"
+        },
+        {
+          "address": "1260 SEDGWICK AVE",
+          "owner": "matte128"
+        },
+        {
+          "address": "216 WILLIS AVE",
+          "owner": "dolphin1965"
+        },
+        {
+          "address": "419 QUINCY AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "3354 COUNTRY CLUB RD",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "1057 E 227TH ST",
+          "owner": "jaygee3454"
+        },
+        {
+          "address": "1251 STADIUM AVE",
+          "owner": "thegoldsmith"
+        },
+        {
+          "address": "2826 BARKLEY AVE",
+          "owner": "swarley129"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "280 REVERE AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "666 MINNIEFORD AVE",
+          "owner": "swarley129"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1518 MACOMBS RD",
+          "owner": "happymfr"
+        },
+        {
+          "address": "2114 DALY AVE",
+          "owner": "eddielie"
+        },
+        {
+          "address": "3354 BRONX BLVD",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "3436 EDSON AVE",
+          "owner": "exmeta"
+        },
+        {
+          "address": "4254 THROGGS NECK EXPY",
+          "owner": "swarley129"
+        },
+        {
+          "address": "639 WILCOX AVE",
+          "owner": "rooblemax"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "3354 COUNTRY CLUB RD",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "344 BAYCHESTER AVE",
+          "owner": "bossbabypurp"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "1104 ESPLANADE AVE",
+          "owner": "vulcain22"
+        },
+        {
+          "address": "1145 HOE AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "1461 CROSBY AVE",
+          "owner": "oak6"
+        },
+        {
+          "address": "1585 WASHINGTON AVE",
+          "owner": "3dwonder"
+        },
+        {
+          "address": "1658 YATES AVE",
+          "owner": "vexl"
+        },
+        {
+          "address": "2826 BARKLEY AVE",
+          "owner": "swarley129"
+        },
+        {
+          "address": "300 E FORDHAM RD",
+          "owner": "acid_pl"
+        },
+        {
+          "address": "3231 BARKER AVE",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "3354 COUNTRY CLUB RD",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "3358 BRONX BLVD",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "46 PILOT ST",
+          "owner": "abhi1b"
+        },
+        {
+          "address": "510 KAPPOCK ST",
+          "owner": "shaudi"
+        },
+        {
+          "address": "763 FOX ST",
+          "owner": "stevensotobx"
+        },
+        {
+          "address": "797 BARTHOLDI ST",
+          "owner": "goodwill"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "1007 BRINSMADE AVE",
+          "owner": "swarley129"
+        },
+        {
+          "address": "2199 HOLLAND AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "2961 HARDING AVE",
+          "owner": "l_slack"
+        },
+        {
+          "address": "609 KAPPOCK ST",
+          "owner": "happyjack"
+        },
+        {
+          "address": "622 VINCENT AVE",
+          "owner": "cumal"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "1832 BOGART AVE",
+          "owner": "rasshu"
+        },
+        {
+          "address": "2090 BRONXDALE AVE",
+          "owner": "hawaiianfish"
+        },
+        {
+          "address": "2720 GRAND CONCOURSE",
+          "owner": "betz25"
+        },
+        {
+          "address": "444 CALHOUN AVE",
+          "owner": "happymfr"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "2420 DAVIDSON AVE",
+          "owner": "tacocart"
+        },
+        {
+          "address": "2601 HENRY HUDSON PKWY",
+          "owner": "happyjack"
+        },
+        {
+          "address": "70 FORDHAM ST",
+          "owner": "swarley129"
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "531 TIFFANY ST",
+          "owner": "vrchessmastr"
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "620 W 227TH ST",
+          "owner": "happyjack"
+        },
+        {
+          "address": "1615 DR MARTIN L KING JR BLVD",
+          "owner": "jedu74"
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Zenith Terminal",
+      "addresses": [
+        {
+          "address": "2742 DEWEY AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "1630 BRUCKNER BLVD",
+          "owner": "johnhall144"
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "2125 HOLLAND AVE",
+          "owner": "morecheese"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "1165 EVERGREEN AVE",
+          "owner": "johnhall144"
+        },
+        {
+          "address": "2751 MICKLE AVE",
+          "owner": "daystraders"
+        },
+        {
+          "address": "510 KAPPOCK ST",
+          "owner": "shaudi"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "3103 ARLINGTON AVE",
+          "owner": "crapulence"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "2751 MICKLE AVE",
+          "owner": "daystraders"
+        },
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition building",
+      "addresses": [
+        {
+          "address": "2327 LAFAYETTE AVE",
+          "owner": "johnhall144"
+        },
+        {
+          "address": "3060 LAWTON AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "510 KAPPOCK ST",
+          "owner": "shaudi"
+        },
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        },
+        {
+          "address": "181 W TREMONT AVE",
+          "owner": "jah15"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique",
+      "addresses": [
+        {
+          "address": "72 SCHOFIELD ST",
+          "owner": "swarley129"
+        },
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition building",
+      "addresses": [
+        {
+          "address": "1165 EVERGREEN AVE",
+          "owner": "johnhall144"
+        },
+        {
+          "address": "2327 LAFAYETTE AVE",
+          "owner": "johnhall144"
+        },
+        {
+          "address": "2751 MICKLE AVE",
+          "owner": "daystraders"
+        },
+        {
+          "address": "3025 TIEMANN AVE",
+          "owner": "mjpaw"
+        },
+        {
+          "address": "3025 TIEMANN AVE",
+          "owner": "mjpaw"
+        },
+        {
+          "address": "72 SCHOFIELD ST",
+          "owner": "swarley129"
+        },
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "Mall of Upland",
+      "addresses": [
+        {
+          "address": "1630 BRUCKNER BLVD",
+          "owner": "johnhall144"
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "50 W MOUNT EDEN AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "620 W 227TH ST",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Mile's Popcorn",
+      "addresses": [
+        {
+          "address": "263 REYNOLDS AVE",
+          "owner": "lilli_field"
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "3050 FAIRFIELD AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "2501 GRAND CONCOURSE",
+          "owner": "pelzin"
+        },
+        {
+          "address": "740 ALLERTON AVE",
+          "owner": "moonlitocean"
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "2680 SCHURZ AVE",
+          "owner": "thegoldsmith"
+        },
+        {
+          "address": "317 E 178TH ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "510 KAPPOCK ST",
+          "owner": "shaudi"
+        },
+        {
+          "address": "740 W 232ND ST",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Musical Instrument Store",
+      "addresses": [
+        {
+          "address": "2039 CRUGER AVE",
+          "owner": "morecheese"
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "1040 LOGAN AVE",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "8 RIVERCREST RD",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Nathan's Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "1965 CHATTERTON AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "2199 HOLLAND AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "625 LYDIG AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "731 WILCOX AVE",
+          "owner": "happymfr"
+        }
+      ]
+    },
+    {
+      "name": "Natural History Museum",
+      "addresses": [
+        {
+          "address": "2727 PALISADE AVE",
+          "owner": "flow09"
+        }
+      ]
+    },
+    {
+      "name": "Neon Glide Roller Rink",
+      "addresses": [
+        {
+          "address": "384 E 194TH ST",
+          "owner": "grud09"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "1153 HOE AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "2157 BOGART AVE",
+          "owner": "rooblemax"
+        },
+        {
+          "address": "323 CONCORD AVE",
+          "owner": "mushyfarmer1"
+        },
+        {
+          "address": "4254 THROGGS NECK EXPY",
+          "owner": "swarley129"
+        },
+        {
+          "address": "642 LELAND AVE",
+          "owner": "metamorph19"
+        },
+        {
+          "address": "6477 BROADWAY",
+          "owner": "laban"
+        },
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "323 E 198TH ST",
+          "owner": "leadhead"
+        }
+      ]
+    },
+    {
+      "name": "Nomi Sushi Bar",
+      "addresses": [
+        {
+          "address": "215 REYNOLDS AVE",
+          "owner": "lilli_field"
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "1190 LONGWOOD AVE",
+          "owner": "kveinvest_"
+        },
+        {
+          "address": "1190 LONGWOOD AVE",
+          "owner": "kveinvest_"
+        },
+        {
+          "address": "2041 HOLLAND AVE",
+          "owner": "skip720"
+        },
+        {
+          "address": "3077 CROSS BRONX EXPY",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "160 MARINE ST",
+          "owner": "rittergil"
+        },
+        {
+          "address": "440 QUINCY AVE",
+          "owner": "happymfr"
+        }
+      ]
+    },
+    {
+      "name": "Performing Arts Center",
+      "addresses": [
+        {
+          "address": "1010 E 178TH ST",
+          "owner": "rawal"
+        },
+        {
+          "address": "2132 WALLACE AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "2621 PALISADE AVE",
+          "owner": "flow09"
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "3180 BAISLEY AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "4355 E TREMONT AVE",
+          "owner": "munny"
+        },
+        {
+          "address": "925 CLARENCE AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Pho Whoa",
+      "addresses": [
+        {
+          "address": "3323 PALMER AVE",
+          "owner": "omartugy"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "1107 BRYANT AVE",
+          "owner": "szachmat71"
+        },
+        {
+          "address": "1390 BOSTON RD",
+          "owner": "happymfr"
+        },
+        {
+          "address": "1889 BRUCKNER BLVD",
+          "owner": "marcus0404"
+        },
+        {
+          "address": "6 RIVERCREST RD",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "740 E 178TH ST",
+          "owner": "barberzjb"
+        }
+      ]
+    },
+    {
+      "name": "Police Detention center",
+      "addresses": [
+        {
+          "address": "3680 E TREMONT AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "2711 HENRY HUDSON PKWY",
+          "owner": "happyjack"
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "2070 BRONX PARK E",
+          "owner": "morecheese"
+        },
+        {
+          "address": "3161 WISSMAN AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "3755 E TREMONT AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "4110 EDSON AVE",
+          "owner": "slaweksk9"
+        },
+        {
+          "address": "494 JACKSON AVE",
+          "owner": "wolfwarner"
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "1515 HONE AVE",
+          "owner": "deltafox"
+        },
+        {
+          "address": "1548 JESUP AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "2720 GRAND CONCOURSE",
+          "owner": "betz25"
+        },
+        {
+          "address": "3020 NETHERLAND AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "3254 RAWLINS AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "3713 E TREMONT AVE",
+          "owner": "mauie"
+        },
+        {
+          "address": "4290 VIREO AVE",
+          "owner": "rittergil"
+        },
+        {
+          "address": "646 MANIDA ST",
+          "owner": "happymfr"
+        }
+      ]
+    },
+    {
+      "name": "Quickserver Surf Co",
+      "addresses": [
+        {
+          "address": "1 ROCHELLE ST",
+          "owner": "mypony"
+        }
+      ]
+    },
+    {
+      "name": "Ramen Restaurant",
+      "addresses": [
+        {
+          "address": "917 DEAN AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Salem Shawarma Kiosk",
+      "addresses": [
+        {
+          "address": "3354 COUNTRY CLUB RD",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "2848 SEDGWICK AVE",
+          "owner": "matte128"
+        },
+        {
+          "address": "4254 THROGGS NECK EXPY",
+          "owner": "swarley129"
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "228 BUTTRICK AVE",
+          "owner": "datanasov"
+        },
+        {
+          "address": "261 REYNOLDS AVE",
+          "owner": "lilli_field"
+        },
+        {
+          "address": "3307 LURTING AVE",
+          "owner": "galantos"
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "186 CARROLL ST",
+          "owner": "lilli_field"
+        },
+        {
+          "address": "2155 PAULDING AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "1774 POPHAM AVE",
+          "owner": "jah15"
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "2165 MATTHEWS AVE",
+          "owner": "mralanc"
+        },
+        {
+          "address": "2287 JOHNSON AVE",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "2750 NETHERLAND AVE",
+          "owner": "happyjack"
+        },
+        {
+          "address": "342 BARRETTO ST",
+          "owner": "phistr"
+        },
+        {
+          "address": "407 LONGFELLOW AVE",
+          "owner": "obiwanpr"
+        },
+        {
+          "address": "631 TIFFANY ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "868 FAILE ST",
+          "owner": "jah15"
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "1061 BRINSMADE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "2055 CRUGER AVE",
+          "owner": "morecheese"
+        },
+        {
+          "address": "3150 SCHLEY AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "80 BAY ST",
+          "owner": "masschef"
+        }
+      ]
+    },
+    {
+      "name": "Steakhouse",
+      "addresses": [
+        {
+          "address": "1480 POPHAM AVE",
+          "owner": "jah15"
+        }
+      ]
+    },
+    {
+      "name": "Sunglass Shack",
+      "addresses": [
+        {
+          "address": "740 E 178TH ST",
+          "owner": "barberzjb"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "1266 OLMSTEAD AVE",
+          "owner": "adg0"
+        },
+        {
+          "address": "2180 BRONX PARK E",
+          "owner": "morecheese"
+        },
+        {
+          "address": "5247 ARLINGTON AVE",
+          "owner": "shambamming1"
+        },
+        {
+          "address": "525 W 236TH ST",
+          "owner": "crypto_flip"
+        },
+        {
+          "address": "609 KAPPOCK ST",
+          "owner": "happyjack"
+        },
+        {
+          "address": "900 VAN NEST AVE",
+          "owner": "rittes"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "3305 COUNTRY CLUB RD",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "SynthTag Laser Tag",
+      "addresses": [
+        {
+          "address": "2730 BRUCKNER BLVD",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "3400 PAUL AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "740 E 178TH ST",
+          "owner": "barberzjb"
+        },
+        {
+          "address": "951 RIVER AVE",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Escape",
+      "addresses": [
+        {
+          "address": "2125 HOLLAND AVE",
+          "owner": "morecheese"
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Crust Pizza",
+      "addresses": [
+        {
+          "address": "465 E 188TH ST",
+          "owner": "bx21"
+        }
+      ]
+    },
+    {
+      "name": "The Golden Vault Bank",
+      "addresses": [
+        {
+          "address": "1184 EVERGREEN AVE",
+          "owner": "happymfr"
+        }
+      ]
+    },
+    {
+      "name": "The Harvest Oven",
+      "addresses": [
+        {
+          "address": "5021 ISELIN AVE",
+          "owner": "happymfr"
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "1101 E 221ST ST",
+          "owner": "iamlegendary"
+        },
+        {
+          "address": "1240 JEROME AVE",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "259 REYNOLDS AVE",
+          "owner": "lilli_field"
+        }
+      ]
+    },
+    {
+      "name": "The Upland Needle",
+      "addresses": [
+        {
+          "address": "3355 COUNTRY CLUB RD",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Theater",
+      "addresses": [
+        {
+          "address": "725 BRADY AVE",
+          "owner": "morecheese"
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "641 E 220TH ST",
+          "owner": "lopsidedm"
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "3354 COUNTRY CLUB RD",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "University",
+      "addresses": [
+        {
+          "address": "2742 DEWEY AVE",
+          "owner": "teeem"
+        }
+      ]
+    }
+  ]
+}

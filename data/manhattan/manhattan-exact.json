@@ -1,0 +1,5471 @@
+{
+  "id": "manhattan",
+  "name": "Manhattan",
+  "buildings": [
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "2 PARK AVE",
+          "owner": "california"
+        },
+        {
+          "address": "201 W 72ND ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "210 W 70TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "441 CONVENT AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Antique Store",
+      "addresses": [
+        {
+          "address": "38 ST NICHOLAS PLACE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "313 8TH AVE",
+          "owner": "mrfr"
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "1 MORNINGSIDE DR",
+          "owner": "lakhe"
+        },
+        {
+          "address": "140 MORNINGSIDE AVENUE",
+          "owner": "blasiapinto"
+        },
+        {
+          "address": "147 WEST 127 STREET",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "204 W 94TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "308 W 94TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "480 CONVENT AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "53 E 91ST ST",
+          "owner": "wagon_master"
+        },
+        {
+          "address": "53 WEST 14 STREET",
+          "owner": "tonto1"
+        },
+        {
+          "address": "580 ACADEMY ST",
+          "owner": "rottentot"
+        }
+      ]
+    },
+    {
+      "name": "Art Gallery",
+      "addresses": [
+        {
+          "address": "380 RIVERSIDE DR",
+          "owner": "papillon777"
+        },
+        {
+          "address": "93 GANSEVOORT ST",
+          "owner": "diade5"
+        }
+      ]
+    },
+    {
+      "name": "Art Museum",
+      "addresses": [
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "277 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "318 WEST HOUSTON STREET",
+          "owner": "ferangisage"
+        },
+        {
+          "address": "93 GANSEVOORT ST",
+          "owner": "diade5"
+        },
+        {
+          "address": "945 MADISON AVE",
+          "owner": "sunstar"
+        }
+      ]
+    },
+    {
+      "name": "Assisted Living Center",
+      "addresses": [
+        {
+          "address": "209 SULLIVAN STREET",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "20 MALCOLM X BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "200 W 70TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "452 W 149TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "571 11 AVENUE",
+          "owner": "skip720"
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "111 EAST 118 STREET",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "412 W 148TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "480 WEST END AVENUE",
+          "owner": "sunstar"
+        },
+        {
+          "address": "571 11 AVENUE",
+          "owner": "skip720"
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "1 MORNINGSIDE DR",
+          "owner": "lakhe"
+        },
+        {
+          "address": "127 PRINCE ST",
+          "owner": "uptaxidi"
+        },
+        {
+          "address": "131 W 85TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "134 GRAND ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "1427 YORK AVE",
+          "owner": "upld"
+        },
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "20 BETHUNE ST",
+          "owner": "ste34"
+        },
+        {
+          "address": "2850 FREDERICK DOUGLASS BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "347 MANHATTAN AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "348 LEXINGTON AVENUE",
+          "owner": "four20"
+        },
+        {
+          "address": "40 PRINCE ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "407 E 12TH ST",
+          "owner": "darkbloom"
+        },
+        {
+          "address": "410 EAST 52 STREET",
+          "owner": "yk2012"
+        },
+        {
+          "address": "420 W 47TH ST",
+          "owner": "wilsonfisk"
+        },
+        {
+          "address": "441 W END AVE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "460 CONVENT AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "4780 BROADWAY",
+          "owner": "wolliballa"
+        },
+        {
+          "address": "525 W 22ND ST",
+          "owner": "tukii5"
+        },
+        {
+          "address": "72 WEST 116 STREET",
+          "owner": "agoodcuppa"
+        },
+        {
+          "address": "89 RIVINGTON ST",
+          "owner": "darkbloom"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1721 AMSTERDAM AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1961 BROADWAY",
+          "owner": "hermess1"
+        },
+        {
+          "address": "201 VARICK ST",
+          "owner": "teaspoon23"
+        },
+        {
+          "address": "530 E 72ND ST",
+          "owner": "marcosjoe"
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "222 BROADWAY",
+          "owner": "skip720"
+        },
+        {
+          "address": "251 CENTRAL PARK W",
+          "owner": "tosshed"
+        },
+        {
+          "address": "300 PARK AVE",
+          "owner": "majicman"
+        },
+        {
+          "address": "400 W 110TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "509 LA GUARDIA PLACE",
+          "owner": "snowone"
+        },
+        {
+          "address": "855 PARK AVENUE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "101 EAST 115 STREET",
+          "owner": "garot0"
+        },
+        {
+          "address": "115 VERMILYEA AVE",
+          "owner": "lyon96"
+        },
+        {
+          "address": "125 W 124TH ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "151 ALLEN ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "1891 PARK AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "209 E 7TH ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "235 E 117TH ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "24 JOHN ST",
+          "owner": "azam92"
+        },
+        {
+          "address": "2496 FREDERICK DOUGLASS BLVD",
+          "owner": "rottentot"
+        },
+        {
+          "address": "314 W 77TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "333 PARK AVE S",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "465 W 150TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "50 HOWARD ST",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "Barn & Nobles",
+      "addresses": [
+        {
+          "address": "323 W 83RD ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "4720 BROADWAY",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Beachside Taco's",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Big Fish Balls",
+      "addresses": [
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "Bike Shop",
+      "addresses": [
+        {
+          "address": "167 CLAREMONT AVENUE",
+          "owner": "papillon777"
+        },
+        {
+          "address": "733 E 5TH ST",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Black Cat Curiosities Shop",
+      "addresses": [
+        {
+          "address": "260 WEST STREET",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "106 MORNINGSIDE DR",
+          "owner": "quest"
+        },
+        {
+          "address": "113 7TH AVE",
+          "owner": "quick_flip"
+        },
+        {
+          "address": "125 E 4TH ST",
+          "owner": "pelzin"
+        },
+        {
+          "address": "140 MORNINGSIDE AVENUE",
+          "owner": "blasiapinto"
+        },
+        {
+          "address": "144 W 144TH ST",
+          "owner": "youichi"
+        },
+        {
+          "address": "150 AMSTERDAM AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "155 WOOSTER ST",
+          "owner": "vthokie2008"
+        },
+        {
+          "address": "1724 BROADWAY",
+          "owner": "abseper"
+        },
+        {
+          "address": "190 PRINCE ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "1912 1 AVENUE",
+          "owner": "jabber"
+        },
+        {
+          "address": "1982 LEXINGTON AVE",
+          "owner": "hawaiianfish"
+        },
+        {
+          "address": "2 CORNELIA ST",
+          "owner": "farkwad85"
+        },
+        {
+          "address": "204 E 112TH ST",
+          "owner": "charazy"
+        },
+        {
+          "address": "220 W 111TH ST",
+          "owner": "velo"
+        },
+        {
+          "address": "2236 AMSTERDAM AVE",
+          "owner": "pelzin"
+        },
+        {
+          "address": "226 LAFAYETTE ST",
+          "owner": "tukii5"
+        },
+        {
+          "address": "23 2ND AVE",
+          "owner": "bootjesss"
+        },
+        {
+          "address": "259 BROOME STREET",
+          "owner": "pankov"
+        },
+        {
+          "address": "276 5TH AVE",
+          "owner": "metabeast"
+        },
+        {
+          "address": "2850 FREDERICK DOUGLASS BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "300 SPRING ST",
+          "owner": "teaspoon23"
+        },
+        {
+          "address": "322 W 57TH ST",
+          "owner": "abseper"
+        },
+        {
+          "address": "322 W 57TH ST",
+          "owner": "abseper"
+        },
+        {
+          "address": "338 MALCOLM X BLVD",
+          "owner": "luke1"
+        },
+        {
+          "address": "3703 HARLEM RIVER DRVWY",
+          "owner": "the57student"
+        },
+        {
+          "address": "39 CLAREMONT AVE",
+          "owner": "pelzin"
+        },
+        {
+          "address": "404 AUDUBON AVE",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "410 EAST 52 STREET",
+          "owner": "yk2012"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        },
+        {
+          "address": "434 W 19TH ST",
+          "owner": "kilasae"
+        },
+        {
+          "address": "480 MALCOLM X BLVD",
+          "owner": "alpatch"
+        },
+        {
+          "address": "502 WEST 134 STREET",
+          "owner": "fftrinupland"
+        },
+        {
+          "address": "52 E 13TH ST",
+          "owner": "snowone"
+        },
+        {
+          "address": "53 WEST 14 STREET",
+          "owner": "tonto1"
+        },
+        {
+          "address": "570 W 204TH ST",
+          "owner": "matos780"
+        },
+        {
+          "address": "603 WASHINGTON STREET",
+          "owner": "xaocc"
+        },
+        {
+          "address": "62 W 47TH ST",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "620 W 47TH ST",
+          "owner": "velo"
+        },
+        {
+          "address": "686 ACADEMY ST",
+          "owner": "plasty"
+        },
+        {
+          "address": "71 NASSAU ST",
+          "owner": "ashleya"
+        },
+        {
+          "address": "777 AVENUE OF THE AMERICAS",
+          "owner": "warlord"
+        },
+        {
+          "address": "836 BROADWAY",
+          "owner": "abseper"
+        },
+        {
+          "address": "920 AMSTERDAM AVE",
+          "owner": "caltradingco"
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "10 W 93RD ST",
+          "owner": "euhporiz"
+        },
+        {
+          "address": "1004 2ND AVE",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "104 SOUTH ST",
+          "owner": "zolaandcody"
+        },
+        {
+          "address": "11 W 69TH ST",
+          "owner": "agoodcuppa"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "246 8TH AVE",
+          "owner": "euhporiz"
+        },
+        {
+          "address": "633 MALCOLM X BLVD",
+          "owner": "euhporiz"
+        },
+        {
+          "address": "76B W 225TH ST",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "1 MORNINGSIDE DR",
+          "owner": "lakhe"
+        },
+        {
+          "address": "306 W 97TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "460 W 147TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "525 W END AVE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Brewery",
+      "addresses": [
+        {
+          "address": "1763 AMSTERDAM AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "310 W 72ND ST",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Burger Pavilion",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "458 W 37TH ST",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "100 MORNINGSIDE DR",
+          "owner": "quest"
+        },
+        {
+          "address": "1220 PARK AVE",
+          "owner": "majicman"
+        },
+        {
+          "address": "1231 3 AVENUE",
+          "owner": "nashyrata"
+        },
+        {
+          "address": "135 7 AVENUE",
+          "owner": "majicman"
+        },
+        {
+          "address": "143 E 43RD ST",
+          "owner": "yk2012"
+        },
+        {
+          "address": "1474 SAINT NICHOLAS AVE",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "153 W 36TH ST",
+          "owner": "cheezy_poof"
+        },
+        {
+          "address": "154 CHRISTOPHER ST",
+          "owner": "crypdod"
+        },
+        {
+          "address": "1673 LEXINGTON AVE",
+          "owner": "smat5577"
+        },
+        {
+          "address": "1708 BROADWAY",
+          "owner": "abseper"
+        },
+        {
+          "address": "176 E 123RD ST",
+          "owner": "b4c0"
+        },
+        {
+          "address": "1841 AMSTERDAM AVENUE",
+          "owner": "teeem"
+        },
+        {
+          "address": "186 W 135TH ST",
+          "owner": "scientist"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "1891 PARK AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "1911 MADISON AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "1911 MADISON AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "1915 3RD AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "1958 3RD AVE",
+          "owner": "esbar"
+        },
+        {
+          "address": "20 JOHN ST",
+          "owner": "juank20cr"
+        },
+        {
+          "address": "2026 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2129 3RD AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "215 E 59TH ST",
+          "owner": "dodo2601"
+        },
+        {
+          "address": "2253 BROADWAY",
+          "owner": "velo"
+        },
+        {
+          "address": "232 SHERMAN AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "233 BROADWAY",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "233 BROADWAY",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "2363 FREDRICK DOUGLASS BL",
+          "owner": "w35tside"
+        },
+        {
+          "address": "2393 FREDERICK DOUGLASS BLVD",
+          "owner": "sunstar"
+        },
+        {
+          "address": "246 8TH AVE",
+          "owner": "euhporiz"
+        },
+        {
+          "address": "2460 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2850 FREDERICK DOUGLASS BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "29 PELL STREET",
+          "owner": "cw01"
+        },
+        {
+          "address": "301 E 48TH ST",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "304 SPRING ST",
+          "owner": "nashyrata"
+        },
+        {
+          "address": "310 E 42ND ST",
+          "owner": "uplanddood"
+        },
+        {
+          "address": "32 PEARL ST",
+          "owner": "cw01"
+        },
+        {
+          "address": "320 PARK AVE",
+          "owner": "majicman"
+        },
+        {
+          "address": "335 E 105TH ST",
+          "owner": "nashyrata"
+        },
+        {
+          "address": "381 CONVENT AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "404 AUDUBON AVE",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "407 E 12TH ST",
+          "owner": "darkbloom"
+        },
+        {
+          "address": "410 SAINT NICHOLAS AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "410 SAINT NICHOLAS AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "417 W 145TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "42 W 73RD ST",
+          "owner": "adamantium7"
+        },
+        {
+          "address": "420 W END AVE",
+          "owner": "eyes2see"
+        },
+        {
+          "address": "425 EDGECOMBE AVENUE",
+          "owner": "teeem"
+        },
+        {
+          "address": "48 W 10TH ST",
+          "owner": "briandubdub"
+        },
+        {
+          "address": "500 RIVERSIDE DR",
+          "owner": "papillon777"
+        },
+        {
+          "address": "521A E 85TH ST",
+          "owner": "shawain"
+        },
+        {
+          "address": "53 WEST 14 STREET",
+          "owner": "tonto1"
+        },
+        {
+          "address": "533 W 147TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "557 ACADEMY ST",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "57 E 97TH ST",
+          "owner": "esbar"
+        },
+        {
+          "address": "586 W 177TH ST",
+          "owner": "mina_m010"
+        },
+        {
+          "address": "603 WASHINGTON STREET",
+          "owner": "xaocc"
+        },
+        {
+          "address": "62 W 47TH ST",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "628 WEST 125 STREET",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "670 10TH AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "88 MORNINGSIDE DR",
+          "owner": "papillon777"
+        },
+        {
+          "address": "93 GANSEVOORT ST",
+          "owner": "diade5"
+        },
+        {
+          "address": "945 MADISON AVE",
+          "owner": "sunstar"
+        },
+        {
+          "address": "98 RIVERSIDE DR",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "WEST 41 STREET",
+          "owner": "woinarsa"
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "170 AMSTERDAM AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "313 WEST 98 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "465 W 148TH ST",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Candy shop",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "320 W 84TH ST",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "10 W 93RD ST",
+          "owner": "euhporiz"
+        },
+        {
+          "address": "1004 2ND AVE",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "1004 2ND AVE",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "109 PRINCE ST",
+          "owner": "kerrich"
+        },
+        {
+          "address": "115 E 116TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "116 W 72ND ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "118 W 112TH ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "215 E 121ST ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "2226 1ST AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "231 2ND AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "238 W 56TH ST",
+          "owner": "er1ck"
+        },
+        {
+          "address": "265 CABRINI BLVD",
+          "owner": "tclands"
+        },
+        {
+          "address": "267 W 140TH ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "3 E 43RD ST",
+          "owner": "er1ck"
+        },
+        {
+          "address": "309 E 118TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "317 E 109TH ST",
+          "owner": "joe528"
+        },
+        {
+          "address": "322 7TH AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "327 W 22ND ST",
+          "owner": "dypukua"
+        },
+        {
+          "address": "396 WEST ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "450 W 147TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "515 PARK AVE",
+          "owner": "sunstar"
+        },
+        {
+          "address": "526 166TH ST",
+          "owner": "wlstyl"
+        },
+        {
+          "address": "53 CHRISTOPHER ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "579 3 AVENUE",
+          "owner": "smat5577"
+        },
+        {
+          "address": "586 W 177TH ST",
+          "owner": "mina_m010"
+        },
+        {
+          "address": "593 3RD AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "60 GRAMERCY PARK N",
+          "owner": "wagon_master"
+        },
+        {
+          "address": "606 W 113TH ST",
+          "owner": "papillon777"
+        },
+        {
+          "address": "618 W 142ND ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "625 W 152ND ST",
+          "owner": "yconnect"
+        },
+        {
+          "address": "656 SAINT NICHOLAS AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "797 3RD AVE",
+          "owner": "paulrevere"
+        },
+        {
+          "address": "80 ST NICHOLAS AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "9 FORT WASHINGTON AVE",
+          "owner": "mrhooper"
+        },
+        {
+          "address": "920 AMSTERDAM AVE",
+          "owner": "caltradingco"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "972 AVENUE OF THE AMERICAS",
+          "owner": "road1313"
+        }
+      ]
+    },
+    {
+      "name": "Cinnaboom",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "131 W 85TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "200 W 83RD ST",
+          "owner": "tukii5"
+        },
+        {
+          "address": "40 FRANKLIN STREET",
+          "owner": "tukii5"
+        },
+        {
+          "address": "40 MORNINGSIDE DRIVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "450 W 147TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "965 1ST AVE",
+          "owner": "tukii5"
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "128 PITT ST",
+          "owner": "winsome"
+        },
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "2005 MADISON AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "211 W 61ST ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "451 WEST 149 STREET",
+          "owner": "teeem"
+        },
+        {
+          "address": "53 EAST 57 STREET",
+          "owner": "rondior"
+        }
+      ]
+    },
+    {
+      "name": "Clinic",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1821 AMSTERDAM AVENUE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2005 MADISON AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "201 W 92ND ST",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "1 MORNINGSIDE DR",
+          "owner": "lakhe"
+        },
+        {
+          "address": "134 GRAND ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "1400 AVENUE OF THE AMERICAS",
+          "owner": "auscan"
+        },
+        {
+          "address": "211 W 71ST ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "23 LUDLOW ST",
+          "owner": "313grind"
+        },
+        {
+          "address": "2521 BROADWAY",
+          "owner": "velo"
+        },
+        {
+          "address": "284 5TH AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "2850 FREDERICK DOUGLASS BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "301E 14TH ST",
+          "owner": "okbrancho"
+        },
+        {
+          "address": "337 EAST 94 STREET",
+          "owner": "crypdod"
+        },
+        {
+          "address": "345 MANHATTAN AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "381 BROADWAY",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "3867 10TH AVE",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "40 W 77TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "441 W END AVE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "453 W 152ND ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "4720 BROADWAY",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "503 WEST 164 STREET",
+          "owner": "road1313"
+        },
+        {
+          "address": "606 W 113TH ST",
+          "owner": "papillon777"
+        },
+        {
+          "address": "733 E 5TH ST",
+          "owner": "hilfe"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "123 WILLIAM ST",
+          "owner": "greenturtle"
+        },
+        {
+          "address": "150 AMSTERDAM AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "151 MULBERRY ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "168 DYCKMAN ST",
+          "owner": "ballsmccloud"
+        },
+        {
+          "address": "210 E 5TH ST",
+          "owner": "vthokie2008"
+        },
+        {
+          "address": "2236 AMSTERDAM AVE",
+          "owner": "pelzin"
+        },
+        {
+          "address": "225 MALCOLM X BLVD",
+          "owner": "luke1"
+        },
+        {
+          "address": "231 W 25TH ST",
+          "owner": "rpgran"
+        },
+        {
+          "address": "276 LENOX AVENUE",
+          "owner": "jdizzim"
+        },
+        {
+          "address": "310 E 42ND ST",
+          "owner": "uplanddood"
+        },
+        {
+          "address": "322 W 57TH ST",
+          "owner": "abseper"
+        },
+        {
+          "address": "325 E 101ST",
+          "owner": "rperez192"
+        },
+        {
+          "address": "333 E 30TH ST",
+          "owner": "citizenry"
+        },
+        {
+          "address": "3703 HARLEM RIVER DRVWY",
+          "owner": "the57student"
+        },
+        {
+          "address": "38 STUYVESANT STREET",
+          "owner": "alfieri"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        },
+        {
+          "address": "451 9TH AVE",
+          "owner": "tonto1"
+        },
+        {
+          "address": "4530 BROADWAY",
+          "owner": "nrfalconbury"
+        },
+        {
+          "address": "454 EAST 51 STREET",
+          "owner": "bookplant"
+        },
+        {
+          "address": "480 MALCOLM X BLVD",
+          "owner": "alpatch"
+        },
+        {
+          "address": "512 WEST 122 STREET",
+          "owner": "hexwhocan"
+        },
+        {
+          "address": "568 AVENUE OF THE AMERICAS",
+          "owner": "jedu74"
+        },
+        {
+          "address": "601 1 AVENUE",
+          "owner": "upthedale"
+        },
+        {
+          "address": "62 W 47TH ST",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "686 ACADEMY ST",
+          "owner": "plasty"
+        },
+        {
+          "address": "71 NASSAU ST",
+          "owner": "ashleya"
+        },
+        {
+          "address": "73 WOOSTER ST",
+          "owner": "jonesd"
+        },
+        {
+          "address": "965 1ST AVE",
+          "owner": "tukii5"
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "185 W END AVE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Comic Book Store",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "40 W 77TH ST",
+          "owner": "woinarsa"
+        }
+      ]
+    },
+    {
+      "name": "Community Center",
+      "addresses": [
+        {
+          "address": "169 W 95TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "260 PLEASANT AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "711 W END AVE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Coney Island Franks",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        }
+      ]
+    },
+    {
+      "name": "Cornerstone Barbershop",
+      "addresses": [
+        {
+          "address": "244 E 86TH ST",
+          "owner": "tukii5"
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "128 PITT ST",
+          "owner": "winsome"
+        },
+        {
+          "address": "219 W 81ST ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2469 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2589 ADAM C POWELL BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "454 W 148TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "140 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1474 SAINT NICHOLAS AVE",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "404 AUDUBON AVE",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "54 RIVERSIDE DR",
+          "owner": "lakhe"
+        },
+        {
+          "address": "57 E 97TH ST",
+          "owner": "esbar"
+        },
+        {
+          "address": "62 W 47TH ST",
+          "owner": "yorickpinto"
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "185 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "220 E 24TH ST",
+          "owner": "kerrich"
+        },
+        {
+          "address": "242 WEST 135 STREET",
+          "owner": "luke1"
+        },
+        {
+          "address": "260 PLEASANT AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "266 W 135TH ST",
+          "owner": "zanysocks"
+        },
+        {
+          "address": "306 W 94TH ST",
+          "owner": "greenturtle"
+        },
+        {
+          "address": "333 E 30TH ST",
+          "owner": "citizenry"
+        },
+        {
+          "address": "3703 HARLEM RIVER DRVWY",
+          "owner": "the57student"
+        },
+        {
+          "address": "404 AUDUBON AVE",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "511 W 189TH ST",
+          "owner": "nadadigital"
+        },
+        {
+          "address": "535 WEST 133 STREET",
+          "owner": "plasty"
+        },
+        {
+          "address": "570 W 190TH ST",
+          "owner": "ewf_hold"
+        },
+        {
+          "address": "733 E 5TH ST",
+          "owner": "hilfe"
+        },
+        {
+          "address": "840 PARK AVE",
+          "owner": "jonesd"
+        }
+      ]
+    },
+    {
+      "name": "Delicatessen shop",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1708 BROADWAY",
+          "owner": "abseper"
+        },
+        {
+          "address": "19 W 44TH ST",
+          "owner": "abseper"
+        },
+        {
+          "address": "221 E 78TH ST",
+          "owner": "abseper"
+        },
+        {
+          "address": "23 W 43RD ST",
+          "owner": "abseper"
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "123 W 74TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1270 5TH AVE",
+          "owner": "dentist"
+        },
+        {
+          "address": "30 MORNINGSIDE DR",
+          "owner": "lakhe"
+        },
+        {
+          "address": "304 PARK AVE S",
+          "owner": "kerrich"
+        },
+        {
+          "address": "421 W 145TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "90 LEXINGTON AVE",
+          "owner": "dentist"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Dollar Store",
+      "addresses": [
+        {
+          "address": "1210D YORK AVE",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Dreamspace VR",
+      "addresses": [
+        {
+          "address": "200 E 89TH ST",
+          "owner": "archipelago"
+        }
+      ]
+    },
+    {
+      "name": "Dry Cleaner",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "666 SAINT NICHOLAS AVE",
+          "owner": "betz25"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "101 E 4TH ST",
+          "owner": "nashyrata"
+        },
+        {
+          "address": "120 BROADWAY",
+          "owner": "tukii5"
+        },
+        {
+          "address": "1370 BROADWAY",
+          "owner": "oak6"
+        },
+        {
+          "address": "154 CHRISTOPHER ST",
+          "owner": "crypdod"
+        },
+        {
+          "address": "245 CANAL ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "260 WEST STREET",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "261 SEAMAN AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "54 WHITE ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "79 WALKER ST",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop",
+      "addresses": [
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "54 WHITE ST",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant",
+      "addresses": [
+        {
+          "address": "54 WHITE ST",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique",
+      "addresses": [
+        {
+          "address": "140 MORNINGSIDE AVENUE",
+          "owner": "blasiapinto"
+        },
+        {
+          "address": "284 5TH AVE",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store",
+      "addresses": [
+        {
+          "address": "101 E 4TH ST",
+          "owner": "nashyrata"
+        },
+        {
+          "address": "1269 1ST AVE",
+          "owner": "richtclaude"
+        },
+        {
+          "address": "1370 BROADWAY",
+          "owner": "oak6"
+        },
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "253 SHERMAN AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "666 SAINT NICHOLAS AVE",
+          "owner": "betz25"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Money Exchange Edition",
+      "addresses": [
+        {
+          "address": "2265 1ST AVE",
+          "owner": "velo"
+        },
+        {
+          "address": "50 HOWARD ST",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon",
+      "addresses": [
+        {
+          "address": "2177 FREDERICK DOUGLASS BLVD",
+          "owner": "euhporiz"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy",
+      "addresses": [
+        {
+          "address": "154 CHRISTOPHER ST",
+          "owner": "crypdod"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2148 3RD AVE",
+          "owner": "subsunksales"
+        },
+        {
+          "address": "228 W 149TH ST",
+          "owner": "utokendealer"
+        },
+        {
+          "address": "304 SPRING ST",
+          "owner": "nashyrata"
+        },
+        {
+          "address": "508 W 112TH ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "520 W 134TH ST",
+          "owner": "siralot"
+        },
+        {
+          "address": "79 WALKER ST",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "334 E 109TH ST",
+          "owner": "crapulence"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Yeehaw Outfitters Edition",
+      "addresses": [
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular: Liquor Store Edition",
+      "addresses": [
+        {
+          "address": "130 EAST 84 STREET",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "304 SPRING ST",
+          "owner": "nashyrata"
+        },
+        {
+          "address": "579 HUDSON ST",
+          "owner": "euhporiz"
+        }
+      ]
+    },
+    {
+      "name": "El Plate-o Grande",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Store",
+      "addresses": [
+        {
+          "address": "172 W 79TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "1981 BROADWAY",
+          "owner": "sunstar"
+        },
+        {
+          "address": "2850 FREDERICK DOUGLASS BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "408 W 150TH ST",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "150 CHARLES ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "2005 MADISON AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "260 PLEASANT AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "3041 BROADWAY",
+          "owner": "papillon777"
+        },
+        {
+          "address": "333 E 30TH ST",
+          "owner": "citizenry"
+        },
+        {
+          "address": "385 WEST 145 STREET",
+          "owner": "kcbc"
+        },
+        {
+          "address": "410 SAINT NICHOLAS AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "524 E 74TH ST",
+          "owner": "godteposen"
+        },
+        {
+          "address": "533 W 59TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "670 10TH AVE",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "147 DELANCEY ST",
+          "owner": "eduardsson"
+        },
+        {
+          "address": "200 W 83RD ST",
+          "owner": "tukii5"
+        },
+        {
+          "address": "215 E 59TH ST",
+          "owner": "dodo2601"
+        },
+        {
+          "address": "451 9TH AVE",
+          "owner": "tonto1"
+        }
+      ]
+    },
+    {
+      "name": "Farmers Market",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "680 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Fast Food Joint",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "132 MULBERRY ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "160 W 71ST ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "160 W END AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "380 RIVERSIDE DR",
+          "owner": "papillon777"
+        },
+        {
+          "address": "435 CONVENT AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "755 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "98 RIVERSIDE DR",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "110 MORNINGSIDE DR",
+          "owner": "lakhe"
+        },
+        {
+          "address": "153 WEST 142 STREET",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "180 W 76TH ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "3 E 71ST ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "317 W 95TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "352 W 110TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "402 W 148TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "425 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "489 AUDUBON AVENUE",
+          "owner": "nadadigital"
+        },
+        {
+          "address": "511 W 25TH ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "87 LAFAYETTE ST",
+          "owner": "greenturtle"
+        },
+        {
+          "address": "90 RIVERSIDE DR",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station Headquarters",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "120 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "303 W 66TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "410 SAINT NICHOLAS AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "80 RIVERSIDE BLVD",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "244 W 74TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "566 W 173RD ST",
+          "owner": "esbar"
+        },
+        {
+          "address": "605 10TH AVE",
+          "owner": "luke1"
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "260 WEST STREET",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "4 WHITE ST",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "Fish Market",
+      "addresses": [
+        {
+          "address": "330 HAVEN AVE",
+          "owner": "marcosjoe"
+        }
+      ]
+    },
+    {
+      "name": "Fresh Pick Fruit Stand",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1231 3 AVENUE",
+          "owner": "nashyrata"
+        },
+        {
+          "address": "450 E 51ST ST",
+          "owner": "marcosjoe"
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "117 E 69TH ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Game Exchange",
+      "addresses": [
+        {
+          "address": "30 MORNINGSIDE DR",
+          "owner": "lakhe"
+        },
+        {
+          "address": "412 W 148TH ST",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Gingerbread Bakery",
+      "addresses": [
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "104 SOUTH ST",
+          "owner": "zolaandcody"
+        }
+      ]
+    },
+    {
+      "name": "Glazed & Confused Donuts",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "125 TERRACE VIEW AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1 MORNINGSIDE DR",
+          "owner": "lakhe"
+        },
+        {
+          "address": "107 VERMILYEA AVE",
+          "owner": "lyon96"
+        },
+        {
+          "address": "129 GRAND ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "142 EAST 121 STREET",
+          "owner": "wolliballa"
+        },
+        {
+          "address": "176 E 123RD ST",
+          "owner": "b4c0"
+        },
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2150 AMSTERDAM AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "220 E 125TH ST",
+          "owner": "road1313"
+        },
+        {
+          "address": "2487 ADAM C POWELL BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "2589 ADAM C POWELL BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "316 E 92ND ST",
+          "owner": "diade5"
+        },
+        {
+          "address": "328 W 96TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "352 W 110TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "44 W 66TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "441 W END AVE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "452 W 147TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "53 WEST 14 STREET",
+          "owner": "tonto1"
+        },
+        {
+          "address": "77 MURRAY STREET",
+          "owner": "smat5577"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Hardware Store",
+      "addresses": [
+        {
+          "address": "117 WEST 91 STREET",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "High School",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2589 ADAM C POWELL BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "80 GOLD ST",
+          "owner": "nociphe"
+        }
+      ]
+    },
+    {
+      "name": "Hook & Tackle Bait Shop",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "101 BARCLAY ST",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "140 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "205 E 109TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "241 WEST 96 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "3080 BROADWAY",
+          "owner": "lakhe"
+        },
+        {
+          "address": "855 PARK AVENUE",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "67 ST NICHOLAS PLACE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "123 MULBERRY ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "150 AMSTERDAM AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "153 MADISON AVE",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2243 3 AVENUE",
+          "owner": "jt8210"
+        },
+        {
+          "address": "349 W 85TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "40 MORNINGSIDE DRIVE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "125 TERRACE VIEW AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "140 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2129 3RD AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "321 W 55TH ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "448 BROOME ST",
+          "owner": "indigodcl"
+        },
+        {
+          "address": "451 12 AVENUE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "49 W 95TH ST",
+          "owner": "plasty"
+        },
+        {
+          "address": "898 6TH AVE",
+          "owner": "betz25"
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "150 AMSTERDAM AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "30 W 47TH ST",
+          "owner": "skip720"
+        },
+        {
+          "address": "474 W 150TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "586 W 177TH ST",
+          "owner": "mina_m010"
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "140 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "185 W END AVE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "125 TERRACE VIEW AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "59 SAINT JAMES PL",
+          "owner": "ferriol"
+        },
+        {
+          "address": "93 GANSEVOORT ST",
+          "owner": "diade5"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "1370 BROADWAY",
+          "owner": "oak6"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "209 SULLIVAN STREET",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "330 E 76TH ST",
+          "owner": "jedu74"
+        },
+        {
+          "address": "40 MORNINGSIDE DRIVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "451 12 AVENUE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "460 W 149TH ST",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "1958 3RD AVE",
+          "owner": "esbar"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "370 CANAL ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "40 MORNINGSIDE DRIVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "941 2ND AVE",
+          "owner": "mylo"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1400 5TH AVE",
+          "owner": "manymore"
+        },
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "3 ESSEX ST",
+          "owner": "indigodcl"
+        },
+        {
+          "address": "333 E 41ST ST",
+          "owner": "uplanddood"
+        },
+        {
+          "address": "356 CENTRAL PARK WEST",
+          "owner": "greenturtle"
+        },
+        {
+          "address": "40 MORNINGSIDE DRIVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        },
+        {
+          "address": "460 W 149TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "5188 BROADWAY",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "52 E END AVE",
+          "owner": "rpgran"
+        },
+        {
+          "address": "766 2ND AVE",
+          "owner": "uplanddood"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "134 GRAND ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "138 WILLIAM STREET",
+          "owner": "greenturtle"
+        },
+        {
+          "address": "1721 AMSTERDAM AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2226 1ST AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "223 HENRY ST",
+          "owner": "odesyess"
+        },
+        {
+          "address": "295 FORT WASHINGTON AVE",
+          "owner": "erfanmirza"
+        },
+        {
+          "address": "420 W END AVE",
+          "owner": "eyes2see"
+        },
+        {
+          "address": "44 DOWNING ST",
+          "owner": "mshiro"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1220 PARK AVE",
+          "owner": "majicman"
+        },
+        {
+          "address": "140 MORNINGSIDE AVENUE",
+          "owner": "blasiapinto"
+        },
+        {
+          "address": "1721 AMSTERDAM AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "203 W 144TH ST",
+          "owner": "trumpets"
+        },
+        {
+          "address": "2226 1ST AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "226 E 49TH ST",
+          "owner": "rosthchild"
+        },
+        {
+          "address": "310 EAST 38 STREET",
+          "owner": "casalina"
+        },
+        {
+          "address": "320 PARK AVE",
+          "owner": "majicman"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        },
+        {
+          "address": "44 DOWNING ST",
+          "owner": "mshiro"
+        },
+        {
+          "address": "451 12 AVENUE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "460 CONVENT AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "491 COLUMBUS AVE",
+          "owner": "velo"
+        },
+        {
+          "address": "53 WEST 14 STREET",
+          "owner": "tonto1"
+        },
+        {
+          "address": "760 MADISON AVE",
+          "owner": "sunstar"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "127 RIVERSIDE DR",
+          "owner": "manymore"
+        },
+        {
+          "address": "1370 BROADWAY",
+          "owner": "oak6"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2261 BROADWAY",
+          "owner": "velo"
+        },
+        {
+          "address": "44 DOWNING ST",
+          "owner": "mshiro"
+        },
+        {
+          "address": "441 W END AVE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "4441 BROADWAY",
+          "owner": "rottentot"
+        },
+        {
+          "address": "451 12 AVENUE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "460 W 149TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "603 WASHINGTON STREET",
+          "owner": "xaocc"
+        },
+        {
+          "address": "620 W 47TH ST",
+          "owner": "velo"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "130 WILLIAM ST",
+          "owner": "greenturtle"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2226 1ST AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "3 ESSEX ST",
+          "owner": "indigodcl"
+        },
+        {
+          "address": "304 SPRING ST",
+          "owner": "nashyrata"
+        },
+        {
+          "address": "451 12 AVENUE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "101B E 97TH ST",
+          "owner": "road1313"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "105 CHAMBERS ST",
+          "owner": "88eddie88"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2243 3 AVENUE",
+          "owner": "jt8210"
+        },
+        {
+          "address": "226 E 49TH ST",
+          "owner": "rosthchild"
+        },
+        {
+          "address": "325 W 77TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "410 WEST 115 STREET",
+          "owner": "mikebenzie"
+        },
+        {
+          "address": "421 W 145TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "599 10TH AVE",
+          "owner": "dasmustang"
+        },
+        {
+          "address": "639 WEST 55 STREET",
+          "owner": "benkoau12"
+        },
+        {
+          "address": "98 RIVERSIDE DR",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Large Assisted Living Center",
+      "addresses": [
+        {
+          "address": "313 8TH AVE",
+          "owner": "mrfr"
+        }
+      ]
+    },
+    {
+      "name": "Large Library",
+      "addresses": [
+        {
+          "address": "188 AVENUE C",
+          "owner": "metsrus"
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "100 EAST 45 STREET",
+          "owner": "kapollo_"
+        },
+        {
+          "address": "1084 2ND AVE",
+          "owner": "lyon96"
+        },
+        {
+          "address": "1982 LEXINGTON AVE",
+          "owner": "hawaiianfish"
+        },
+        {
+          "address": "2460 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "3041 BROADWAY",
+          "owner": "papillon777"
+        },
+        {
+          "address": "330 HAVEN AVE",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "984 1ST AVE",
+          "owner": "jah15"
+        }
+      ]
+    },
+    {
+      "name": "Large Sports Bar",
+      "addresses": [
+        {
+          "address": "89 SOUTH ST",
+          "owner": "mjc3337"
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "1661 YORK AVE",
+          "owner": "crowly27"
+        },
+        {
+          "address": "443 W 151ST ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "541 AMSTERDAM AVE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "1721 AMSTERDAM AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "2589 ADAM C POWELL BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "333 E 30TH ST",
+          "owner": "citizenry"
+        },
+        {
+          "address": "509 W 121ST ST",
+          "owner": "papillon777"
+        },
+        {
+          "address": "649 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "90 RIVERSIDE DR",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Live Theater",
+      "addresses": [
+        {
+          "address": "1514 BROADWAY",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "180 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "185 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "214 W 43RD ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "235 W 48TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "729 W 181ST ST",
+          "owner": "nadadigital"
+        },
+        {
+          "address": "748 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "101 W 81ST ST",
+          "owner": "reb8t"
+        },
+        {
+          "address": "425 E 58TH ST",
+          "owner": "hazbot"
+        },
+        {
+          "address": "76-01 FDR DRIVE",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "80 GOLD ST",
+          "owner": "nociphe"
+        }
+      ]
+    },
+    {
+      "name": "Lotus of Upland Thai House",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1800 PARK AVENUE",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Luxury Fashion Boutique",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "120 BROADWAY",
+          "owner": "tukii5"
+        },
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "67 W 47TH ST",
+          "owner": "skip720"
+        },
+        {
+          "address": "750 SAINT NICHOLAS AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "2541 BROADWAY",
+          "owner": "diade5"
+        },
+        {
+          "address": "590 W END AVE",
+          "owner": "joogonza"
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "3 E 76TH ST",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "250 W 30TH ST",
+          "owner": "bogdansky"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pier Pressure Fish Market",
+      "addresses": [
+        {
+          "address": "666 SAINT NICHOLAS AVE",
+          "owner": "betz25"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "2284 1 AVENUE",
+          "owner": "crypdod"
+        },
+        {
+          "address": "24 HENRY ST",
+          "owner": "leflof2p"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "40 W 127TH ST",
+          "owner": "scottpropert"
+        },
+        {
+          "address": "69 WEST 88 STREET",
+          "owner": "greenturtle"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Shoe Store Edition",
+      "addresses": [
+        {
+          "address": "242 W 61ST ST",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Uppany & Co. Edition",
+      "addresses": [
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2177 FREDERICK DOUGLASS BLVD",
+          "owner": "euhporiz"
+        },
+        {
+          "address": "665 5TH AVE",
+          "owner": "beki"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "69 WEST 88 STREET",
+          "owner": "greenturtle"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "120 BROADWAY",
+          "owner": "tukii5"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition building",
+      "addresses": [
+        {
+          "address": "113 7TH AVE",
+          "owner": "quick_flip"
+        },
+        {
+          "address": "1227 BROADWAY",
+          "owner": "hermess1"
+        },
+        {
+          "address": "1269 1ST AVE",
+          "owner": "richtclaude"
+        },
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2435 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "464 WEST 150 STREET",
+          "owner": "teeem"
+        },
+        {
+          "address": "465 W 148TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "56 NASSAU STREET",
+          "owner": "hermess1"
+        },
+        {
+          "address": "666 SAINT NICHOLAS AVE",
+          "owner": "betz25"
+        },
+        {
+          "address": "69 WEST 88 STREET",
+          "owner": "greenturtle"
+        },
+        {
+          "address": "7 W 57TH ST",
+          "owner": "silvercap718"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique",
+      "addresses": [
+        {
+          "address": "1220 PARK AVE",
+          "owner": "majicman"
+        },
+        {
+          "address": "1634 1ST AVE",
+          "owner": "mushyfarmer1"
+        },
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "214 FRONT ST",
+          "owner": "sunstar"
+        },
+        {
+          "address": "2435 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "304 SPRING ST",
+          "owner": "nashyrata"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "334 E 109TH ST",
+          "owner": "crapulence"
+        },
+        {
+          "address": "370 CANAL ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "464 WEST 150 STREET",
+          "owner": "teeem"
+        },
+        {
+          "address": "518 W 134TH ST",
+          "owner": "siralot"
+        },
+        {
+          "address": "69 WEST 88 STREET",
+          "owner": "greenturtle"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Farmer Supply Editions",
+      "addresses": [
+        {
+          "address": "330 HAVEN AVE",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "450 E 51ST ST",
+          "owner": "marcosjoe"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "69 WEST 88 STREET",
+          "owner": "greenturtle"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition building",
+      "addresses": [
+        {
+          "address": "120 BROADWAY",
+          "owner": "tukii5"
+        },
+        {
+          "address": "1634 1ST AVE",
+          "owner": "mushyfarmer1"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "370 CANAL ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "464 WEST 150 STREET",
+          "owner": "teeem"
+        },
+        {
+          "address": "69 WEST 88 STREET",
+          "owner": "greenturtle"
+        },
+        {
+          "address": "92 LAFAYETTE ST",
+          "owner": "tukii5"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
+      "addresses": [
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        }
+      ]
+    },
+    {
+      "name": "Mall of Upland",
+      "addresses": [
+        {
+          "address": "80 GOLD ST",
+          "owner": "nociphe"
+        }
+      ]
+    },
+    {
+      "name": "Martial Arts Dojo",
+      "addresses": [
+        {
+          "address": "3 E 71ST ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "820 SAINT NICHOLAS AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "111 FRANKLIN ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2 PARK AVE",
+          "owner": "california"
+        },
+        {
+          "address": "334 E 8TH ST",
+          "owner": "visio1245"
+        },
+        {
+          "address": "441 W END AVE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "451 12 AVENUE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "4530 BROADWAY",
+          "owner": "nrfalconbury"
+        },
+        {
+          "address": "460 W 149TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "541 AMSTERDAM AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "554 3RD AVE",
+          "owner": "wilsonfisk"
+        },
+        {
+          "address": "603 WASHINGTON STREET",
+          "owner": "xaocc"
+        },
+        {
+          "address": "92 LAFAYETTE ST",
+          "owner": "tukii5"
+        }
+      ]
+    },
+    {
+      "name": "Mexican Restaurant",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Mile's Beach Bikes",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Mile's Popcorn",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "2 PARK AVE",
+          "owner": "california"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2589 ADAM C POWELL BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "445 W 153RD ST",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "201 VARICK ST",
+          "owner": "teaspoon23"
+        },
+        {
+          "address": "320 PARK AVE",
+          "owner": "majicman"
+        }
+      ]
+    },
+    {
+      "name": "Moonbeam Diner",
+      "addresses": [
+        {
+          "address": "545 W 110TH ST",
+          "owner": "papillon777"
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "106 MORNINGSIDE DR",
+          "owner": "quest"
+        },
+        {
+          "address": "143 AVENUE C",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "154 CHRISTOPHER ST",
+          "owner": "crypdod"
+        },
+        {
+          "address": "154 CHRISTOPHER ST",
+          "owner": "crypdod"
+        },
+        {
+          "address": "1801 AMSTERDAM AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1915 3RD AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2005 MADISON AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "217 W 135TH ST",
+          "owner": "mylo"
+        },
+        {
+          "address": "230 EAST 47 STREET",
+          "owner": "hermess1"
+        },
+        {
+          "address": "246 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "250 S END AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "2520 AMSTERDAM AVENUE",
+          "owner": "lyon96"
+        },
+        {
+          "address": "260 BROADWAY",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "260 FORT WASHINGTON AVE",
+          "owner": "kfpac"
+        },
+        {
+          "address": "295 GREENWICH ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "322 8TH AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "421 W 162ND ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "442 WEST 31 STREET",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "513 WEST 56 STREET",
+          "owner": "hermess1"
+        },
+        {
+          "address": "58 E 132ND ST",
+          "owner": "alex00092"
+        },
+        {
+          "address": "586 W 177TH ST",
+          "owner": "mina_m010"
+        },
+        {
+          "address": "625 MADISON AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "945 MADISON AVE",
+          "owner": "sunstar"
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "750 SAINT NICHOLAS AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Nathan's Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "160 8TH AVE",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "166 WILLIAM ST",
+          "owner": "cw01"
+        },
+        {
+          "address": "1662 3RD AVE",
+          "owner": "phoenixfini"
+        },
+        {
+          "address": "177 E 64TH ST",
+          "owner": "toranosuke"
+        },
+        {
+          "address": "18 VAN CORLEAR PL",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2010 3RD AVE",
+          "owner": "pankov"
+        },
+        {
+          "address": "208 E 30TH ST",
+          "owner": "thebestever"
+        },
+        {
+          "address": "247 E BROADWAY",
+          "owner": "baconhouse"
+        },
+        {
+          "address": "313 W 74TH ST",
+          "owner": "velo"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "324 W 46TH ST",
+          "owner": "tjargi"
+        },
+        {
+          "address": "386 COLUMBUS AVE",
+          "owner": "tukii5"
+        },
+        {
+          "address": "395 9TH AVE",
+          "owner": "tmals"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        },
+        {
+          "address": "44 CHARLES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "5 WORTH ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "54 WHITE ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "557 ACADEMY ST",
+          "owner": "yorickpinto"
+        },
+        {
+          "address": "66 W 120TH ST",
+          "owner": "nashyrata"
+        }
+      ]
+    },
+    {
+      "name": "Natural History Museum",
+      "addresses": [
+        {
+          "address": "1145 AMSTERDAM AVENUE",
+          "owner": "papillon777"
+        },
+        {
+          "address": "120 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "180 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "855 PARK AVENUE",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "1700 1ST AVE",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "185 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2508 BROADWAY",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "70 LITTLE WEST ST",
+          "owner": "mjc3337"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "WEST 41 STREET",
+          "owner": "woinarsa"
+        }
+      ]
+    },
+    {
+      "name": "Neon Glide Roller Rink",
+      "addresses": [
+        {
+          "address": "870 SAINT NICHOLAS AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Headquarters",
+      "addresses": [
+        {
+          "address": "1211 AVENUE OF THE AMERICAS",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "400 W 110TH ST",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "139 WEST 73 STREET",
+          "owner": "jlcrew"
+        },
+        {
+          "address": "1721 AMSTERDAM AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "213 W 28TH ST",
+          "owner": "velo"
+        },
+        {
+          "address": "247 E 33RD ST",
+          "owner": "jlcrew"
+        },
+        {
+          "address": "2850 FREDERICK DOUGLASS BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "2880 BROADWAY",
+          "owner": "papillon777"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "306 W 54TH ST",
+          "owner": "luke1"
+        },
+        {
+          "address": "32 E 68TH ST",
+          "owner": "dasmustang"
+        },
+        {
+          "address": "32 PEARL ST",
+          "owner": "cw01"
+        },
+        {
+          "address": "321 W 55TH ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "422 W 35TH ST",
+          "owner": "sana33426"
+        },
+        {
+          "address": "453 W 50TH ST",
+          "owner": "jlcrew"
+        },
+        {
+          "address": "4720 BROADWAY",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "5188 BROADWAY",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "7 W 57TH ST",
+          "owner": "silvercap718"
+        },
+        {
+          "address": "70 MARBLE HILL AVE",
+          "owner": "mitno"
+        },
+        {
+          "address": "76B W 225TH ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "875 SAINT NICHOLAS AVE",
+          "owner": "manymore"
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "110 W 90TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "160 W END AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "1721 AMSTERDAM AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "2435 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "4523 BROADWAY",
+          "owner": "clarksfork"
+        }
+      ]
+    },
+    {
+      "name": "Nomi Sushi Bar",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Off the Wall Skate Park",
+      "addresses": [
+        {
+          "address": "195 WEST 134 STREET",
+          "owner": "phistr"
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "150 E 86TH ST",
+          "owner": "jah15"
+        },
+        {
+          "address": "235 E 42ND ST",
+          "owner": "hazbot"
+        },
+        {
+          "address": "237 PARK AVE",
+          "owner": "kveinvest_"
+        },
+        {
+          "address": "237 PARK AVE",
+          "owner": "kveinvest_"
+        },
+        {
+          "address": "333 E 55TH ST",
+          "owner": "smuckuss"
+        },
+        {
+          "address": "400 W END AVE",
+          "owner": "jah15"
+        },
+        {
+          "address": "415 W 23RD ST",
+          "owner": "esero"
+        },
+        {
+          "address": "545 1ST AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "57 EAST 52 STREET",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "60 SUTTON PL S",
+          "owner": "bignorm611"
+        },
+        {
+          "address": "984 1ST AVE",
+          "owner": "jah15"
+        }
+      ]
+    },
+    {
+      "name": "Old Asylum",
+      "addresses": [
+        {
+          "address": "15 WAVERLY PL",
+          "owner": "dasmustang"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        }
+      ]
+    },
+    {
+      "name": "Old Crow Farm Market",
+      "addresses": [
+        {
+          "address": "190 PRINCE ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "260 WEST STREET",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "Optometrist",
+      "addresses": [
+        {
+          "address": "325 WEST 83 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "750 SAINT NICHOLAS AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "107 W 89TH ST",
+          "owner": "urasquid"
+        },
+        {
+          "address": "213 EAST 75 STREET",
+          "owner": "metsrus"
+        },
+        {
+          "address": "226 LAFAYETTE ST",
+          "owner": "tukii5"
+        },
+        {
+          "address": "620 WEST 113 STREET",
+          "owner": "margindan90"
+        }
+      ]
+    },
+    {
+      "name": "Performing Arts Center",
+      "addresses": [
+        {
+          "address": "1493 BROADWAY",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "1535 BROADWAY",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "205 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "729 WEST END AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "825 COLUMBUS AVE",
+          "owner": "uplandinger"
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "152 2ND AVE",
+          "owner": "rpgran"
+        },
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "53 E 91ST ST",
+          "owner": "wagon_master"
+        },
+        {
+          "address": "965 1ST AVE",
+          "owner": "tukii5"
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "107 W 89TH ST",
+          "owner": "urasquid"
+        },
+        {
+          "address": "200 W 70TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "415 W 13TH ST",
+          "owner": "cm202"
+        },
+        {
+          "address": "586 W 177TH ST",
+          "owner": "mina_m010"
+        },
+        {
+          "address": "677 W END AVE",
+          "owner": "eksi"
+        }
+      ]
+    },
+    {
+      "name": "Pho Whoa",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Physical Therapy Clinic",
+      "addresses": [
+        {
+          "address": "180 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "750 SAINT NICHOLAS AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "107 W 89TH ST",
+          "owner": "urasquid"
+        },
+        {
+          "address": "242 W 61ST ST",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "276 LENOX AVENUE",
+          "owner": "jdizzim"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        },
+        {
+          "address": "51 JACOBUS PLACE",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "4280 BROADWAY",
+          "owner": "tukii5"
+        },
+        {
+          "address": "666 SAINT NICHOLAS AVE",
+          "owner": "betz25"
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "1 DAG HAMMARSKJOLD PLZ RM 885",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "130 W 67TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "165 2ND AVE",
+          "owner": "ki77switch"
+        },
+        {
+          "address": "2850 FREDERICK DOUGLASS BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "320 W 31ST ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "322 W 57TH ST",
+          "owner": "abseper"
+        },
+        {
+          "address": "380 CONVENT AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "615 W 150TH ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "980 COLUMBUS AVE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "441 CONVENT AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "140 W 74TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "201 VARICK ST",
+          "owner": "teaspoon23"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "510 W 190TH ST",
+          "owner": "nadadigital"
+        },
+        {
+          "address": "530 BROADWAY",
+          "owner": "sunstar"
+        },
+        {
+          "address": "67 ST NICHOLAS PLACE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1220 PARK AVE",
+          "owner": "majicman"
+        },
+        {
+          "address": "134 GRAND ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "14 SOUTH WILLIAM STREET",
+          "owner": "88eddie88"
+        },
+        {
+          "address": "152 W 44TH ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "166 W 76TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "167 CLAREMONT AVENUE",
+          "owner": "papillon777"
+        },
+        {
+          "address": "169 CHRYSTIE STREET",
+          "owner": "rondior"
+        },
+        {
+          "address": "1821 AMSTERDAM AVENUE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2261 BROADWAY",
+          "owner": "velo"
+        },
+        {
+          "address": "291 CENTRAL PARK W",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "40 W 77TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "407 E 12TH ST",
+          "owner": "darkbloom"
+        },
+        {
+          "address": "450 N END AVE",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "502 WEST 134 STREET",
+          "owner": "fftrinupland"
+        },
+        {
+          "address": "52 RIVERSIDE DR",
+          "owner": "lakhe"
+        },
+        {
+          "address": "920 AMSTERDAM AVE",
+          "owner": "caltradingco"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "98 RIVERSIDE DR",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "1274 5TH AVE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Ramen Restaurant",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "468 CONVENT AVENUE",
+          "owner": "teeem"
+        },
+        {
+          "address": "60 GRAMERCY PARK N",
+          "owner": "wagon_master"
+        }
+      ]
+    },
+    {
+      "name": "Regional Hospital",
+      "addresses": [
+        {
+          "address": "80 GOLD ST",
+          "owner": "nociphe"
+        }
+      ]
+    },
+    {
+      "name": "Royal Nutcracker Shop",
+      "addresses": [
+        {
+          "address": "458 W 37TH ST",
+          "owner": "marcosjoe"
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "125 TERRACE VIEW AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "1501 BROADWAY",
+          "owner": "blackduck86"
+        },
+        {
+          "address": "1654 2ND AVE",
+          "owner": "vsilly"
+        },
+        {
+          "address": "200 WEST 64 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "330 E 76TH ST",
+          "owner": "jedu74"
+        },
+        {
+          "address": "40 MORNINGSIDE DRIVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        },
+        {
+          "address": "99 MORNINGSIDE AVENUE",
+          "owner": "lokinl"
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "1861 AMSTERDAM AVENUE",
+          "owner": "blasiapinto"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "330 E 76TH ST",
+          "owner": "jedu74"
+        },
+        {
+          "address": "333 E 30TH ST",
+          "owner": "citizenry"
+        },
+        {
+          "address": "395 9TH AVE",
+          "owner": "tmals"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        },
+        {
+          "address": "53 WEST 14 STREET",
+          "owner": "tonto1"
+        },
+        {
+          "address": "545 W 159TH ST",
+          "owner": "toranosuke"
+        },
+        {
+          "address": "871 SAINT NICHOLAS AVE",
+          "owner": "pelzin"
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "325 E 104TH ST",
+          "owner": "quest"
+        },
+        {
+          "address": "330 HAVEN AVE",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "38 ST NICHOLAS PLACE",
+          "owner": "teeem"
+        },
+        {
+          "address": "400 CONVENT AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "49 E 52ND ST",
+          "owner": "crypdod"
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "1 E 42ND ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "101 W 81ST ST",
+          "owner": "reb8t"
+        },
+        {
+          "address": "117 E 57TH ST",
+          "owner": "skip720"
+        },
+        {
+          "address": "150 E 58TH ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "155 W 60TH ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "18 EAST 46 STREET",
+          "owner": "hodler"
+        },
+        {
+          "address": "2005 MADISON AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "220 E 54TH ST",
+          "owner": "jah15"
+        },
+        {
+          "address": "227 E 57TH ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "227 E 57TH ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "23 WEST 118 STREET",
+          "owner": "indigodcl"
+        },
+        {
+          "address": "3 E 43RD ST",
+          "owner": "er1ck"
+        },
+        {
+          "address": "300 PARK AVE",
+          "owner": "majicman"
+        },
+        {
+          "address": "301 E 48TH ST",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "314 GRAND ST",
+          "owner": "tukii5"
+        },
+        {
+          "address": "314 GRAND ST",
+          "owner": "tukii5"
+        },
+        {
+          "address": "340 E 58TH ST",
+          "owner": "sparkles"
+        },
+        {
+          "address": "346 E 58TH ST",
+          "owner": "flow09"
+        },
+        {
+          "address": "4 WHITE ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "405 E 56TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "415 E 54TH ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "440 E 57TH ST",
+          "owner": "sothbys"
+        },
+        {
+          "address": "485 PARK AVE",
+          "owner": "reb8t"
+        },
+        {
+          "address": "55 PARK AVE",
+          "owner": "dashton"
+        },
+        {
+          "address": "597 MADISON AVENUE",
+          "owner": "intuition"
+        },
+        {
+          "address": "601 MADISON AVE",
+          "owner": "mrderkin"
+        },
+        {
+          "address": "665 5TH AVE",
+          "owner": "beki"
+        },
+        {
+          "address": "692 BROADWAY",
+          "owner": "vthokie2008"
+        },
+        {
+          "address": "7 E 57TH ST",
+          "owner": "sothbys"
+        },
+        {
+          "address": "733 E 5TH ST",
+          "owner": "hilfe"
+        },
+        {
+          "address": "9 EAST 56 STREET",
+          "owner": "jones"
+        },
+        {
+          "address": "900 3RD AVE",
+          "owner": "aurora324"
+        },
+        {
+          "address": "95 SOUTH ST",
+          "owner": "hermess1"
+        },
+        {
+          "address": "984 1ST AVE",
+          "owner": "jah15"
+        },
+        {
+          "address": "985 1ST AVE",
+          "owner": "obiwanpr"
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "400 CONVENT AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Southside Boxing Club",
+      "addresses": [
+        {
+          "address": "400 RIVERSIDE DR",
+          "owner": "papillon777"
+        }
+      ]
+    },
+    {
+      "name": "Sports Courts",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "165 W END AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "825 COLUMBUS AVE",
+          "owner": "uplandinger"
+        }
+      ]
+    },
+    {
+      "name": "Steakhouse",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "1296 2ND AVE",
+          "owner": "kerrich"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2005 MADISON AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "2861 8TH AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "308 WEST 75 STREET",
+          "owner": "lakhe"
+        },
+        {
+          "address": "330 HAVEN AVE",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "400 E 54TH ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "500 RIVERSIDE DR",
+          "owner": "papillon777"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "150 AMSTERDAM AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "2589 ADAM C POWELL BLVD",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "400 W 61ST ST",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Swiggly Soda Shop",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Taco Stand",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Tandoor House",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "1911 MADISON AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "198 MONROE STREET",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "325 E 104TH ST",
+          "owner": "quest"
+        },
+        {
+          "address": "69 WEST 88 STREET",
+          "owner": "greenturtle"
+        }
+      ]
+    },
+    {
+      "name": "The Burger Stop",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "1918 1ST AVE",
+          "owner": "wizo4247"
+        }
+      ]
+    },
+    {
+      "name": "The Corner Drugstore",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Escape",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Empanada Kiosk",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        }
+      ]
+    },
+    {
+      "name": "The Flickering Wick",
+      "addresses": [
+        {
+          "address": "260 WEST STREET",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "The Harvest Oven",
+      "addresses": [
+        {
+          "address": "260 WEST STREET",
+          "owner": "steliomelo"
+        }
+      ]
+    },
+    {
+      "name": "The Lobster Shack",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1644 3RD AVE",
+          "owner": "phoenixfini"
+        },
+        {
+          "address": "18 VAN CORLEAR PL",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "2521 BROADWAY",
+          "owner": "velo"
+        },
+        {
+          "address": "330 E 76TH ST",
+          "owner": "jedu74"
+        },
+        {
+          "address": "330 E 76TH ST",
+          "owner": "jedu74"
+        },
+        {
+          "address": "395 9TH AVE",
+          "owner": "tmals"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        }
+      ]
+    },
+    {
+      "name": "The Rocket Cup Cafe",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "154 CHRISTOPHER ST",
+          "owner": "crypdod"
+        },
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "116 E 91ST ST",
+          "owner": "thegoldsmith"
+        },
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "1861 AMSTERDAM AVENUE",
+          "owner": "blasiapinto"
+        },
+        {
+          "address": "1880 1 AVENUE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "23 W 95TH ST",
+          "owner": "velo"
+        },
+        {
+          "address": "2745 FREDERICK DOUGLASS BLVD",
+          "owner": "mrelmout"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "395 9TH AVE",
+          "owner": "tmals"
+        },
+        {
+          "address": "420 E 54TH ST",
+          "owner": "blerick187"
+        },
+        {
+          "address": "503 W 170TH ST",
+          "owner": "hlup"
+        },
+        {
+          "address": "557 ACADEMY ST",
+          "owner": "yorickpinto"
+        }
+      ]
+    },
+    {
+      "name": "The Tipsy Tiki Bar",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        }
+      ]
+    },
+    {
+      "name": "The Totally Official Cup Flag Stand",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "165 E 88TH ST",
+          "owner": "thegoldsmith"
+        },
+        {
+          "address": "301 E 48TH ST",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "66 W 120TH ST",
+          "owner": "nashyrata"
+        }
+      ]
+    },
+    {
+      "name": "The Upland Needle",
+      "addresses": [
+        {
+          "address": "400 W 110TH ST",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "158 READE ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "16 DESBROSSES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "1861 AMSTERDAM AVENUE",
+          "owner": "blasiapinto"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "1880 2ND AVE",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "2177 FREDERICK DOUGLASS BLVD",
+          "owner": "euhporiz"
+        },
+        {
+          "address": "301 E 48TH ST",
+          "owner": "marcosjoe"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        },
+        {
+          "address": "315 W 115TH ST",
+          "owner": "woinarsa"
+        },
+        {
+          "address": "337 E 41ST ST",
+          "owner": "uplanddood"
+        },
+        {
+          "address": "34 PARK AVE",
+          "owner": "ricry89"
+        },
+        {
+          "address": "44 CHARLES ST",
+          "owner": "steliomelo"
+        },
+        {
+          "address": "557 ACADEMY ST",
+          "owner": "yorickpinto"
+        }
+      ]
+    },
+    {
+      "name": "Toy Store",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "470 W 150TH ST",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Try Harder Gym",
+      "addresses": [
+        {
+          "address": "880 SAINT NICHOLAS AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Ultra Beauty Co",
+      "addresses": [
+        {
+          "address": "742 SAINT NICHOLAS AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "University",
+      "addresses": [
+        {
+          "address": "1100 AMSTERDAM AVENUE",
+          "owner": "papillon777"
+        },
+        {
+          "address": "825 COLUMBUS AVE",
+          "owner": "uplandinger"
+        }
+      ]
+    },
+    {
+      "name": "Uppie Research Lab",
+      "addresses": [
+        {
+          "address": "2941 BROADWAY",
+          "owner": "nashyrata"
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "150 W 74TH ST",
+          "owner": "lakhe"
+        },
+        {
+          "address": "3 E 95TH ST",
+          "owner": "marcosjoe"
+        }
+      ]
+    },
+    {
+      "name": "Waffle Home Diner",
+      "addresses": [
+        {
+          "address": "1021 AMSTERDAM AVENUE",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Welcome Point Travel Center",
+      "addresses": [
+        {
+          "address": "1001 AMSTERDAM AVE",
+          "owner": "lakhe"
+        },
+        {
+          "address": "301 E 99TH ST",
+          "owner": "wizo4247"
+        }
+      ]
+    },
+    {
+      "name": "Wheel Alignment center",
+      "addresses": [
+        {
+          "address": "31 W 110TH ST",
+          "owner": "bydolphins"
+        }
+      ]
+    }
+  ]
+}
