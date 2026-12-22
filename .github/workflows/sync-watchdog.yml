@@ -71,6 +71,14 @@ jobs:
               ("sync-vancouver.yml", "Vancouver", 7, 2),
               ("sync-seattle.yml", "Seattle", 7, 2),
               ("sync-santa-clara.yml", "Santa Clara", 7, 2),
+              ("sync-los-angeles.yml", "Los Angeles", 7, 2),
+              ("sync-san-francisco.yml", "San Francisco", 7, 2),
+              ("sync-manhattan.yml", "Manhattan", 7, 2),
+              ("sync-bronx.yml", "Bronx", 7, 2),
+              ("sync-washington.yml", "Washington", 7, 2),
+              ("sync-oakland.yml", "Oakland", 7, 2),
+              ("sync-fresno.yml", "Fresno", 7, 2),
+              ("sync-south-lake-tahoe.yml", "South Lake Tahoe", 7, 2),
               ("sync-steampunk.yml", "Steampunk feed", 26, 3),
           ]
           ACTIVE = {"queued", "in_progress", "waiting", "pending", "requested"}
