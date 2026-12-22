@@ -1,0 +1,6384 @@
+{
+  "id": "san-francisco",
+  "name": "San Francisco",
+  "buildings": [
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "1 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        }
+      ]
+    },
+    {
+      "name": "Antique Store",
+      "addresses": [
+        {
+          "address": "914 WISCONSIN ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "400 SPEAR ST",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "104 CHINA BASIN ST",
+          "owner": "bithereum"
+        },
+        {
+          "address": "1105A BIGELOW COURT",
+          "owner": "maip"
+        },
+        {
+          "address": "120 LATHROP AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "1200 07TH ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "1610 LEAVENWORTH ST",
+          "owner": "yconnect"
+        },
+        {
+          "address": "22 MARGRAVE PL",
+          "owner": "tobias"
+        },
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "2900 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3296 22ND ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "33 BARCELONA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "342 HARKNESS AVE",
+          "owner": "bjammerboy"
+        },
+        {
+          "address": "418 UNION ST",
+          "owner": "tobias"
+        },
+        {
+          "address": "45 THE EMBARCADERO",
+          "owner": "787jkey"
+        },
+        {
+          "address": "603 BATTERY ST",
+          "owner": "xorgbot"
+        },
+        {
+          "address": "649D AVENUE N",
+          "owner": "vf04"
+        },
+        {
+          "address": "66 SOUTH HILL BLVD",
+          "owner": "dontbauderme"
+        },
+        {
+          "address": "704 CORTLAND AVE",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "840 ROCKDALE DR",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "88 ASHBURY TER",
+          "owner": "marsutah"
+        },
+        {
+          "address": "970 FOLSOM ST",
+          "owner": "crowly27"
+        }
+      ]
+    },
+    {
+      "name": "Art Gallery",
+      "addresses": [
+        {
+          "address": "500 ARBALLO DR",
+          "owner": "amit12"
+        }
+      ]
+    },
+    {
+      "name": "Art Museum",
+      "addresses": [
+        {
+          "address": "1000 07TH ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "900 PENNSYLVANIA AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Assisted Living Center",
+      "addresses": [
+        {
+          "address": "1 MARKET ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Atomic Auto Service",
+      "addresses": [
+        {
+          "address": "300 STONECREST DR",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "50A DARIEN WAY",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "1051 BATTERY ST",
+          "owner": "mylo"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "50A DARIEN WAY",
+          "owner": "recourier"
+        },
+        {
+          "address": "701 SUNNYDALE AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "100 TOCOLOMA AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "700 INDIANA ST",
+          "owner": "nichiren"
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "12 FUNSTON AVE",
+          "owner": "auggie007"
+        },
+        {
+          "address": "1200 07TH ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "1311 07TH AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "135 TERRA VISTA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1449 LEAVENWORTH ST",
+          "owner": "yconnect"
+        },
+        {
+          "address": "15 SAN ANTONIO PL",
+          "owner": "tobias"
+        },
+        {
+          "address": "150 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "1786 UNION ST",
+          "owner": "piroman"
+        },
+        {
+          "address": "201 TOCOLOMA AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "2068 MARKET ST",
+          "owner": "msinger"
+        },
+        {
+          "address": "2340 TURK BLVD",
+          "owner": "jonas2812"
+        },
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "301 EDDY ST",
+          "owner": "vines33"
+        },
+        {
+          "address": "3014 CLAY ST",
+          "owner": "2can"
+        },
+        {
+          "address": "3970 17TH ST",
+          "owner": "rrtt93"
+        },
+        {
+          "address": "440 BRANNAN ST",
+          "owner": "four20"
+        },
+        {
+          "address": "452 ULLOA ST",
+          "owner": "gunnarbuddy"
+        },
+        {
+          "address": "50A CHUMASERO DR",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "5718 AVENUE E",
+          "owner": "maip"
+        },
+        {
+          "address": "625 SAWYER ST",
+          "owner": "jsawyer"
+        },
+        {
+          "address": "652 MISSION ST",
+          "owner": "tobias"
+        },
+        {
+          "address": "70 SEACLIFF AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "801 SLOAT BLVD",
+          "owner": "android2000"
+        },
+        {
+          "address": "94 ALOHA AVE",
+          "owner": "morderigby"
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "33 LAFAYETTE ST",
+          "owner": "fil_banks"
+        },
+        {
+          "address": "3301 GEARY BLVD",
+          "owner": "shylockgod"
+        },
+        {
+          "address": "40E TUNNEL AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "625 BUSH ST",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "1 PIER",
+          "owner": "ryanmiano"
+        },
+        {
+          "address": "2 VIDAL DR",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "211 MAIN ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "101 BUCARELI DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "101 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1200 BRODERICK ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "1413A FLOUNDER COURT",
+          "owner": "recourier"
+        },
+        {
+          "address": "195B KISKA RD",
+          "owner": "5817748"
+        },
+        {
+          "address": "20 ALTA ST",
+          "owner": "tobias"
+        },
+        {
+          "address": "2068 MARKET ST",
+          "owner": "msinger"
+        },
+        {
+          "address": "2071 03RD ST",
+          "owner": "gail45up"
+        },
+        {
+          "address": "2100 MISSION ST",
+          "owner": "mylo"
+        },
+        {
+          "address": "2540 41ST AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "2555 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2975 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3065 PACIFIC AVE",
+          "owner": "nerdslogic"
+        },
+        {
+          "address": "360 03RD ST",
+          "owner": "timel0rd"
+        },
+        {
+          "address": "445 CASTRO ST",
+          "owner": "rrtt93"
+        }
+      ]
+    },
+    {
+      "name": "Barn & Nobles",
+      "addresses": [
+        {
+          "address": "1407 WASHINGTON BLVD",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Basketball court",
+      "addresses": [
+        {
+          "address": "500 ARBALLO DR",
+          "owner": "amit12"
+        }
+      ]
+    },
+    {
+      "name": "Beach Feet Sandals",
+      "addresses": [
+        {
+          "address": "1300 EUCALYPTUS DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Beach Pavilion",
+      "addresses": [
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        }
+      ]
+    },
+    {
+      "name": "Beachside Taco's",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "40 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Big Fish Balls",
+      "addresses": [
+        {
+          "address": "11 DEL VALE AVE",
+          "owner": "decryptor"
+        },
+        {
+          "address": "145 OXFORD ST",
+          "owner": "amit12"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Bike Shop",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Black Cat Curiosities Shop",
+      "addresses": [
+        {
+          "address": "64 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Blockade Arcade",
+      "addresses": [
+        {
+          "address": "415 WINSTON DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "1 BLYTHDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "100 ARMORY DR",
+          "owner": "capitalist"
+        },
+        {
+          "address": "101 ANZAVISTA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "101 FARALLONES ST",
+          "owner": "1337"
+        },
+        {
+          "address": "102 GREENWOOD AVE",
+          "owner": "sorglos"
+        },
+        {
+          "address": "1293B STOREY AVE",
+          "owner": "salvo11"
+        },
+        {
+          "address": "1450 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1500 HYDE ST",
+          "owner": "tpatz"
+        },
+        {
+          "address": "1545 SLOAT BLVD",
+          "owner": "5817748"
+        },
+        {
+          "address": "1808 PACIFIC AVE",
+          "owner": "stoozle"
+        },
+        {
+          "address": "1910 KEITH ST",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "195B KISKA RD",
+          "owner": "5817748"
+        },
+        {
+          "address": "201 HYDE ST",
+          "owner": "gratefulra"
+        },
+        {
+          "address": "2030 03RD ST",
+          "owner": "normancomics"
+        },
+        {
+          "address": "24 ELLIS ST",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "2945 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "310 ARBALLO DR",
+          "owner": "s74rkind"
+        },
+        {
+          "address": "312 UPPER TER",
+          "owner": "marsutah"
+        },
+        {
+          "address": "329 HANOVER ST",
+          "owner": "donkeybandit"
+        },
+        {
+          "address": "3296 22ND ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "355 29TH ST",
+          "owner": "degireedingo"
+        },
+        {
+          "address": "394 GAVEN ST",
+          "owner": "vines33"
+        },
+        {
+          "address": "399 BUENA VISTA AVE",
+          "owner": "lefthouse"
+        },
+        {
+          "address": "4 CAMBON DR",
+          "owner": "kaciao"
+        },
+        {
+          "address": "400 NEVADA ST",
+          "owner": "mstullis"
+        },
+        {
+          "address": "50A CHUMASERO DR",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "566 FELL ST",
+          "owner": "bojax"
+        },
+        {
+          "address": "695 38TH AVE",
+          "owner": "zenmo"
+        },
+        {
+          "address": "950 CLAY ST",
+          "owner": "xenotopos"
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1273 HAYES ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "2068 MARKET ST",
+          "owner": "msinger"
+        },
+        {
+          "address": "21 COLUMBIA SQUARE ST",
+          "owner": "joedirt"
+        },
+        {
+          "address": "2201 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "2900 YORBA ST",
+          "owner": "mesmee"
+        },
+        {
+          "address": "2919 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "301 EDDY ST",
+          "owner": "vines33"
+        },
+        {
+          "address": "372 STRATFORD DR",
+          "owner": "slugg0"
+        },
+        {
+          "address": "377 DELLBROOK AVE",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "481 44TH AVE",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "50A CHUMASERO DR",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "860 FAXON AVE",
+          "owner": "jsnpatrick7"
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "151 HUBBELL ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "2540 41ST AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "2540 41ST AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "2675 GEARY BLVD",
+          "owner": "2stupid2win"
+        }
+      ]
+    },
+    {
+      "name": "Brewery",
+      "addresses": [
+        {
+          "address": "1050 03RD ST",
+          "owner": "yk2012"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Burger Pavilion",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "949 FILLMORE ST",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "951B LINCOLN BLVD",
+          "owner": "amit12"
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "1 BLYTHDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "101 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "104 CHINA BASIN ST",
+          "owner": "bithereum"
+        },
+        {
+          "address": "1049 CORTLAND AVE",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "1075 VALENCIA ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "1121A EGBERT AVE",
+          "owner": "allanvela"
+        },
+        {
+          "address": "1170 SACRAMENTO ST",
+          "owner": "beki"
+        },
+        {
+          "address": "1170 SACRAMENTO ST",
+          "owner": "beki"
+        },
+        {
+          "address": "120 HOWARD ST",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "120 LATHROP AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "1235A NORTHPOINT DRIVE",
+          "owner": "k0ts3v"
+        },
+        {
+          "address": "1242B NORTHPOINT DRIVE",
+          "owner": "blackbass"
+        },
+        {
+          "address": "1242E NORTHPOINT DRIVE",
+          "owner": "maip"
+        },
+        {
+          "address": "1263 35TH AVE",
+          "owner": "aguilucho"
+        },
+        {
+          "address": "1265 GIRARD ST",
+          "owner": "xorgbot"
+        },
+        {
+          "address": "130 ANKENY ST",
+          "owner": "stemiranda88"
+        },
+        {
+          "address": "1300 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1300 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1308E GATEVIEW AVENUE",
+          "owner": "ryrari1"
+        },
+        {
+          "address": "1311 07TH AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "1317 YORK ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "1325D WESTSIDE DRIVE",
+          "owner": "medium508"
+        },
+        {
+          "address": "1367 SOUTH VAN NESS AVE",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "1391 HAMPSHIRE ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "1395 21ST AVE",
+          "owner": "neloangelo21"
+        },
+        {
+          "address": "1400 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1430 34TH AVE",
+          "owner": "grobotnik"
+        },
+        {
+          "address": "1439B CHINOOK COURT",
+          "owner": "maip"
+        },
+        {
+          "address": "145 MIRALOMA DR",
+          "owner": "onano"
+        },
+        {
+          "address": "1450 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1450 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1463 35TH AVE",
+          "owner": "neloangelo21"
+        },
+        {
+          "address": "1535 DOLORES ST",
+          "owner": "allanvela"
+        },
+        {
+          "address": "155 BRUNSWICK ST",
+          "owner": "lilli_field"
+        },
+        {
+          "address": "1560 TREAT AVE",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "1671 43RD AVE",
+          "owner": "playday"
+        },
+        {
+          "address": "169 EASTWOOD DR",
+          "owner": "aesoj07"
+        },
+        {
+          "address": "1701 17TH AVE",
+          "owner": "allanvela"
+        },
+        {
+          "address": "173 ADDISON ST",
+          "owner": "karpediem"
+        },
+        {
+          "address": "1739 32ND AVE",
+          "owner": "187ml"
+        },
+        {
+          "address": "184 LUNADO WAY",
+          "owner": "allanvela"
+        },
+        {
+          "address": "190 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "1900 CESAR CHAVEZ ST",
+          "owner": "amineu"
+        },
+        {
+          "address": "1900 CESAR CHAVEZ ST",
+          "owner": "amineu"
+        },
+        {
+          "address": "1910 UNION ST",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "1919 45TH AVE",
+          "owner": "playday"
+        },
+        {
+          "address": "195B KISKA RD",
+          "owner": "5817748"
+        },
+        {
+          "address": "2 BRENTWOOD AVE",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "20 DELLBROOK AVE",
+          "owner": "crowly27"
+        },
+        {
+          "address": "200 EDNA ST",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "2036 ELLIS ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "21 COLUMBIA SQUARE ST",
+          "owner": "joedirt"
+        },
+        {
+          "address": "218 CHENERY ST",
+          "owner": "ste34"
+        },
+        {
+          "address": "2203 NEWCOMB AVE",
+          "owner": "vines33"
+        },
+        {
+          "address": "221 CORDOVA ST",
+          "owner": "fafel48"
+        },
+        {
+          "address": "2301 03RD ST",
+          "owner": "nichiren"
+        },
+        {
+          "address": "2330 33RD AVE",
+          "owner": "allanvela"
+        },
+        {
+          "address": "2401 KEITH ST",
+          "owner": "viper13"
+        },
+        {
+          "address": "2419 VICENTE ST",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "2438 44TH AVE",
+          "owner": "187ml"
+        },
+        {
+          "address": "2471 FRANCISCO ST",
+          "owner": "crowly27"
+        },
+        {
+          "address": "2479 43RD AVE",
+          "owner": "187ml"
+        },
+        {
+          "address": "2520 SUTTER ST",
+          "owner": "dooogsx"
+        },
+        {
+          "address": "2555 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2562 33RD AVE",
+          "owner": "neloangelo21"
+        },
+        {
+          "address": "264 DALEWOOD WAY",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "265 HESTER AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "2683 15TH AVE",
+          "owner": "nemo612tcd"
+        },
+        {
+          "address": "2750 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2750 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2750 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2755 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2764 FOLSOM ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "2800 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2801 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2806 36TH AVE",
+          "owner": "chiun307"
+        },
+        {
+          "address": "2874 16TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "2900 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2912 YORBA ST",
+          "owner": "maplefarmer"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "2965 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2975 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2998 22ND AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2998 22ND AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2998 26TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2998 26TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "301 EDDY ST",
+          "owner": "vines33"
+        },
+        {
+          "address": "3052 20TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3065 25TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "3080 23RD AVE",
+          "owner": "rockdrigo"
+        },
+        {
+          "address": "3101 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "3110 22ND ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "312 AVALON AVE",
+          "owner": "laban"
+        },
+        {
+          "address": "32 07TH AVE",
+          "owner": "187ml"
+        },
+        {
+          "address": "325A YERBA BUENA ROAD",
+          "owner": "grimghost1"
+        },
+        {
+          "address": "3296 22ND ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "33 ROBINHOOD DR",
+          "owner": "allanvela"
+        },
+        {
+          "address": "3401 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "350 ARBALLO DR",
+          "owner": "toro33"
+        },
+        {
+          "address": "353 UPPER TER",
+          "owner": "marsutah"
+        },
+        {
+          "address": "3545 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3545 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3545 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3545 OCEAN AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "355 CASITAS AVE",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "3640 17TH ST",
+          "owner": "sunstar"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "379 LAKESHORE DR",
+          "owner": "playday"
+        },
+        {
+          "address": "400 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "400 ORIZABA AVE",
+          "owner": "gregawsimo"
+        },
+        {
+          "address": "4041 GEARY BLVD",
+          "owner": "vines33"
+        },
+        {
+          "address": "446 05TH AVE",
+          "owner": "kipley17"
+        },
+        {
+          "address": "47 VICKSBURG ST",
+          "owner": "allanvela"
+        },
+        {
+          "address": "471 CAPP ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "500 ARBALLO DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "50A DARIEN WAY",
+          "owner": "recourier"
+        },
+        {
+          "address": "50A DARIEN WAY",
+          "owner": "recourier"
+        },
+        {
+          "address": "50A DARIEN WAY",
+          "owner": "recourier"
+        },
+        {
+          "address": "51 DUNCAN ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "52 SHOTWELL ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "536 JONES ST",
+          "owner": "vines33"
+        },
+        {
+          "address": "555 SLOAT BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "568 29TH ST",
+          "owner": "fiveflash"
+        },
+        {
+          "address": "5700 03RD ST",
+          "owner": "bajao"
+        },
+        {
+          "address": "5718 AVENUE E",
+          "owner": "maip"
+        },
+        {
+          "address": "603 BATTERY ST",
+          "owner": "xorgbot"
+        },
+        {
+          "address": "620 SAWYER ST",
+          "owner": "jsawyer"
+        },
+        {
+          "address": "623 VALENCIA ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "625 BRYANT ST",
+          "owner": "yk2012"
+        },
+        {
+          "address": "635 ATHENS ST",
+          "owner": "crowly27"
+        },
+        {
+          "address": "704 CORTLAND AVE",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "727 MADRID ST",
+          "owner": "papaganouche"
+        },
+        {
+          "address": "730 STOCKTON ST",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "738 48TH AVE",
+          "owner": "stemiranda88"
+        },
+        {
+          "address": "789 28TH AVE",
+          "owner": "xorgbot"
+        },
+        {
+          "address": "80 PEABODY ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "801 SLOAT BLVD",
+          "owner": "android2000"
+        },
+        {
+          "address": "840 DOLORES ST",
+          "owner": "jrwheels"
+        },
+        {
+          "address": "885 HEAD ST",
+          "owner": "quest"
+        },
+        {
+          "address": "900 BAKER ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "926 DE HARO ST",
+          "owner": "amineu"
+        },
+        {
+          "address": "1615 CORTLAND AVE",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "2929 19TH AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Candy shop",
+      "addresses": [
+        {
+          "address": "173 ADDISON ST",
+          "owner": "karpediem"
+        },
+        {
+          "address": "21 COLUMBIA SQUARE ST",
+          "owner": "joedirt"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        }
+      ]
+    },
+    {
+      "name": "Car Rental",
+      "addresses": [
+        {
+          "address": "1325 HOWARD ST",
+          "owner": "amit12"
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1 PIER",
+          "owner": "ryanmiano"
+        },
+        {
+          "address": "1012B TORNEY AVE",
+          "owner": "tiamar"
+        },
+        {
+          "address": "110 PACIFIC AVE",
+          "owner": "ryanmiano"
+        },
+        {
+          "address": "1105B BIGELOW COURT",
+          "owner": "joziprop"
+        },
+        {
+          "address": "1200 BRODERICK ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "140 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "1433B HALIBUT COURT",
+          "owner": "elijahjudah"
+        },
+        {
+          "address": "150 BROADMOOR DR",
+          "owner": "nighthawk148"
+        },
+        {
+          "address": "1524 UNION ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "190 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "2280 GREEN ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "2575 OCEAN AVE",
+          "owner": "coachfunk"
+        },
+        {
+          "address": "2675 GEARY BLVD",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "2979 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "360 03RD ST",
+          "owner": "timel0rd"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "3B PIER 7",
+          "owner": "ryanmiano"
+        },
+        {
+          "address": "401C TUNNEL AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "443 BURNETT AVE",
+          "owner": "bleurain"
+        },
+        {
+          "address": "471 CASTRO ST",
+          "owner": "rrtt93"
+        },
+        {
+          "address": "501A STANYAN ST",
+          "owner": "freeway"
+        },
+        {
+          "address": "531 BAY SHORE BLVD",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "5700 03RD ST",
+          "owner": "bajao"
+        },
+        {
+          "address": "655 SUNNYDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "66 CALHOUN TER",
+          "owner": "beki"
+        },
+        {
+          "address": "704 BUSH ST",
+          "owner": "beki"
+        },
+        {
+          "address": "735 ASHBURY ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "75 PARK HILL AVE",
+          "owner": "marsutah"
+        },
+        {
+          "address": "929 MONTEREY BLVD",
+          "owner": "nerdslogic"
+        }
+      ]
+    },
+    {
+      "name": "Cinnaboom",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1450 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "32 VESTA ST",
+          "owner": "bajao"
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "1450 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "3080 23RD AVE",
+          "owner": "rockdrigo"
+        },
+        {
+          "address": "39 ENCANTO AVE",
+          "owner": "pelzin"
+        },
+        {
+          "address": "881 WISCONSIN ST",
+          "owner": "enlightened"
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "173 ADDISON ST",
+          "owner": "karpediem"
+        }
+      ]
+    },
+    {
+      "name": "Clinic",
+      "addresses": [
+        {
+          "address": "2401 KEITH ST",
+          "owner": "viper13"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "21 COLUMBIA SQUARE ST",
+          "owner": "joedirt"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "1022 BAY SHORE BLVD",
+          "owner": "look_y"
+        },
+        {
+          "address": "1022 BAY SHORE BLVD",
+          "owner": "look_y"
+        },
+        {
+          "address": "128 BRITTON ST",
+          "owner": "bjammerboy"
+        },
+        {
+          "address": "135 TERRA VISTA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "138 EWING TER",
+          "owner": "poddx"
+        },
+        {
+          "address": "1450 SLOAT BLVD",
+          "owner": "razier"
+        },
+        {
+          "address": "170 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "181 DE SOTO ST",
+          "owner": "jamieson"
+        },
+        {
+          "address": "200 EWING TER",
+          "owner": "poddx"
+        },
+        {
+          "address": "238 OFARRELL ST",
+          "owner": "dre733"
+        },
+        {
+          "address": "2496 SAN BRUNO AVE",
+          "owner": "look_y"
+        },
+        {
+          "address": "2500 SAN BRUNO AVE",
+          "owner": "look_y"
+        },
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "2979 20TH AVE",
+          "owner": "yconnect"
+        },
+        {
+          "address": "3101 MISSION ST",
+          "owner": "savant_ttv"
+        },
+        {
+          "address": "3110 22ND ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "384 STRATFORD DR",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "4 MCALLISTER ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "400 ANZA ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "4092 18TH ST",
+          "owner": "rrtt93"
+        },
+        {
+          "address": "420 STANYAN ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "471 PINE ST",
+          "owner": "jones"
+        },
+        {
+          "address": "50A CHUMASERO DR",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "5700 03RD ST",
+          "owner": "bajao"
+        },
+        {
+          "address": "635 TENNESSEE ST",
+          "owner": "nichiren"
+        },
+        {
+          "address": "649 GREEN ST",
+          "owner": "c_ward"
+        },
+        {
+          "address": "78 SAN LEANDRO WAY",
+          "owner": "bleurain"
+        },
+        {
+          "address": "834 DIVISADERO ST",
+          "owner": "beki"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1 PIER",
+          "owner": "ryanmiano"
+        },
+        {
+          "address": "100 ARMORY DR",
+          "owner": "capitalist"
+        },
+        {
+          "address": "1091 FOLSOM ST",
+          "owner": "justjuju"
+        },
+        {
+          "address": "111 OFARRELL ST",
+          "owner": "master2911"
+        },
+        {
+          "address": "1235A NORTHPOINT DRIVE",
+          "owner": "k0ts3v"
+        },
+        {
+          "address": "1255 BATTERY ST",
+          "owner": "dallas"
+        },
+        {
+          "address": "1545 SLOAT BLVD",
+          "owner": "5817748"
+        },
+        {
+          "address": "160 KING ST",
+          "owner": "agecus"
+        },
+        {
+          "address": "164 MARY TERESA ST",
+          "owner": "empireman"
+        },
+        {
+          "address": "1710 KEARNY ST",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "1808 PACIFIC AVE",
+          "owner": "stoozle"
+        },
+        {
+          "address": "1896 PALOU AVE",
+          "owner": "1337"
+        },
+        {
+          "address": "2037 OCEAN AVE",
+          "owner": "matrixfull"
+        },
+        {
+          "address": "24 ELLIS ST",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "255 WOODSIDE AVE",
+          "owner": "wildjasmine"
+        },
+        {
+          "address": "310 ARBALLO DR",
+          "owner": "s74rkind"
+        },
+        {
+          "address": "310 ARBALLO DR",
+          "owner": "s74rkind"
+        },
+        {
+          "address": "3201 CALIFORNIA ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "364 09TH ST",
+          "owner": "sorglos"
+        },
+        {
+          "address": "40 CAPRA WAY",
+          "owner": "vthokie2008"
+        },
+        {
+          "address": "400 ANZA ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "430 SHOTWELL ST",
+          "owner": "wrecgame"
+        },
+        {
+          "address": "450 10TH ST",
+          "owner": "taliesin"
+        },
+        {
+          "address": "456 TERRY A FRANCOIS BLVD",
+          "owner": "lh337"
+        },
+        {
+          "address": "50 COSMO PL",
+          "owner": "hicarta"
+        },
+        {
+          "address": "50C PIER 50",
+          "owner": "lh337"
+        },
+        {
+          "address": "5118 03RD ST",
+          "owner": "a_person69"
+        },
+        {
+          "address": "601 MCALLISTER ST",
+          "owner": "imbadron"
+        },
+        {
+          "address": "950 CLAY ST",
+          "owner": "xenotopos"
+        },
+        {
+          "address": "199 PARNASSUS AVE",
+          "owner": "arthurrmit"
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "415 WINSTON DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Community Center",
+      "addresses": [
+        {
+          "address": "2200 KEITH ST",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "450 RAYMOND AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "850 BRANNAN ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Coney Island Franks",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "501 BARTLETT ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "2065 ELLIS ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "2200 KEITH ST",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "301 ELLIS ST",
+          "owner": "diade5"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "40F TUNNEL AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "500 SANSOME ST",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "6600 03RD ST",
+          "owner": "cybergremlin"
+        }
+      ]
+    },
+    {
+      "name": "Creepy Old Hollow Schoolhouse",
+      "addresses": [
+        {
+          "address": "2919 19TH AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "112 FOERSTER ST",
+          "owner": "chiun307"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "731 45TH AVE",
+          "owner": "5817748"
+        }
+      ]
+    },
+    {
+      "name": "DMV",
+      "addresses": [
+        {
+          "address": "2301 03RD ST",
+          "owner": "nichiren"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        }
+      ]
+    },
+    {
+      "name": "Dairy King Ice Cream",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "705 PANORAMA DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "100 TOCOLOMA AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "115 SAN LEANDRO WAY",
+          "owner": "vthokie2008"
+        },
+        {
+          "address": "1401 10TH AVE",
+          "owner": "vinhpkim13"
+        },
+        {
+          "address": "1545 SLOAT BLVD",
+          "owner": "5817748"
+        },
+        {
+          "address": "1550 BRYANT ST",
+          "owner": "mjc3337"
+        },
+        {
+          "address": "178 BROOKDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "30 SAN PABLO AVE",
+          "owner": "vthokie2008"
+        },
+        {
+          "address": "310 ARBALLO DR",
+          "owner": "s74rkind"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "36 KEYES AVE",
+          "owner": "uhubu"
+        },
+        {
+          "address": "438 SHOTWELL ST",
+          "owner": "wrecgame"
+        },
+        {
+          "address": "443 BURNETT AVE",
+          "owner": "bleurain"
+        },
+        {
+          "address": "950 CLAY ST",
+          "owner": "xenotopos"
+        }
+      ]
+    },
+    {
+      "name": "Deep Fillings Empanadas",
+      "addresses": [
+        {
+          "address": "1919 45TH AVE",
+          "owner": "playday"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2644 35TH AVE",
+          "owner": "piroman"
+        }
+      ]
+    },
+    {
+      "name": "Delicatessen shop",
+      "addresses": [
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "1080 BAY ST",
+          "owner": "dentist"
+        },
+        {
+          "address": "2675 GEARY BLVD",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "450 RAYMOND AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "601 ARBALLO DR",
+          "owner": "sunstar"
+        }
+      ]
+    },
+    {
+      "name": "Dollar Store",
+      "addresses": [
+        {
+          "address": "2340 TURK BLVD",
+          "owner": "jonas2812"
+        }
+      ]
+    },
+    {
+      "name": "Dreamspace VR",
+      "addresses": [
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        }
+      ]
+    },
+    {
+      "name": "Dry Cleaner",
+      "addresses": [
+        {
+          "address": "512 BRANNAN ST",
+          "owner": "sasoderberg"
+        }
+      ]
+    },
+    {
+      "name": "Dunder Office Supplies",
+      "addresses": [
+        {
+          "address": "1 BLYTHDALE AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "16 BEACHMONT DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "1170 SACRAMENTO ST",
+          "owner": "beki"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "2924 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3451 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "1309 RIDGE CT",
+          "owner": "chiun307"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop",
+      "addresses": [
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "3451 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant",
+      "addresses": [
+        {
+          "address": "10 BEACHMONT DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1336 GREEN ST",
+          "owner": "asgar66"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique",
+      "addresses": [
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "3451 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Little Havana Grill Edition",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store",
+      "addresses": [
+        {
+          "address": "136 BALTIMORE WAY",
+          "owner": "rittergil"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "2930 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3451 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "456 URBANO DR",
+          "owner": "slm_al"
+        },
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Money Exchange Edition",
+      "addresses": [
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2139 KEITH ST",
+          "owner": "2stupid2win"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon",
+      "addresses": [
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "2139 KEITH ST",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "2929 21ST AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy",
+      "addresses": [
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "2940 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "350 ARBALLO DR",
+          "owner": "toro33"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Sandlot Sporting Goods",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "30 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Yeehaw Outfitters Edition",
+      "addresses": [
+        {
+          "address": "1309 RIDGE CT",
+          "owner": "chiun307"
+        },
+        {
+          "address": "95 GRANADA AVE",
+          "owner": "arashid1111"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular: Liquor Store Edition",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1601 SELBY ST",
+          "owner": "kaciao"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Store",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2200 KEITH ST",
+          "owner": "2stupid2win"
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "1 BLYTHDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "184 HOOPER ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "2675 GEARY BLVD",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "4 CAMBON DR",
+          "owner": "kaciao"
+        },
+        {
+          "address": "450 RAYMOND AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "1400 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "195B KISKA RD",
+          "owner": "5817748"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "21 COLUMBIA SQUARE ST",
+          "owner": "joedirt"
+        },
+        {
+          "address": "214 LATHROP AVE",
+          "owner": "smuckuss"
+        },
+        {
+          "address": "25 GREENVIEW CT",
+          "owner": "beulemann"
+        },
+        {
+          "address": "4499 17TH ST",
+          "owner": "alroy109"
+        }
+      ]
+    },
+    {
+      "name": "Euro Hot Dog Kiosk",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Farmers Market",
+      "addresses": [
+        {
+          "address": "101 MARKET ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "173 ADDISON ST",
+          "owner": "karpediem"
+        },
+        {
+          "address": "401 FOLSOM ST",
+          "owner": "ajbufort"
+        },
+        {
+          "address": "601 ARBALLO DR",
+          "owner": "sunstar"
+        },
+        {
+          "address": "655 SUNNYDALE AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "1 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1245 03RD ST",
+          "owner": "dallas"
+        },
+        {
+          "address": "1615 CORTLAND AVE",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "2 ANZAVISTA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "2540 41ST AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "2675 GEARY BLVD",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "2901 PACIFIC AVE",
+          "owner": "tobias"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "3089 21ST AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "5700 03RD ST",
+          "owner": "bajao"
+        },
+        {
+          "address": "870 BRANNAN ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station Headquarters",
+      "addresses": [
+        {
+          "address": "2550 25TH AVE",
+          "owner": "hermess1"
+        },
+        {
+          "address": "3451 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "1910 UNION ST",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2655 YORBA ST",
+          "owner": "jhoff"
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "1199D EAST BEACH",
+          "owner": "maig"
+        },
+        {
+          "address": "172 25TH AVE",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "1910 UNION ST",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "2301 03RD ST",
+          "owner": "nichiren"
+        },
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "339 WOOLSEY ST",
+          "owner": "raf0777"
+        },
+        {
+          "address": "490 JEFFERSON ST",
+          "owner": "thitiger"
+        },
+        {
+          "address": "577 ALVARADO ST",
+          "owner": "msinger"
+        }
+      ]
+    },
+    {
+      "name": "Fish Market",
+      "addresses": [
+        {
+          "address": "1335 GRIFFITH ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "1688 PINE ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "201 BERRY ST",
+          "owner": "theagency"
+        },
+        {
+          "address": "5700 03RD ST",
+          "owner": "bajao"
+        }
+      ]
+    },
+    {
+      "name": "Fresh Pick Fruit Stand",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2271 47TH AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "3 DAWSON PL",
+          "owner": "coffeesnob"
+        },
+        {
+          "address": "4B BUCARELI DR",
+          "owner": "arthurrmit"
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "2935 21ST AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3149 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "760 WISCONSIN ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Game Exchange",
+      "addresses": [
+        {
+          "address": "1 BLYTHDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "159 LELAND AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "201 TOCOLOMA AVE",
+          "owner": "jimjuice"
+        }
+      ]
+    },
+    {
+      "name": "Gingerbread Bakery",
+      "addresses": [
+        {
+          "address": "1801 LAGUNA HONDA BLVD",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Glazed & Confused Donuts",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "30 WOODACRE DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "301 PANORAMA DR",
+          "owner": "codyrx"
+        },
+        {
+          "address": "3451 19TH AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1 BEACHMONT DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "101 BUCARELI DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "1275 GREENWICH ST",
+          "owner": "smartswiss"
+        },
+        {
+          "address": "1335 WASHINGTON ST",
+          "owner": "serg1o918"
+        },
+        {
+          "address": "2068 03RD ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "2424 BAY SHORE BLVD",
+          "owner": "bjammerboy"
+        },
+        {
+          "address": "2525 OCEAN AVE",
+          "owner": "er1ck"
+        },
+        {
+          "address": "2540 41ST AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "37 COLUMBUS AVE",
+          "owner": "tobias"
+        },
+        {
+          "address": "41 TERRA VISTA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "4141 18TH ST",
+          "owner": "rrtt93"
+        },
+        {
+          "address": "49 PARK HILL AVE",
+          "owner": "marsutah"
+        },
+        {
+          "address": "704 CORTLAND AVE",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Hardware Store",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "450 RAYMOND AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "High School",
+      "addresses": [
+        {
+          "address": "178 BROOKDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "2675 GEARY BLVD",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "450 RAYMOND AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "1095 INDIANA ST",
+          "owner": "nichiren"
+        },
+        {
+          "address": "178 BROOKDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "600 TOWNSEND ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "190 HUBBELL ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "309 FONT BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "500 ARBALLO DR",
+          "owner": "amit12"
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2933 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2955 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "364 BUSH ST",
+          "owner": "jedskeys"
+        },
+        {
+          "address": "377 COLLINGWOOD ST",
+          "owner": "ajbufort"
+        },
+        {
+          "address": "701 SUNNYDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "735 ASHBURY ST",
+          "owner": "prospectgold"
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "101 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "130 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "1306D GATEVIEW AVENUE",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "1345 MCALLISTER ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1501 CALIFORNIA ST",
+          "owner": "marinelectrx"
+        },
+        {
+          "address": "160 WOOD ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "1608 POWELL ST",
+          "owner": "villamii"
+        },
+        {
+          "address": "1678 22ND AVE",
+          "owner": "missmarlow"
+        },
+        {
+          "address": "170 WOOD ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2169 CHESTNUT ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "2324 FULTON ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "251 AVILA ST",
+          "owner": "bignick"
+        },
+        {
+          "address": "2656 MCALLISTER ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "2666 MCALLISTER ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "2666 MCALLISTER ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "2666 MCALLISTER ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "268 WILLARD ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "2680 MCALLISTER ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "2706 MCALLISTER ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "2706 MCALLISTER ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "2860 GOLDEN GATE AVE",
+          "owner": "poddx"
+        },
+        {
+          "address": "2940 LAKE ST",
+          "owner": "chrispee12"
+        },
+        {
+          "address": "2998 22ND AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2998 26TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "301 EDDY ST",
+          "owner": "vines33"
+        },
+        {
+          "address": "301 ELLIS ST",
+          "owner": "diade5"
+        },
+        {
+          "address": "3065 25TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "3101 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "32 PARSONS ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "347 MASONIC AVE",
+          "owner": "poddx"
+        },
+        {
+          "address": "377 DELLBROOK AVE",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "40 PARSONS ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "420 STANYAN ST",
+          "owner": "poddx"
+        },
+        {
+          "address": "46 ANNAPOLIS TER",
+          "owner": "poddx"
+        },
+        {
+          "address": "500 ARBALLO DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "501A STANYAN ST",
+          "owner": "freeway"
+        },
+        {
+          "address": "568 29TH ST",
+          "owner": "fiveflash"
+        },
+        {
+          "address": "730 STOCKTON ST",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "88 ROSSI AVE",
+          "owner": "poddx"
+        },
+        {
+          "address": "89 STANYAN BLVD",
+          "owner": "poddx"
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "173 ADDISON ST",
+          "owner": "karpediem"
+        },
+        {
+          "address": "2949 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "700 EL CAMINO DEL MAR",
+          "owner": "smartswiss"
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "148 BRITTON ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "500 ARBALLO DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "650 07TH ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "1238 41ST AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "139 CLEARFIELD DR",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "1400 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1578 STILWELL RD",
+          "owner": "stiruz"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "309 BENNINGTON ST",
+          "owner": "5817748"
+        },
+        {
+          "address": "3090 SAN BRUNO AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "432A AMATURY LOOP",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "59 COLONIAL WAY",
+          "owner": "esquilo_89"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "1114 FULTON ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1367 SOUTH VAN NESS AVE",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "155 EWING TER",
+          "owner": "andia2"
+        },
+        {
+          "address": "1900 CESAR CHAVEZ ST",
+          "owner": "amineu"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "195B KISKA RD",
+          "owner": "5817748"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "201 TELEGRAPH HILL BLVD",
+          "owner": "tobias"
+        },
+        {
+          "address": "2201 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "3025 SCOTT ST",
+          "owner": "ryrari1"
+        },
+        {
+          "address": "3089 21ST AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "3451 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "377 COLLINGWOOD ST",
+          "owner": "ajbufort"
+        },
+        {
+          "address": "401 FOLSOM ST",
+          "owner": "ajbufort"
+        },
+        {
+          "address": "50A CHUMASERO DR",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "78 SHERIDAN ST",
+          "owner": "morecheese"
+        },
+        {
+          "address": "85 ROOSEVELT WAY",
+          "owner": "lefthouse"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "112 FOERSTER ST",
+          "owner": "chiun307"
+        },
+        {
+          "address": "1476 RHODE ISLAND ST",
+          "owner": "villamii"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2337 VICENTE ST",
+          "owner": "piroman"
+        },
+        {
+          "address": "2340 TURK BLVD",
+          "owner": "jonas2812"
+        },
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "410 FUNSTON AVE",
+          "owner": "tra_lomax"
+        },
+        {
+          "address": "58 GREENVIEW CT",
+          "owner": "laban"
+        },
+        {
+          "address": "791B SIBLEY RD",
+          "owner": "piroman"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1010 FELL ST",
+          "owner": "minorprophet"
+        },
+        {
+          "address": "1015 PIERCE ST",
+          "owner": "leflof2p"
+        },
+        {
+          "address": "1132 HAIGHT ST",
+          "owner": "minorprophet"
+        },
+        {
+          "address": "1207 THOMAS AVE",
+          "owner": "leflof2p"
+        },
+        {
+          "address": "130 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "1501 CALIFORNIA ST",
+          "owner": "marinelectrx"
+        },
+        {
+          "address": "151 SUMMIT WAY",
+          "owner": "kaciao"
+        },
+        {
+          "address": "1592 WESTON CT",
+          "owner": "amit12"
+        },
+        {
+          "address": "1600 CORTLAND AVE",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "1601 22ND AVE",
+          "owner": "kaciao"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "1967 47TH AVE",
+          "owner": "k_saucey"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2 RICHARDSON AVE",
+          "owner": "leflof2p"
+        },
+        {
+          "address": "224 HALLECK ST",
+          "owner": "matte128"
+        },
+        {
+          "address": "2340 TURK BLVD",
+          "owner": "jonas2812"
+        },
+        {
+          "address": "26 FLINT ST",
+          "owner": "minorprophet"
+        },
+        {
+          "address": "273 JEFFERSON ST",
+          "owner": "kaciao"
+        },
+        {
+          "address": "3620 MISSION ST",
+          "owner": "savant_ttv"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "380 TERESITA BLVD",
+          "owner": "minorprophet"
+        },
+        {
+          "address": "455 GOLD MINE DR",
+          "owner": "leflof2p"
+        },
+        {
+          "address": "5718 AVENUE E",
+          "owner": "maip"
+        },
+        {
+          "address": "626 CLAYTON ST",
+          "owner": "minorprophet"
+        },
+        {
+          "address": "69 MONTEZUMA ST",
+          "owner": "btrainrolls"
+        },
+        {
+          "address": "980 SUTTER ST",
+          "owner": "stillstknem"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "1114 FULTON ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1126A REEVES COURT",
+          "owner": "klerk98"
+        },
+        {
+          "address": "130 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "195 EWING TER",
+          "owner": "andia2"
+        },
+        {
+          "address": "1C HILLCREST ROAD",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2100 NORTH POINT ST",
+          "owner": "rayanehuk"
+        },
+        {
+          "address": "2201 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "2301 03RD ST",
+          "owner": "nichiren"
+        },
+        {
+          "address": "2979 20TH AVE",
+          "owner": "yconnect"
+        },
+        {
+          "address": "3090 SAN BRUNO AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "313 DELLBROOK AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "3233 JACKSON ST",
+          "owner": "leflof2p"
+        },
+        {
+          "address": "350 ARBALLO DR",
+          "owner": "toro33"
+        },
+        {
+          "address": "695 38TH AVE",
+          "owner": "zenmo"
+        },
+        {
+          "address": "724 HEAD ST",
+          "owner": "giljack"
+        },
+        {
+          "address": "770A RODRIGUEZ ST",
+          "owner": "haxan"
+        },
+        {
+          "address": "965 HYDE ST",
+          "owner": "monsieurk6no"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "104 CHINA BASIN ST",
+          "owner": "bithereum"
+        },
+        {
+          "address": "1098B VALENCIA ST",
+          "owner": "beulemann"
+        },
+        {
+          "address": "1107 ALABAMA ST",
+          "owner": "velo"
+        },
+        {
+          "address": "130 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "1316F GATEVIEW AVENUE",
+          "owner": "dawgfanusa"
+        },
+        {
+          "address": "1367 SOUTH VAN NESS AVE",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "15 GLADEVIEW WAY",
+          "owner": "leflof2p"
+        },
+        {
+          "address": "1550 09TH AVE",
+          "owner": "bookplant"
+        },
+        {
+          "address": "1740 PACIFIC AVE",
+          "owner": "monsieurk6no"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "206 PANORAMA DR",
+          "owner": "rye1088"
+        },
+        {
+          "address": "2071 GOLDEN GATE AVE",
+          "owner": "villamii"
+        },
+        {
+          "address": "228 LAUREN CT",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "2407 38TH AVE",
+          "owner": "cksun"
+        },
+        {
+          "address": "25 SOUTH HILL BLVD",
+          "owner": "mapqu3st"
+        },
+        {
+          "address": "2540 41ST AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "30 PALO ALTO AVE",
+          "owner": "psycho22"
+        },
+        {
+          "address": "4201 LAWTON ST",
+          "owner": "1337"
+        },
+        {
+          "address": "471 VALLEJO ST",
+          "owner": "pbacon3"
+        },
+        {
+          "address": "479 VALLEJO ST",
+          "owner": "pbacon3"
+        },
+        {
+          "address": "5718 AVENUE E",
+          "owner": "maip"
+        },
+        {
+          "address": "59 FUNSTON AVE",
+          "owner": "coffeesnob"
+        },
+        {
+          "address": "645 VALENCIA ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "73 BARCELONA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "815A QUARRY RD",
+          "owner": "medium508"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "1137 FOLSOM ST",
+          "owner": "mellow1man"
+        },
+        {
+          "address": "130 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "1316F GATEVIEW AVENUE",
+          "owner": "dawgfanusa"
+        },
+        {
+          "address": "1329 45TH AVE",
+          "owner": "aguilucho"
+        },
+        {
+          "address": "1367 SOUTH VAN NESS AVE",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "1592 WESTON CT",
+          "owner": "amit12"
+        },
+        {
+          "address": "1696 31ST AVE",
+          "owner": "scripto"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2068 MARKET ST",
+          "owner": "msinger"
+        },
+        {
+          "address": "229 STATES ST",
+          "owner": "lefthouse"
+        },
+        {
+          "address": "2540 41ST AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "2764 FOLSOM ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "2966 26TH AVE",
+          "owner": "lefthouse"
+        },
+        {
+          "address": "3090 SAN BRUNO AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "313 DELLBROOK AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "353 UPPER TER",
+          "owner": "marsutah"
+        },
+        {
+          "address": "415 LAKESHORE DR",
+          "owner": "chiun307"
+        },
+        {
+          "address": "560 47TH AVE",
+          "owner": "asgar66"
+        },
+        {
+          "address": "572 WILDWOOD WAY",
+          "owner": "morderigby"
+        },
+        {
+          "address": "645 VALENCIA ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "66 CALHOUN TER",
+          "owner": "beki"
+        },
+        {
+          "address": "724 MYRA WAY",
+          "owner": "misharli"
+        },
+        {
+          "address": "77 DOW PL",
+          "owner": "monsieurk6no"
+        },
+        {
+          "address": "791B SIBLEY RD",
+          "owner": "piroman"
+        },
+        {
+          "address": "96 MEGAN DR",
+          "owner": "jimjuice"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "133 NUEVA AVE",
+          "owner": "lefthouse"
+        },
+        {
+          "address": "155 EWING TER",
+          "owner": "andia2"
+        },
+        {
+          "address": "1685 GENEVA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2201 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "3090 SAN BRUNO AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "44 COLE ST",
+          "owner": "villamii"
+        },
+        {
+          "address": "550 JESSIE ST",
+          "owner": "crabfisher"
+        },
+        {
+          "address": "555 BUENA VISTA AVE",
+          "owner": "lefthouse"
+        },
+        {
+          "address": "565 SHOTWELL ST",
+          "owner": "bytesize"
+        },
+        {
+          "address": "5700 03RD ST",
+          "owner": "bajao"
+        },
+        {
+          "address": "595 RHODE ISLAND ST",
+          "owner": "asgar66"
+        },
+        {
+          "address": "924 GROVE ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "96 HOMESTEAD ST",
+          "owner": "discoball"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "130 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "1501 THOMAS AVE",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "1534 PERSHING DR",
+          "owner": "sxpstls"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "201 TELEGRAPH HILL BLVD",
+          "owner": "tobias"
+        },
+        {
+          "address": "212 CLARA ST",
+          "owner": "joedirt"
+        },
+        {
+          "address": "247 RAMSELL ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "2606 SACRAMENTO ST",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "2981 20TH AVE",
+          "owner": "yconnect"
+        },
+        {
+          "address": "3050 POLK ST",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "313 DELLBROOK AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "37 SEQUOIA WAY",
+          "owner": "jessaz"
+        },
+        {
+          "address": "429 HAZELWOOD AVE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "452 ULLOA ST",
+          "owner": "gunnarbuddy"
+        },
+        {
+          "address": "4817 MISSION ST",
+          "owner": "hansmeta"
+        },
+        {
+          "address": "71 WINFIELD ST",
+          "owner": "crabfisher"
+        },
+        {
+          "address": "749 VIENNA ST",
+          "owner": "angantyr"
+        },
+        {
+          "address": "815A QUARRY RD",
+          "owner": "medium508"
+        },
+        {
+          "address": "872 DUNCAN ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "934 SHOTWELL ST",
+          "owner": "del_campo"
+        }
+      ]
+    },
+    {
+      "name": "Large Library",
+      "addresses": [
+        {
+          "address": "1000 07TH ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "423B CLEMENTINA ST",
+          "owner": "bennist"
+        },
+        {
+          "address": "5700 03RD ST",
+          "owner": "bajao"
+        }
+      ]
+    },
+    {
+      "name": "Large Sports Bar",
+      "addresses": [
+        {
+          "address": "900 PENNSYLVANIA AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "101 BUCARELI DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "1200 BRODERICK ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "450 RAYMOND AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "655 SUNNYDALE AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "1127 CLEMENT ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "3101 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "4 CAMBON DR",
+          "owner": "kaciao"
+        },
+        {
+          "address": "450 RAYMOND AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "480 CASTRO ST",
+          "owner": "rrtt93"
+        }
+      ]
+    },
+    {
+      "name": "Live Theater",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "755 STANYAN ST",
+          "owner": "prospectgold"
+        }
+      ]
+    },
+    {
+      "name": "Local Brewery",
+      "addresses": [
+        {
+          "address": "1 BLYTHDALE AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "178 BROOKDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "2000 MCKINNON AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Zenith Terminal",
+      "addresses": [
+        {
+          "address": "3451 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "955 POTRERO AVE",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Luxury Fashion Boutique",
+      "addresses": [
+        {
+          "address": "1998 PACIFIC AVE",
+          "owner": "flexrip"
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "1199D EAST BEACH",
+          "owner": "maig"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "3 DAWSON PL",
+          "owner": "coffeesnob"
+        },
+        {
+          "address": "50 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "410 WINSTON DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pier Pressure Fish Market",
+      "addresses": [
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "54 FUNSTON AVE",
+          "owner": "archipelago"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "101 BUCARELI DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "1540 MASON ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "185 SAN ALESO AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "200 JENNINGS ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "29 BEACHMONT DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "410 WINSTON DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "834 DIVISADERO ST",
+          "owner": "beki"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Shoe Store Edition",
+      "addresses": [
+        {
+          "address": "410 WINSTON DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Uppany & Co. Edition",
+      "addresses": [
+        {
+          "address": "2930 22ND AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Main Street: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Main Street: Pier Pressure Fish Market",
+      "addresses": [
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Main Street: Shoe Store Edition",
+      "addresses": [
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Main Street: Uppany & Co. Edition",
+      "addresses": [
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "15 BEACHMONT DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1540 MASON ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "410 WINSTON DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "185 SAN ALESO AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "2515 TARAVAL ST",
+          "owner": "jhoff"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition building",
+      "addresses": [
+        {
+          "address": "101 BUCARELI DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "101 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "1310 SLOAT BLVD",
+          "owner": "hermess1"
+        },
+        {
+          "address": "1745 ALAMEDA ST",
+          "owner": "hilton"
+        },
+        {
+          "address": "182 TERRA VISTA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "200 JENNINGS ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "21 COLUMBIA SQUARE ST",
+          "owner": "joedirt"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "2912 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3101 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "3426 22ND ST",
+          "owner": "nbng"
+        },
+        {
+          "address": "410 WINSTON DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique",
+      "addresses": [
+        {
+          "address": "101 BUCARELI DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "101 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1745 ALAMEDA ST",
+          "owner": "hilton"
+        },
+        {
+          "address": "182 TERRA VISTA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "240 SAINT JOSEPHS AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "2906 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "3101 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "410 WINSTON DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "1155 LEAVENWORTH ST",
+          "owner": "oliver"
+        },
+        {
+          "address": "1786 UNION ST",
+          "owner": "piroman"
+        },
+        {
+          "address": "200 JENNINGS ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "410 WINSTON DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition building",
+      "addresses": [
+        {
+          "address": "100 15TH ST",
+          "owner": "hilton"
+        },
+        {
+          "address": "101 BUCARELI DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "101 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1301 46TH AVE",
+          "owner": "beki"
+        },
+        {
+          "address": "182 TERRA VISTA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1840 TURK ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "185 SAN ALESO AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "1945 EVANS AVE",
+          "owner": "zhidalgokidz"
+        },
+        {
+          "address": "200 JENNINGS ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "2918 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "400 CASTRO ST",
+          "owner": "rrtt93"
+        },
+        {
+          "address": "410 WINSTON DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Uppie Outfitters Edition",
+      "addresses": [
+        {
+          "address": "101 BUCARELI DR",
+          "owner": "amit12"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
+      "addresses": [
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular: The Salty Anchor Marine Supply",
+      "addresses": [
+        {
+          "address": "200 JENNINGS ST",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Mall of Upland",
+      "addresses": [
+        {
+          "address": "699 08TH ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Martial Arts Dojo",
+      "addresses": [
+        {
+          "address": "150 CORTES AVE",
+          "owner": "rammone222"
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "1200 07TH ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "1200 BRODERICK ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "1444B CROAKER COURT",
+          "owner": "atombomb"
+        },
+        {
+          "address": "2965 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2976A WASHINGTON ST",
+          "owner": "kveinvest_"
+        },
+        {
+          "address": "2995 20TH AVE",
+          "owner": "yconnect"
+        },
+        {
+          "address": "301 EWING TER",
+          "owner": "andia2"
+        },
+        {
+          "address": "3101 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "345 EWING TER",
+          "owner": "andia2"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "7 SAN ANTONIO PL",
+          "owner": "tobias"
+        },
+        {
+          "address": "788 18TH AVE",
+          "owner": "dondemarco"
+        }
+      ]
+    },
+    {
+      "name": "Mile's Beach Bikes",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Mile's Popcorn",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "214 LATHROP AVE",
+          "owner": "smuckuss"
+        },
+        {
+          "address": "40 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "2900 18TH ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        },
+        {
+          "address": "350 ARBALLO DR",
+          "owner": "toro33"
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "828 EL CAMINO DEL MAR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Moonbeam Diner",
+      "addresses": [
+        {
+          "address": "225 BUCKINGHAM WAY",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "More Than Three Bottles Condiment Kiosk",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "915 QUINTARA ST",
+          "owner": "tomcelot"
+        }
+      ]
+    },
+    {
+      "name": "Mother Cluckers Chicken",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "1950 PAGE ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2888 TAYLOR ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "3101 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "360 03RD ST",
+          "owner": "timel0rd"
+        },
+        {
+          "address": "441 MASON ST",
+          "owner": "tiamar"
+        },
+        {
+          "address": "443 BURNETT AVE",
+          "owner": "bleurain"
+        },
+        {
+          "address": "900 BAKER ST",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "900 BAKER ST",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Nathan's Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "1127 CHURCH ST",
+          "owner": "tonisan"
+        },
+        {
+          "address": "1766 39TH AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "1861 CHESTNUT ST",
+          "owner": "umbrellaboy"
+        },
+        {
+          "address": "1871 32ND AVE",
+          "owner": "piroman"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2085 CHESTNUT ST",
+          "owner": "jrwheels"
+        },
+        {
+          "address": "2095 46TH AVE",
+          "owner": "liquidaddict"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "56 WOODACRE DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "840 DOLORES ST",
+          "owner": "jrwheels"
+        },
+        {
+          "address": "902 47TH AVE",
+          "owner": "kaciao"
+        }
+      ]
+    },
+    {
+      "name": "Natural History Museum",
+      "addresses": [
+        {
+          "address": "1000 07TH ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Market",
+      "addresses": [
+        {
+          "address": "4627 MISSION ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "120 LATHROP AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "1540 JONES ST",
+          "owner": "tobias"
+        },
+        {
+          "address": "1560 TREAT AVE",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "2540 41ST AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "4041 GEARY BLVD",
+          "owner": "vines33"
+        },
+        {
+          "address": "5700 03RD ST",
+          "owner": "bajao"
+        },
+        {
+          "address": "601 ARBALLO DR",
+          "owner": "sunstar"
+        },
+        {
+          "address": "610A LONG BRIDGE ST",
+          "owner": "airdog"
+        }
+      ]
+    },
+    {
+      "name": "Neon Glide Roller Rink",
+      "addresses": [
+        {
+          "address": "190 HUBBELL ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "309 FONT BLVD",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Headquarters",
+      "addresses": [
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "1 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "140 DOLPHIN CT",
+          "owner": "woolrab6"
+        },
+        {
+          "address": "1444 LEAVENWORTH ST",
+          "owner": "bcrclau"
+        },
+        {
+          "address": "168 SHAWNEE AVE",
+          "owner": "wedgedcloud"
+        },
+        {
+          "address": "170 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "287 20TH AVE",
+          "owner": "elgaddi"
+        },
+        {
+          "address": "353 UPPER TER",
+          "owner": "marsutah"
+        },
+        {
+          "address": "4045 OCEAN AVE",
+          "owner": "manymore"
+        },
+        {
+          "address": "536 JONES ST",
+          "owner": "vines33"
+        },
+        {
+          "address": "5700 03RD ST",
+          "owner": "bajao"
+        },
+        {
+          "address": "608 SAWYER ST",
+          "owner": "jsawyer"
+        },
+        {
+          "address": "61 28TH ST",
+          "owner": "gueney1974"
+        },
+        {
+          "address": "801 SLOAT BLVD",
+          "owner": "android2000"
+        },
+        {
+          "address": "837 LISBON ST",
+          "owner": "budster"
+        },
+        {
+          "address": "9 MEGAN DR",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "927 HOWARD ST",
+          "owner": "ricry89"
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "173 ADDISON ST",
+          "owner": "karpediem"
+        },
+        {
+          "address": "2301 03RD ST",
+          "owner": "nichiren"
+        },
+        {
+          "address": "655 SUNNYDALE AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Nomi Sushi Bar",
+      "addresses": [
+        {
+          "address": "21 COLUMBIA SQUARE ST",
+          "owner": "joedirt"
+        }
+      ]
+    },
+    {
+      "name": "Office Complex",
+      "addresses": [
+        {
+          "address": "178 BROOKDALE AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "148 BRITTON ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "50D CRISP RD",
+          "owner": "aanuubeing"
+        },
+        {
+          "address": "522 08TH ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Oil Change center",
+      "addresses": [
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        }
+      ]
+    },
+    {
+      "name": "Old Crow Farm Market",
+      "addresses": [
+        {
+          "address": "56 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Olde Wonder Toys",
+      "addresses": [
+        {
+          "address": "50 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Optometrist",
+      "addresses": [
+        {
+          "address": "2930 22ND AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "2998 26TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "55 FAIR OAKS ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "73 BARCELONA AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Performing Arts Center",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1400 EUCALYPTUS DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1910 UNION ST",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "2945 OCEAN AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "2998 22ND AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "301 EDDY ST",
+          "owner": "vines33"
+        },
+        {
+          "address": "410 WINSTON DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "565 SHOTWELL ST",
+          "owner": "bytesize"
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "2201 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "2929 21ST AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "301 EDDY ST",
+          "owner": "vines33"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "545 SUMNER AVE",
+          "owner": "brauner_grup"
+        }
+      ]
+    },
+    {
+      "name": "Physical Therapy Clinic",
+      "addresses": [
+        {
+          "address": "2401 KEITH ST",
+          "owner": "viper13"
+        },
+        {
+          "address": "309 FONT BLVD",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "1818B WEDEMEYER ST",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "245 COLUMBUS AVE",
+          "owner": "crabfisher"
+        },
+        {
+          "address": "730 STOCKTON ST",
+          "owner": "crypt0fun"
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "536 JONES ST",
+          "owner": "vines33"
+        }
+      ]
+    },
+    {
+      "name": "Planetarium",
+      "addresses": [
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "699 08TH ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "1 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "301 MISSION ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "3451 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "501 DELANCEY ST",
+          "owner": "nerdslogic"
+        },
+        {
+          "address": "522 08TH ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "655 SUNNYDALE AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "100 TOCOLOMA AVE",
+          "owner": "jimjuice"
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "1615 CORTLAND AVE",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "2275 19TH AVE",
+          "owner": "fil_banks"
+        },
+        {
+          "address": "2540 41ST AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "555 SLOAT BLVD",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Post Office Distribution Center",
+      "addresses": [
+        {
+          "address": "101 MARKET ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "101 ANZAVISTA AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1200 07TH ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "1200 BRODERICK ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "132 MARVIEW WAY",
+          "owner": "msinger"
+        },
+        {
+          "address": "1463 MCALLISTER ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1819 KEITH ST",
+          "owner": "2stupid2win"
+        },
+        {
+          "address": "1900 CESAR CHAVEZ ST",
+          "owner": "amineu"
+        },
+        {
+          "address": "2068 MARKET ST",
+          "owner": "msinger"
+        },
+        {
+          "address": "2155 POLK ST",
+          "owner": "discoball"
+        },
+        {
+          "address": "2215 POWELL ST",
+          "owner": "jdad303"
+        },
+        {
+          "address": "226 RAYMOND AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "3080 23RD AVE",
+          "owner": "rockdrigo"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "3C PIER 7",
+          "owner": "theagency"
+        },
+        {
+          "address": "432 POWELL ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "470 CASTRO ST",
+          "owner": "rrtt93"
+        },
+        {
+          "address": "80 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Public Pool",
+      "addresses": [
+        {
+          "address": "2111 REVERE AVE",
+          "owner": "kaciao"
+        }
+      ]
+    },
+    {
+      "name": "QuickCash ATM",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Quickserver Surf Co",
+      "addresses": [
+        {
+          "address": "1301 46TH AVE",
+          "owner": "beki"
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "23 ROBINHOOD DR",
+          "owner": "atombomb"
+        },
+        {
+          "address": "798 FOLSOM ST",
+          "owner": "mina_m010"
+        }
+      ]
+    },
+    {
+      "name": "Recycling Center",
+      "addresses": [
+        {
+          "address": "2930 23RD AVE",
+          "owner": "junjunpnoy57"
+        }
+      ]
+    },
+    {
+      "name": "Regal Roots Salon",
+      "addresses": [
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        }
+      ]
+    },
+    {
+      "name": "Regional Hospital",
+      "addresses": [
+        {
+          "address": "900 PENNSYLVANIA AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Regional Police Station",
+      "addresses": [
+        {
+          "address": "350 AMBER DR",
+          "owner": "sunstar"
+        }
+      ]
+    },
+    {
+      "name": "Rick's Sporting Goods",
+      "addresses": [
+        {
+          "address": "309 FONT BLVD",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Rip Curl'd Swimwear",
+      "addresses": [
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Royal Nutcracker Shop",
+      "addresses": [
+        {
+          "address": "1801 LAGUNA HONDA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "184 HOOPER ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Salem Shawarma Kiosk",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "40 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Santas Alpine House",
+      "addresses": [
+        {
+          "address": "850 BRANNAN ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "1300 BUCHANAN ST",
+          "owner": "johndoe"
+        },
+        {
+          "address": "195B KISKA RD",
+          "owner": "5817748"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "200 EWING TER",
+          "owner": "poddx"
+        },
+        {
+          "address": "240 COLUMBUS AVE",
+          "owner": "johndoe"
+        },
+        {
+          "address": "2C TOWNSEND ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "4116 18TH ST",
+          "owner": "rrtt93"
+        },
+        {
+          "address": "700 MINNESOTA ST",
+          "owner": "clarksfork"
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "218 CHENERY ST",
+          "owner": "ste34"
+        },
+        {
+          "address": "2338 31ST AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "2562 33RD AVE",
+          "owner": "neloangelo21"
+        },
+        {
+          "address": "30 WOODACRE DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "3983 MISSION ST",
+          "owner": "datanasov"
+        },
+        {
+          "address": "4035 MISSION ST",
+          "owner": "datanasov"
+        },
+        {
+          "address": "4059 MISSION ST",
+          "owner": "datanasov"
+        },
+        {
+          "address": "458 MANGELS AVE",
+          "owner": "datanasov"
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "101 BUCARELI DR",
+          "owner": "amit12"
+        },
+        {
+          "address": "1590 JACKSON ST",
+          "owner": "gail45up"
+        },
+        {
+          "address": "258 MONTEREY BLVD",
+          "owner": "agoodcuppa"
+        },
+        {
+          "address": "2C TOWNSEND ST",
+          "owner": "jsnpatrick7"
+        },
+        {
+          "address": "52 TURQUOISE WAY",
+          "owner": "chrispee12"
+        },
+        {
+          "address": "7630 GEARY BLVD",
+          "owner": "theagency"
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "1030C GIRARD RD",
+          "owner": "uhubu"
+        },
+        {
+          "address": "103B MONTGOMERY ST",
+          "owner": "chiun307"
+        },
+        {
+          "address": "1105C BIGELOW COURT",
+          "owner": "cyberman1976"
+        },
+        {
+          "address": "2575 OCEAN AVE",
+          "owner": "coachfunk"
+        },
+        {
+          "address": "2901 21ST AVE",
+          "owner": "accapropy"
+        },
+        {
+          "address": "2909 24TH AVE",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "2941 26TH AVE",
+          "owner": "michaelrobs"
+        },
+        {
+          "address": "2945 21ST AVE",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "2965 26TH AVE",
+          "owner": "laban"
+        },
+        {
+          "address": "2974 26TH AVE",
+          "owner": "kafrica"
+        },
+        {
+          "address": "2980 26TH AVE",
+          "owner": "rockdrigo"
+        },
+        {
+          "address": "2990 26TH AVE",
+          "owner": "jah15"
+        },
+        {
+          "address": "301 MISSION ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "307 SLOAT BLVD",
+          "owner": "marsutah"
+        },
+        {
+          "address": "3415 22ND ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "3665 SCOTT ST",
+          "owner": "vthokie2008"
+        },
+        {
+          "address": "40E TUNNEL AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "40G TUNNEL AVE",
+          "owner": "kuronekos"
+        },
+        {
+          "address": "501 VAN NESS AVE",
+          "owner": "mralanc"
+        },
+        {
+          "address": "800 16TH ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "800 16TH ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "800 16TH ST",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "916 EDDY ST",
+          "owner": "5817748"
+        },
+        {
+          "address": "940 GROVE ST",
+          "owner": "prospectgold"
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "40 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Soccer Field",
+      "addresses": [
+        {
+          "address": "2 VIDAL DR",
+          "owner": "zhidalgokidz"
+        }
+      ]
+    },
+    {
+      "name": "Southside Boxing Club",
+      "addresses": [
+        {
+          "address": "309 FONT BLVD",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Sports Courts",
+      "addresses": [
+        {
+          "address": "1 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "450 RAYMOND AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "SuperKarts Mini Raceway",
+      "addresses": [
+        {
+          "address": "900 PENNSYLVANIA AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "120 LATHROP AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "2540 41ST AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "286 BEMIS ST",
+          "owner": "dannyboy26a"
+        },
+        {
+          "address": "360 03RD ST",
+          "owner": "timel0rd"
+        },
+        {
+          "address": "443 BURNETT AVE",
+          "owner": "bleurain"
+        },
+        {
+          "address": "500 FELTON ST",
+          "owner": "drrebrab"
+        },
+        {
+          "address": "5700 03RD ST",
+          "owner": "bajao"
+        },
+        {
+          "address": "701 SUNNYDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "727 GOLDEN GATE AVE",
+          "owner": "clarksfork"
+        },
+        {
+          "address": "866 BRANNAN ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "1 BLYTHDALE AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "1 MARKET ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "102 BUCARELI DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "1190 GILMAN AVE",
+          "owner": "mistermojave"
+        },
+        {
+          "address": "1200 07TH ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "1335 GRIFFITH ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "450 RAYMOND AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "999 BRANNAN ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Swiggly Soda Shop",
+      "addresses": [
+        {
+          "address": "1170 SACRAMENTO ST",
+          "owner": "beki"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        }
+      ]
+    },
+    {
+      "name": "SynthTag Laser Tag",
+      "addresses": [
+        {
+          "address": "190 HUBBELL ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Taco Stand",
+      "addresses": [
+        {
+          "address": "1766 39TH AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "432A AMATURY LOOP",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "56 WOODACRE DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "72 RONDEL PL",
+          "owner": "agoodcuppa"
+        }
+      ]
+    },
+    {
+      "name": "Tandoor House",
+      "addresses": [
+        {
+          "address": "225 BUCKINGHAM WAY",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Tattoo Studio",
+      "addresses": [
+        {
+          "address": "30 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "1170 SACRAMENTO ST",
+          "owner": "beki"
+        },
+        {
+          "address": "1380 07TH ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "Tennis court",
+      "addresses": [
+        {
+          "address": "309 FONT BLVD",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Arcade",
+      "addresses": [
+        {
+          "address": "300 STONECREST DR",
+          "owner": "shaktilyn"
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Firehouse",
+      "addresses": [
+        {
+          "address": "300 STONECREST DR",
+          "owner": "shaktilyn"
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Oven Bakery",
+      "addresses": [
+        {
+          "address": "300 STONECREST DR",
+          "owner": "shaktilyn"
+        }
+      ]
+    },
+    {
+      "name": "The Burger Stop",
+      "addresses": [
+        {
+          "address": "195B KISKA RD",
+          "owner": "5817748"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "40 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Cinnamon Swirl Kiosk",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Corner Drugstore",
+      "addresses": [
+        {
+          "address": "405 GIRARD ST",
+          "owner": "arashid1111"
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Escape",
+      "addresses": [
+        {
+          "address": "145 OXFORD ST",
+          "owner": "amit12"
+        },
+        {
+          "address": "195B KISKA RD",
+          "owner": "5817748"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2051 33RD AVE",
+          "owner": "piroman"
+        },
+        {
+          "address": "2337 VICENTE ST",
+          "owner": "piroman"
+        },
+        {
+          "address": "30 WOODACRE DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "301 CONGDON ST",
+          "owner": "justyncayce"
+        },
+        {
+          "address": "3090 VICENTE ST",
+          "owner": "rye1088"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "543 RHODE ISLAND ST",
+          "owner": "sylian"
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Crust Pizza",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Empanada Kiosk",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "54 MOUNTVIEW CT",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "64 WOODACRE DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "643A MASON ST",
+          "owner": "aqua262"
+        },
+        {
+          "address": "731 ANDOVER ST",
+          "owner": "chrispee12"
+        },
+        {
+          "address": "735 UNION ST",
+          "owner": "chrispee12"
+        }
+      ]
+    },
+    {
+      "name": "The Crooked Cod",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Curious Cauldron",
+      "addresses": [
+        {
+          "address": "64 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Golden Vault Bank",
+      "addresses": [
+        {
+          "address": "195 SHIPLEY ST",
+          "owner": "amit12"
+        },
+        {
+          "address": "600 TOWNSEND ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "The Harvest Oven",
+      "addresses": [
+        {
+          "address": "56 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Lobster Shack",
+      "addresses": [
+        {
+          "address": "699 08TH ST",
+          "owner": "hodler"
+        }
+      ]
+    },
+    {
+      "name": "The Moonbeam Bookstore",
+      "addresses": [
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "1070 GREEN ST",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "1201 08TH AVE",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "218 CHENERY ST",
+          "owner": "ste34"
+        },
+        {
+          "address": "50 WOODACRE DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "5428 ANZA ST",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "635 HEAD ST",
+          "owner": "laban"
+        },
+        {
+          "address": "642 TARAVAL ST",
+          "owner": "umbrellaboy"
+        }
+      ]
+    },
+    {
+      "name": "The Rocket Cup Cafe",
+      "addresses": [
+        {
+          "address": "1650 LOMBARD ST",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "1199D EAST BEACH",
+          "owner": "maig"
+        },
+        {
+          "address": "195B KISKA RD",
+          "owner": "5817748"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2085 CHESTNUT ST",
+          "owner": "jrwheels"
+        },
+        {
+          "address": "2271 47TH AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        },
+        {
+          "address": "64 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "112 FOERSTER ST",
+          "owner": "chiun307"
+        },
+        {
+          "address": "1356 47TH AVE",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "2255 35TH AVE",
+          "owner": "piroman"
+        },
+        {
+          "address": "3120 BAKER ST",
+          "owner": "chiun307"
+        },
+        {
+          "address": "32 DORLAND ST",
+          "owner": "msinger"
+        },
+        {
+          "address": "469 COLLINGWOOD ST",
+          "owner": "chiun307"
+        },
+        {
+          "address": "567 VIENNA ST",
+          "owner": "baconhouse"
+        },
+        {
+          "address": "663 37TH AVE",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "775 20TH AVE",
+          "owner": "arakat"
+        }
+      ]
+    },
+    {
+      "name": "The Sugar Ring Donut Kiosk",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "3451 19TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "1326 28TH AVE",
+          "owner": "arthurrmit"
+        }
+      ]
+    },
+    {
+      "name": "The Tipsy Tiki Bar",
+      "addresses": [
+        {
+          "address": "100 TOCOLOMA AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "170 EUCALYPTUS DR",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "369 THE EMBARCADERO",
+          "owner": "pablo_isa"
+        }
+      ]
+    },
+    {
+      "name": "The Totally Official Cup Flag Stand",
+      "addresses": [
+        {
+          "address": "221 GLENVIEW DR",
+          "owner": "trendyprop"
+        },
+        {
+          "address": "555 SLOAT BLVD",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Twisted Pretzel",
+      "addresses": [
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Upland Needle",
+      "addresses": [
+        {
+          "address": "3555 CESAR CHAVEZ ST",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "45 PIER",
+          "owner": "theagency"
+        },
+        {
+          "address": "650 07TH ST",
+          "owner": "hodler"
+        },
+        {
+          "address": "88 HOWARD ST",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Upland Y Rec Center",
+      "addresses": [
+        {
+          "address": "309 FONT BLVD",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "The Witching Wardrobe",
+      "addresses": [
+        {
+          "address": "50 WOODACRE DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Theater",
+      "addresses": [
+        {
+          "address": "2301 03RD ST",
+          "owner": "nichiren"
+        },
+        {
+          "address": "470 PENINSULA AVE",
+          "owner": "lefthouse"
+        }
+      ]
+    },
+    {
+      "name": "Thee Olde Spaghetti Factory",
+      "addresses": [
+        {
+          "address": "900 HYDE ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "2241 GEARY BLVD",
+          "owner": "teeem"
+        },
+        {
+          "address": "50A DARIEN WAY",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "1359 10TH AVE",
+          "owner": "piroman"
+        },
+        {
+          "address": "1398B THE EMBARCADERO",
+          "owner": "ryanmiano"
+        },
+        {
+          "address": "1478 40TH AVE",
+          "owner": "piroman"
+        },
+        {
+          "address": "1829 TURK ST",
+          "owner": "baconhouse"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        },
+        {
+          "address": "209 BRIGHTON AVE",
+          "owner": "baconhouse"
+        },
+        {
+          "address": "2468 POST ST",
+          "owner": "baconhouse"
+        },
+        {
+          "address": "351 SCOTT ST",
+          "owner": "baconhouse"
+        },
+        {
+          "address": "432A AMATURY LOOP",
+          "owner": "arthurrmit"
+        },
+        {
+          "address": "47 STARVIEW WAY",
+          "owner": "beulemann"
+        },
+        {
+          "address": "5355 ANZA ST",
+          "owner": "allanvela"
+        },
+        {
+          "address": "555 SLOAT BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "570 43RD AVE",
+          "owner": "baconhouse"
+        },
+        {
+          "address": "76 TURQUOISE WAY",
+          "owner": "rdpfeiffer"
+        },
+        {
+          "address": "94 SANTA MONICA WAY",
+          "owner": "baconhouse"
+        }
+      ]
+    },
+    {
+      "name": "Toy Store",
+      "addresses": [
+        {
+          "address": "21 COLUMBIA SQUARE ST",
+          "owner": "joedirt"
+        }
+      ]
+    },
+    {
+      "name": "Try Harder Gym",
+      "addresses": [
+        {
+          "address": "160 KING ST",
+          "owner": "agecus"
+        }
+      ]
+    },
+    {
+      "name": "Ultra Beauty Co",
+      "addresses": [
+        {
+          "address": "1 BLYTHDALE AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "University",
+      "addresses": [
+        {
+          "address": "500 ARBALLO DR",
+          "owner": "amit12"
+        }
+      ]
+    },
+    {
+      "name": "Upland Axes",
+      "addresses": [
+        {
+          "address": "1201 ILLINOIS ST",
+          "owner": "shaktilyn"
+        }
+      ]
+    },
+    {
+      "name": "Upland Junior High",
+      "addresses": [
+        {
+          "address": "1801 25TH ST",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "120 LATHROP AVE",
+          "owner": "jimjuice"
+        },
+        {
+          "address": "4041 GEARY BLVD",
+          "owner": "vines33"
+        },
+        {
+          "address": "9 AUGUST ALY",
+          "owner": "uplandinger"
+        }
+      ]
+    },
+    {
+      "name": "Welcome Point Travel Center",
+      "addresses": [
+        {
+          "address": "190 JUNIPERO SERRA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "2 GARCES DR",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Wheel Alignment center",
+      "addresses": [
+        {
+          "address": "50A DARIEN WAY",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Wonderland Cocoa House",
+      "addresses": [
+        {
+          "address": "1801 LAGUNA HONDA BLVD",
+          "owner": "recourier"
+        },
+        {
+          "address": "988 FULTON ST",
+          "owner": "2stupid2win"
+        }
+      ]
+    }
+  ]
+}
