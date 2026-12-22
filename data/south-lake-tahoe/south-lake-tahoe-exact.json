@@ -1,0 +1,1178 @@
+{
+  "id": "south-lake-tahoe",
+  "name": "South Lake Tahoe",
+  "buildings": [
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "2074 LAKE TAHOE BLVD",
+          "owner": "bostic"
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "2693 KUBEL AVE",
+          "owner": "texaschip"
+        },
+        {
+          "address": "887 CLEMENT ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "1861 F ST",
+          "owner": "bkinmt"
+        },
+        {
+          "address": "2232 VENICE DR",
+          "owner": "kaktuswren"
+        },
+        {
+          "address": "394 WEDELN CT",
+          "owner": "cumal"
+        },
+        {
+          "address": "647 CLEMENT ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "2309 IDAHO AVE",
+          "owner": "dryshadow"
+        },
+        {
+          "address": "795 JAMES AVE",
+          "owner": "dryshadow"
+        },
+        {
+          "address": "887 JULIE LN",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "935 JULIE LN",
+          "owner": "wilson144"
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "1258 EMERALD BAY RD",
+          "owner": "aleandwhisky"
+        },
+        {
+          "address": "1497 MURIETTA DR",
+          "owner": "shltrgrp"
+        },
+        {
+          "address": "1923 CATHEDRAL CT",
+          "owner": "brennzo"
+        },
+        {
+          "address": "2176 HELEN AVE",
+          "owner": "duopy3"
+        },
+        {
+          "address": "3867 PIONEER TRL",
+          "owner": "5817748"
+        },
+        {
+          "address": "647 CLEMENT ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Brewery",
+      "addresses": [
+        {
+          "address": "7026 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "1034 RENO AVE",
+          "owner": "utah80_mrp"
+        },
+        {
+          "address": "1133 SKI RUN BLVD",
+          "owner": "scientist"
+        },
+        {
+          "address": "1160 BONANZA AVE",
+          "owner": "samiam1966"
+        },
+        {
+          "address": "1620 SHOP ST",
+          "owner": "scientist"
+        },
+        {
+          "address": "1832 SHADY LN",
+          "owner": "samiam1966"
+        },
+        {
+          "address": "1874 10TH ST",
+          "owner": "aento"
+        },
+        {
+          "address": "2601 ALMA AVE",
+          "owner": "goldieloxx"
+        },
+        {
+          "address": "2640 ELWOOD AVE",
+          "owner": "dryshadow"
+        },
+        {
+          "address": "2640 ELWOOD AVE",
+          "owner": "dryshadow"
+        },
+        {
+          "address": "2961 FREEL PEAK AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "3311 LAKE TAHOE BLVD",
+          "owner": "duopy3"
+        },
+        {
+          "address": "3357 LAKE TAHOE BLVD",
+          "owner": "roninxtaiken"
+        },
+        {
+          "address": "3996 LAKE TAHOE BLVD",
+          "owner": "papillon777"
+        },
+        {
+          "address": "651 CLEMENT ST",
+          "owner": "aento"
+        },
+        {
+          "address": "702 SAND HARBOR RD",
+          "owner": "betz25"
+        },
+        {
+          "address": "850 CLEMENT ST",
+          "owner": "aento"
+        },
+        {
+          "address": "887 JULIE LN",
+          "owner": "aento"
+        },
+        {
+          "address": "978 LAKEVIEW AVE",
+          "owner": "dryshadow"
+        },
+        {
+          "address": "978 LAKEVIEW AVE",
+          "owner": "dryshadow"
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "636 TATA LN",
+          "owner": "aento"
+        },
+        {
+          "address": "7026 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Candy shop",
+      "addresses": [
+        {
+          "address": "580 EMERALD BAY RD",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1095 LAKEVIEW AVE",
+          "owner": "pinnacle_man"
+        },
+        {
+          "address": "2031 WEST WAY",
+          "owner": "samiam1966"
+        },
+        {
+          "address": "2530 PALMIRA AVE",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "3436 LAKE TAHOE BLVD",
+          "owner": "mickis"
+        },
+        {
+          "address": "3490 LAKE TAHOE BLVD",
+          "owner": "aka9fingers"
+        },
+        {
+          "address": "906 EMERALD BAY RD",
+          "owner": "pinnacle_man"
+        },
+        {
+          "address": "941 TALLAC AVE",
+          "owner": "bostic"
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "1471 FRIANT DR",
+          "owner": "shltrgrp"
+        },
+        {
+          "address": "1677 GLENWOOD WAY",
+          "owner": "aka9fingers"
+        },
+        {
+          "address": "3490 LAKE TAHOE BLVD",
+          "owner": "aka9fingers"
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "1148 INDUSTRIAL AVE",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "3043 HARRISON AVE",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "2173 RUTH AVE",
+          "owner": "duopy3"
+        },
+        {
+          "address": "3546 SPRUCE AVE",
+          "owner": "sunshine1975"
+        },
+        {
+          "address": "382 CRYSTAL CT",
+          "owner": "benwenning"
+        },
+        {
+          "address": "799 PALOMA AVE",
+          "owner": "crypt0fun"
+        },
+        {
+          "address": "963 3RD ST",
+          "owner": "jctrini"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "2679 PINTER AVE",
+          "owner": "ballsmccloud"
+        },
+        {
+          "address": "2734 KNOX AVE",
+          "owner": "dahvide"
+        },
+        {
+          "address": "3181 PASADENA AVE",
+          "owner": "dryshadow"
+        },
+        {
+          "address": "3806 STEWART WAY",
+          "owner": "kafkaskatze"
+        },
+        {
+          "address": "3867 PIONEER TRL",
+          "owner": "5817748"
+        },
+        {
+          "address": "3924 LAKE TAHOE BLVD",
+          "owner": "5817748"
+        },
+        {
+          "address": "664 CLEMENT ST",
+          "owner": "aento"
+        },
+        {
+          "address": "852 PALOMA AVE",
+          "owner": "dryshadow"
+        },
+        {
+          "address": "978 LAKEVIEW AVE",
+          "owner": "dryshadow"
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "702 SAND HARBOR RD",
+          "owner": "betz25"
+        }
+      ]
+    },
+    {
+      "name": "Community Center",
+      "addresses": [
+        {
+          "address": "646 GLORENE AVE",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "Crooked Coffin Workshop",
+      "addresses": [
+        {
+          "address": "1164 TATA LN",
+          "owner": "hopsnschnapp"
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "1178 TATA LN",
+          "owner": "hopsnschnapp"
+        },
+        {
+          "address": "2170 SOUTH AVE",
+          "owner": "duopy3"
+        },
+        {
+          "address": "2732 YOUNG ST",
+          "owner": "mattbrock89"
+        },
+        {
+          "address": "3924 LAKE TAHOE BLVD",
+          "owner": "5817748"
+        },
+        {
+          "address": "894 LAPHAM DR",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "Delicatessen shop",
+      "addresses": [
+        {
+          "address": "1648 SHERMAN WAY",
+          "owner": "gwizer54270"
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "1902 10TH ST",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "2176 SOUTH AVE",
+          "owner": "duopy3"
+        },
+        {
+          "address": "2340 SKY MEADOWS CT",
+          "owner": "bostic"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store",
+      "addresses": [
+        {
+          "address": "2948 OAKLAND AVE",
+          "owner": "wizkerbizkit"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy",
+      "addresses": [
+        {
+          "address": "2176 SOUTH AVE",
+          "owner": "duopy3"
+        },
+        {
+          "address": "852 PALOMA AVE",
+          "owner": "dryshadow"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "2087 JAMES AVE",
+          "owner": "cannabudzfms"
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "628 GLORENE AVE",
+          "owner": "samiam1966"
+        },
+        {
+          "address": "831 ELOISE AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Fast Food Joint",
+      "addresses": [
+        {
+          "address": "1980 TUCKER AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "2241 JAMES AVE",
+          "owner": "bozart"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "1069 TROUT CREEK AVE",
+          "owner": "jeanmi57"
+        },
+        {
+          "address": "1874 10TH ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "1020 WILDWOOD AVE",
+          "owner": "scientist"
+        },
+        {
+          "address": "2173 RUTH AVE",
+          "owner": "duopy3"
+        },
+        {
+          "address": "2201 TEXAS AVE",
+          "owner": "dasmustang"
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "2174 BIG PINE AVE",
+          "owner": "winpiglerm"
+        },
+        {
+          "address": "802 LASSEN DR",
+          "owner": "edlinrobert"
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "2207 SOUTH AVE",
+          "owner": "cheebenz"
+        },
+        {
+          "address": "553 JAMES AVE",
+          "owner": "samiam1966"
+        },
+        {
+          "address": "738 TAHOE KEYS BLVD",
+          "owner": "dannycarb"
+        },
+        {
+          "address": "847 CLEMENT ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Hook & Tackle Bait Shop",
+      "addresses": [
+        {
+          "address": "1091 LAKEVIEW AVE",
+          "owner": "joedirt"
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "2178 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1874 10TH ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1427 BOZEMAN DR",
+          "owner": "kaciao"
+        },
+        {
+          "address": "2291 TAHOE VISTA DR",
+          "owner": "stevo7171"
+        },
+        {
+          "address": "2335 SKY MEADOWS CT",
+          "owner": "talljames"
+        },
+        {
+          "address": "664 CLEMENT ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "3490 LAKE TAHOE BLVD",
+          "owner": "aka9fingers"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "1471 FRIANT DR",
+          "owner": "shltrgrp"
+        },
+        {
+          "address": "1881 AGATE ST",
+          "owner": "aento"
+        },
+        {
+          "address": "3672 PARADISE AVE",
+          "owner": "texaschip"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "593 TAHOE KEYS BLVD",
+          "owner": "wimali72"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "3130 BERKELEY AVE",
+          "owner": "bozart"
+        },
+        {
+          "address": "534 TAHOE KEYS BLVD",
+          "owner": "wimali72"
+        }
+      ]
+    },
+    {
+      "name": "Large Electronic store",
+      "addresses": [
+        {
+          "address": "2033 C ST",
+          "owner": "aleandwhisky"
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "2057 10TH ST",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "1874 10TH ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "1255 MARTIN AVE",
+          "owner": "bostic"
+        }
+      ]
+    },
+    {
+      "name": "Live Theater",
+      "addresses": [
+        {
+          "address": "3380 PIONEER TRL",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "933 ELOISE AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "2176 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Uppany & Co. Edition",
+      "addresses": [
+        {
+          "address": "2176 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "1149 MARGARET AVE",
+          "owner": "hopsnschnapp"
+        },
+        {
+          "address": "2176 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "2176 SOUTH AVE",
+          "owner": "duopy3"
+        },
+        {
+          "address": "2545 OSBORNE AVE",
+          "owner": "missmarlow"
+        },
+        {
+          "address": "2640 ELWOOD AVE",
+          "owner": "dryshadow"
+        },
+        {
+          "address": "3181 PASADENA AVE",
+          "owner": "dryshadow"
+        },
+        {
+          "address": "978 LAKEVIEW AVE",
+          "owner": "dryshadow"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition building",
+      "addresses": [
+        {
+          "address": "2176 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique",
+      "addresses": [
+        {
+          "address": "2230 LAKE TAHOE BLVD",
+          "owner": "ndeproks"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "2176 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition building",
+      "addresses": [
+        {
+          "address": "1012 INDUSTRIAL AVE",
+          "owner": "atombomb"
+        },
+        {
+          "address": "2176 SOUTH AVE",
+          "owner": "duopy3"
+        },
+        {
+          "address": "680 TAYLOR WAY",
+          "owner": "jairome"
+        }
+      ]
+    },
+    {
+      "name": "Martial Arts Dojo",
+      "addresses": [
+        {
+          "address": "602 LUCERNE WAY",
+          "owner": "ko_ninja"
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "2180 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "3650 PIONEER TRL",
+          "owner": "bostic"
+        },
+        {
+          "address": "571 ELOISE AVE",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "Nathan's Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "3171 PASADENA AVE",
+          "owner": "bigmoof"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Market",
+      "addresses": [
+        {
+          "address": "927 CREEKWOOD DR",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "2961 FREEL PEAK AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "3460 LAKE TAHOE BLVD",
+          "owner": "teva1"
+        },
+        {
+          "address": "556 EMERALD BAY RD",
+          "owner": "samiam1966"
+        },
+        {
+          "address": "831 ELOISE AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "1034 RENO AVE",
+          "owner": "utah80_mrp"
+        },
+        {
+          "address": "1874 10TH ST",
+          "owner": "aento"
+        },
+        {
+          "address": "802 LASSEN DR",
+          "owner": "edlinrobert"
+        }
+      ]
+    },
+    {
+      "name": "Nomi Sushi Bar",
+      "addresses": [
+        {
+          "address": "1116 DEDI AVE",
+          "owner": "hopsnschnapp"
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "1030 INDUSTRIAL AVE",
+          "owner": "archipelago"
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "7026 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Pho Whoa",
+      "addresses": [
+        {
+          "address": "747 LASSEN DR",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "2520 PALMIRA AVE",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "3717 REGINA RD",
+          "owner": "kveinvest_"
+        },
+        {
+          "address": "3801 NEEDLE PEAK RD",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "1027 2ND ST",
+          "owner": "raf0777"
+        },
+        {
+          "address": "731 LOS ANGELES AVE",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "Police Detention center",
+      "addresses": [
+        {
+          "address": "932 JULIE LN",
+          "owner": "aleandwhisky"
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "2143 RUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "651 CLEMENT ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "837 ROGER AVE",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "3688 SPRUCE AVE",
+          "owner": "nf_holdings"
+        },
+        {
+          "address": "841 MICHAEL DR",
+          "owner": "mintaka"
+        },
+        {
+          "address": "850 CLEMENT ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Public Pool",
+      "addresses": [
+        {
+          "address": "2170 SOUTH AVE",
+          "owner": "duopy3"
+        },
+        {
+          "address": "879 ELOISE AVE",
+          "owner": "tb125"
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "756 EMERALD BAY RD",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Rip Curl'd Swimwear",
+      "addresses": [
+        {
+          "address": "1091 LAKEVIEW AVE",
+          "owner": "joedirt"
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "1881 AGATE ST",
+          "owner": "aento"
+        }
+      ]
+    },
+    {
+      "name": "Science Museum",
+      "addresses": [
+        {
+          "address": "2070 LAKE TAHOE BLVD",
+          "owner": "bostic"
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "2640 ELWOOD AVE",
+          "owner": "dryshadow"
+        },
+        {
+          "address": "3721 FOREST AVE",
+          "owner": "texaschip"
+        },
+        {
+          "address": "930 JULIE LN",
+          "owner": "aleandwhisky"
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "2042 5TH ST",
+          "owner": "cannabudzfms"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "1242 EMERALD BAY RD",
+          "owner": "usephius"
+        },
+        {
+          "address": "2133 RUTH AVE",
+          "owner": "duopy3"
+        },
+        {
+          "address": "2265 ELOISE AVE",
+          "owner": "samiam1966"
+        },
+        {
+          "address": "755 ELOISE AVE",
+          "owner": "marcosasc"
+        },
+        {
+          "address": "936 JULIE LN",
+          "owner": "aleandwhisky"
+        }
+      ]
+    },
+    {
+      "name": "Swiggly Soda Shop",
+      "addresses": [
+        {
+          "address": "2170 SOUTH AVE",
+          "owner": "duopy3"
+        }
+      ]
+    },
+    {
+      "name": "Tandoor House",
+      "addresses": [
+        {
+          "address": "2235 TEXAS AVE",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "1030 INDUSTRIAL AVE",
+          "owner": "archipelago"
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Empanada Kiosk",
+      "addresses": [
+        {
+          "address": "477 CARSON CT",
+          "owner": "baconhouse"
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "1056 SKI RUN BLVD",
+          "owner": "theemporium"
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "1045 INDUSTRIAL AVE",
+          "owner": "samiam1966"
+        }
+      ]
+    },
+    {
+      "name": "Wonderland Cocoa House",
+      "addresses": [
+        {
+          "address": "861 EMERALD BAY RD",
+          "owner": "snowone"
+        }
+      ]
+    }
+  ]
+}

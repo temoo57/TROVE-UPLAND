@@ -1,0 +1,4165 @@
+{
+  "id": "fresno",
+  "name": "Fresno",
+  "buildings": [
+    {
+      "name": "🎄 Pine Tree (phase 5)",
+      "addresses": [
+        {
+          "address": "6601 W YALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2475 S CHERRY AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "456 E STANISLAUS ST APT 105",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "967 E CROMWELL AVE",
+          "owner": ""
+        },
+        {
+          "address": "2208 E CHRISTOPHER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "5866 W SHIELDS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1383 N ESTHER WAY",
+          "owner": ""
+        },
+        {
+          "address": "515 E HAMPTON WAY",
+          "owner": ""
+        },
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "1960 N RING AVE",
+          "owner": ""
+        },
+        {
+          "address": "528 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "7097 N CARNEGIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1734 N DELBERT AVE",
+          "owner": ""
+        },
+        {
+          "address": "2691 N MARTY AVE",
+          "owner": ""
+        },
+        {
+          "address": "4052 E EL MONTE WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "846 F ST",
+          "owner": ""
+        },
+        {
+          "address": "1504 B ST",
+          "owner": ""
+        },
+        {
+          "address": "2302 S MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1416 ASHLAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "6664 N BENDEL AVE",
+          "owner": ""
+        },
+        {
+          "address": "6695 N DELBERT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Art Museum",
+      "addresses": [
+        {
+          "address": "1347 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Atomic Auto Service",
+      "addresses": [
+        {
+          "address": "5866 W SHIELDS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1306 N FARRIS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1115 G ST",
+          "owner": ""
+        },
+        {
+          "address": "3065 E SHAW AVE",
+          "owner": ""
+        },
+        {
+          "address": "781 PISTACHIO AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "704 G ST",
+          "owner": ""
+        },
+        {
+          "address": "3313 E SIERRA MADRE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "651 E HAMPTON WAY",
+          "owner": ""
+        },
+        {
+          "address": "4455 E CHURCH AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Avocado Tree",
+      "addresses": [
+        {
+          "address": "5866 W SHIELDS AVE",
+          "owner": ""
+        },
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "1439 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "5913 E TULARE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "637 E ST",
+          "owner": ""
+        },
+        {
+          "address": "746 F ST",
+          "owner": ""
+        },
+        {
+          "address": "515 E OLEANDER AVE",
+          "owner": ""
+        },
+        {
+          "address": "1350 E ANNADALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1383 N ESTHER WAY",
+          "owner": ""
+        },
+        {
+          "address": "541 E HAMPTON WAY",
+          "owner": ""
+        },
+        {
+          "address": "1092 E SIERRA AVE",
+          "owner": ""
+        },
+        {
+          "address": "321 W MINARETS AVE",
+          "owner": ""
+        },
+        {
+          "address": "718 W FONTAINE LN",
+          "owner": ""
+        },
+        {
+          "address": "642 N SHIRLEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "482 W RIALTO AVE",
+          "owner": ""
+        },
+        {
+          "address": "493 W PICO AVE",
+          "owner": ""
+        },
+        {
+          "address": "5431 E EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "6430 E MONO ST",
+          "owner": ""
+        },
+        {
+          "address": "5301 W NORMAL AVE",
+          "owner": ""
+        },
+        {
+          "address": "5716 W ESCALON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "4140 N WILSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1340 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "5449 COLUMBIA DR N",
+          "owner": ""
+        },
+        {
+          "address": "8873 N CHESTNUT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "1340 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "4553 E FLORENCE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "1525 S 2ND ST",
+          "owner": ""
+        },
+        {
+          "address": "841 F ST",
+          "owner": ""
+        },
+        {
+          "address": "2369 S POPPY AVE",
+          "owner": ""
+        },
+        {
+          "address": "3881 E BUCKINGHAM WAY",
+          "owner": ""
+        },
+        {
+          "address": "9349 N ASHFORD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Barn & Nobles",
+      "addresses": [
+        {
+          "address": "737 E ST",
+          "owner": ""
+        },
+        {
+          "address": "4124 N WILSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Basketball court",
+      "addresses": [
+        {
+          "address": "3743 E JENSEN AVE",
+          "owner": ""
+        },
+        {
+          "address": "347 E SHEPHERD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Beach Feet Sandals",
+      "addresses": [
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Begonia Rex",
+      "addresses": [
+        {
+          "address": "5866 W SHIELDS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Beyond the Bath",
+      "addresses": [
+        {
+          "address": "3875 E CHURCH AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Big Fish Balls",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Birch Tree",
+      "addresses": [
+        {
+          "address": "420 W SIERRA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bird Of Paradise",
+      "addresses": [
+        {
+          "address": "5866 W SHIELDS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "420 W SIERRA AVE",
+          "owner": ""
+        },
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "1317 N ADLER AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "5692 E CHRISTINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2374 S SABRE AVE",
+          "owner": ""
+        },
+        {
+          "address": "5614 E BURNS AVE",
+          "owner": ""
+        },
+        {
+          "address": "3495 S MAPLE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2530 S POPPY AVE",
+          "owner": ""
+        },
+        {
+          "address": "1420 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1527 B ST",
+          "owner": ""
+        },
+        {
+          "address": "315 W HAWES AVE",
+          "owner": ""
+        },
+        {
+          "address": "2643 TUOLUMNE ST",
+          "owner": ""
+        },
+        {
+          "address": "3060 E WHITE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1525 S 2ND ST",
+          "owner": ""
+        },
+        {
+          "address": "1115 N THORNE AVE",
+          "owner": ""
+        },
+        {
+          "address": "515 E HAMPTON WAY",
+          "owner": ""
+        },
+        {
+          "address": "5142 N GLENN AVE",
+          "owner": ""
+        },
+        {
+          "address": "8421 N POPLAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "2774 E REVERE RD",
+          "owner": ""
+        },
+        {
+          "address": "88 N DEWITT AVE APT 91",
+          "owner": ""
+        },
+        {
+          "address": "1101 N ARMSTRONG AVE",
+          "owner": ""
+        },
+        {
+          "address": "1302 HANSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "2659 RICHERT AVE",
+          "owner": ""
+        },
+        {
+          "address": "8317 E SANDERS CT",
+          "owner": ""
+        },
+        {
+          "address": "4595 E SHIELDS AVE",
+          "owner": ""
+        },
+        {
+          "address": "3410 W WRENWOOD AVE",
+          "owner": ""
+        },
+        {
+          "address": "4066 N KATY AVE",
+          "owner": ""
+        },
+        {
+          "address": "5641 W COTTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "4505 W OLIVE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bougainvillea",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "1621 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "2449 S CHERRY AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "1526 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1218 MERCED ST",
+          "owner": ""
+        },
+        {
+          "address": "1350 E ANNADALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "7698 N DEARING AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "5081 E LANE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1347 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Burger Pavilion",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "5213 E PINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "457 E KEARNEY BLVD",
+          "owner": ""
+        },
+        {
+          "address": "940 MERCED ST",
+          "owner": ""
+        },
+        {
+          "address": "1340 MARIPOSA ST",
+          "owner": ""
+        },
+        {
+          "address": "1430 MARIPOSA ST",
+          "owner": ""
+        },
+        {
+          "address": "1427 1429 TULARE ST",
+          "owner": ""
+        },
+        {
+          "address": "1544 TULARE ST",
+          "owner": ""
+        },
+        {
+          "address": "1068 G ST",
+          "owner": ""
+        },
+        {
+          "address": "1417 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1340 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "746 F ST",
+          "owner": ""
+        },
+        {
+          "address": "641 G ST",
+          "owner": ""
+        },
+        {
+          "address": "3225 E HAMILTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1439 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "411 N GLENN AVE APT 103",
+          "owner": ""
+        },
+        {
+          "address": "106 108 W OLIVE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1560 N MARKS AVE",
+          "owner": ""
+        },
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "2643 N ELLENDALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "2504 W KEARNEY BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1106 S HUGHES AVE",
+          "owner": ""
+        },
+        {
+          "address": "515 E HAMPTON WAY",
+          "owner": ""
+        },
+        {
+          "address": "3397 E FAIRMONT AVE APT E",
+          "owner": ""
+        },
+        {
+          "address": "271 FAIRMONT AVE APT 102",
+          "owner": ""
+        },
+        {
+          "address": "3235 FILBERT AVE",
+          "owner": ""
+        },
+        {
+          "address": "2306 BROWNING AVE",
+          "owner": ""
+        },
+        {
+          "address": "784 S BLISS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1656 W ESCALON AVE",
+          "owner": ""
+        },
+        {
+          "address": "4220 W FIGARDEN DR # 104",
+          "owner": ""
+        },
+        {
+          "address": "6281 N BABIGIAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2830 CLAREMONT AVE",
+          "owner": ""
+        },
+        {
+          "address": "5245 N AUGUSTA ST",
+          "owner": ""
+        },
+        {
+          "address": "3924 E BALCH AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1131 FRESNO ST",
+          "owner": ""
+        },
+        {
+          "address": "1220 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "805 FRESNO ST",
+          "owner": ""
+        },
+        {
+          "address": "829 833 F ST",
+          "owner": ""
+        },
+        {
+          "address": "746 F ST",
+          "owner": ""
+        },
+        {
+          "address": "1909 S FRUIT AVE",
+          "owner": ""
+        },
+        {
+          "address": "1120 N GLENN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1545 N 5TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2276 W BULLARD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "CineSpark Theatre",
+      "addresses": [
+        {
+          "address": "3883 E CALWA AVE STE 108",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "885 ROBINSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "401 N MINNEWAWA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "1340 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1323 FRESNO ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "746 F ST",
+          "owner": ""
+        },
+        {
+          "address": "1420 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1131 FRESNO ST",
+          "owner": ""
+        },
+        {
+          "address": "3371 N DEWEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "3670 W BEECHWOOD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2098 POLSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "5735 E BUTLER AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1111 E BREMER AVE",
+          "owner": ""
+        },
+        {
+          "address": "820 N FULTON ST",
+          "owner": ""
+        },
+        {
+          "address": "2245 SAN JOAQUIN ST",
+          "owner": ""
+        },
+        {
+          "address": "1430 MARIPOSA ST",
+          "owner": ""
+        },
+        {
+          "address": "1561 B ST",
+          "owner": ""
+        },
+        {
+          "address": "221 E STROTHER AVE",
+          "owner": ""
+        },
+        {
+          "address": "3225 E HAMILTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1037 N GARDEN AVE",
+          "owner": ""
+        },
+        {
+          "address": "2916 N 9TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1939 E ASHLAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "515 E HAMPTON WAY",
+          "owner": ""
+        },
+        {
+          "address": "5367 N KAVANAGH AVE",
+          "owner": ""
+        },
+        {
+          "address": "3579 W MAGILL AVE",
+          "owner": ""
+        },
+        {
+          "address": "7044 N FARRIS AVE",
+          "owner": ""
+        },
+        {
+          "address": "8421 N POPLAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "7683 N BAIRD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2308 E BEDFORD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2397 E BRANDON LN",
+          "owner": ""
+        },
+        {
+          "address": "9460 N SOMMERVILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1626 EL PASO AVE",
+          "owner": ""
+        },
+        {
+          "address": "235 DEWITT AVE",
+          "owner": ""
+        },
+        {
+          "address": "505 W PICO AVE",
+          "owner": ""
+        },
+        {
+          "address": "190 S CLOVER AVE",
+          "owner": ""
+        },
+        {
+          "address": "3766 S FRONT AVE",
+          "owner": ""
+        },
+        {
+          "address": "5344 N OLINDA AVE",
+          "owner": ""
+        },
+        {
+          "address": "6234 W BIRCH AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "1257 G ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "1350 E ANNADALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1417 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1701 ROBINWOOD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "911 F ST",
+          "owner": ""
+        },
+        {
+          "address": "5215 E WASHINGTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "2588 N LOCAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "2375 LINCOLN AVE",
+          "owner": ""
+        },
+        {
+          "address": "2323 DEAUVILLE CIR",
+          "owner": ""
+        },
+        {
+          "address": "9199 N WOODLAWN DR",
+          "owner": ""
+        },
+        {
+          "address": "5283 N SANTA FE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3485 W OLIVE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1406 E FLORADORA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1620 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "1620 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1383 N ESTHER WAY",
+          "owner": ""
+        },
+        {
+          "address": "1352 W MENLO AVE",
+          "owner": ""
+        },
+        {
+          "address": "9846 N YORKTOWN DR",
+          "owner": ""
+        },
+        {
+          "address": "621 W MITCHELL AVE",
+          "owner": ""
+        },
+        {
+          "address": "3096 N STANLEY AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Department store",
+      "addresses": [
+        {
+          "address": "1801 E TEAGUE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2367 S ORANGE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "DMV",
+      "addresses": [
+        {
+          "address": "4455 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "1426 C ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dreamspace VR",
+      "addresses": [
+        {
+          "address": "2810 W KEARNEY BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dunder Office Supplies",
+      "addresses": [
+        {
+          "address": "1476 N VILLA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        },
+        {
+          "address": "4553 E FLORENCE AVE",
+          "owner": ""
+        },
+        {
+          "address": "221 E STROTHER AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "5240 N VAN NESS BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1458 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop Edition",
+      "addresses": [
+        {
+          "address": "1018 CHINA ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant Edition",
+      "addresses": [
+        {
+          "address": "1018 CHINA ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique Edition",
+      "addresses": [
+        {
+          "address": "3456 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "1018 CHINA ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Little Havana Grill Edition",
+      "addresses": [
+        {
+          "address": "1018 CHINA ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store Edition",
+      "addresses": [
+        {
+          "address": "1018 CHINA ALY",
+          "owner": ""
+        },
+        {
+          "address": "4678 E BYRD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Money Exchange",
+      "addresses": [
+        {
+          "address": "1018 CHINA ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon Edition",
+      "addresses": [
+        {
+          "address": "1018 CHINA ALY",
+          "owner": ""
+        },
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy Edition",
+      "addresses": [
+        {
+          "address": "3456 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "4678 E BYRD AVE",
+          "owner": ""
+        },
+        {
+          "address": "1458 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "2944 E NORMAL AVE",
+          "owner": ""
+        },
+        {
+          "address": "2072 E TEAGUE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "1018 CHINA ALY",
+          "owner": ""
+        },
+        {
+          "address": "2098 POLSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "641 G ST",
+          "owner": ""
+        },
+        {
+          "address": "1207 S TRINITY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "1340 MARIPOSA ST",
+          "owner": ""
+        },
+        {
+          "address": "746 F ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Euro Hot Dog Kiosk",
+      "addresses": [
+        {
+          "address": "5213 E PINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Farmers Market",
+      "addresses": [
+        {
+          "address": "1476 N VILLA AVE",
+          "owner": ""
+        },
+        {
+          "address": "755 F ST",
+          "owner": ""
+        },
+        {
+          "address": "1516 MERCED ST",
+          "owner": ""
+        },
+        {
+          "address": "1900 E ST # C",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fast Food Joint",
+      "addresses": [
+        {
+          "address": "520 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "909 N DOUGLAS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "737 E ST",
+          "owner": ""
+        },
+        {
+          "address": "357 APPLEGATE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "1340 MARIPOSA ST",
+          "owner": ""
+        },
+        {
+          "address": "1264 A ST",
+          "owner": ""
+        },
+        {
+          "address": "1621 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "2435 E SIMPSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "514 E PORTLAND AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "1526 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "515 E HAMPTON WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Market",
+      "addresses": [
+        {
+          "address": "1340 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Forsythia",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "1021 E ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Game Exchange",
+      "addresses": [
+        {
+          "address": "1526 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gardenia",
+      "addresses": [
+        {
+          "address": "1439 S CEDAR AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gingerbread Bakery",
+      "addresses": [
+        {
+          "address": "1544 TULARE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Glazed & Confused Donuts",
+      "addresses": [
+        {
+          "address": "2027 N FINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1503 C ST",
+          "owner": ""
+        },
+        {
+          "address": "1218 MERCED ST",
+          "owner": ""
+        },
+        {
+          "address": "832 F ST",
+          "owner": ""
+        },
+        {
+          "address": "967 E CROMWELL AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "High School",
+      "addresses": [
+        {
+          "address": "2504 W KEARNEY BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "2504 W KEARNEY BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1340 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "5041 E NEVADA AVE",
+          "owner": ""
+        },
+        {
+          "address": "5467 E ATCHISON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "841 F ST",
+          "owner": ""
+        },
+        {
+          "address": "746 F ST",
+          "owner": ""
+        },
+        {
+          "address": "1121 STANISLAUS ST",
+          "owner": ""
+        },
+        {
+          "address": "1505 B ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "1036 CHINA ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1417 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1068 G ST",
+          "owner": ""
+        },
+        {
+          "address": "433 N GLENN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4140 N WILSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "5208 W INDIANAPOLIS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "737 E ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "5285 E HOME AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1037 N GARDEN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "737 E ST",
+          "owner": ""
+        },
+        {
+          "address": "1504 B ST",
+          "owner": ""
+        },
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        },
+        {
+          "address": "1606 RENN AVE",
+          "owner": ""
+        },
+        {
+          "address": "5310 N COLONIAL AVE APT 102",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        },
+        {
+          "address": "3143 E ALTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1215 SNOW AVE",
+          "owner": ""
+        },
+        {
+          "address": "1391 S VILLA AVE",
+          "owner": ""
+        },
+        {
+          "address": "2976 SIERRA MADRE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        },
+        {
+          "address": "156 N CALAVERAS ST",
+          "owner": ""
+        },
+        {
+          "address": "1111 E BREMER AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        },
+        {
+          "address": "2433 S TENTH ST",
+          "owner": ""
+        },
+        {
+          "address": "911 F ST",
+          "owner": ""
+        },
+        {
+          "address": "2311 W HOLLAND AVE",
+          "owner": ""
+        },
+        {
+          "address": "4670 W ASHLAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "941 MCARTHUR AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "4672 N ORCHARD ST",
+          "owner": ""
+        },
+        {
+          "address": "4728 N ORCHARD ST",
+          "owner": ""
+        },
+        {
+          "address": "5372 N ANGUS ST",
+          "owner": ""
+        },
+        {
+          "address": "5277 N SANTA FE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1215 SNOW AVE",
+          "owner": ""
+        },
+        {
+          "address": "1417 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "329 W ROY AVE",
+          "owner": ""
+        },
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        },
+        {
+          "address": "401 N MINNEWAWA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "2588 N LOCAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "2976 SIERRA MADRE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3373 E FAIRMONT AVE APT 101",
+          "owner": ""
+        },
+        {
+          "address": "1622 W ELLERY WAY",
+          "owner": ""
+        },
+        {
+          "address": "125 E ALHAMBRA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1121 STANISLAUS ST",
+          "owner": ""
+        },
+        {
+          "address": "911 F ST",
+          "owner": ""
+        },
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        },
+        {
+          "address": "2955 S ORANGE AVE # 101",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "8317 E SANDERS CT",
+          "owner": ""
+        },
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        },
+        {
+          "address": "911 F ST",
+          "owner": ""
+        },
+        {
+          "address": "5310 N COLONIAL AVE APT 102",
+          "owner": ""
+        },
+        {
+          "address": "8072 N FOWLER AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "2504 W KEARNEY BLVD",
+          "owner": ""
+        },
+        {
+          "address": "700 S HUGHES AVE",
+          "owner": ""
+        },
+        {
+          "address": "1215 SNOW AVE",
+          "owner": ""
+        },
+        {
+          "address": "911 F ST",
+          "owner": ""
+        },
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        },
+        {
+          "address": "2504 LIND AVE",
+          "owner": ""
+        },
+        {
+          "address": "239 FAIRMONT AVE APT 102",
+          "owner": ""
+        },
+        {
+          "address": "5277 N SANTA FE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "2504 W KEARNEY BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Sports Bar",
+      "addresses": [
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "5 SUNNYSIDE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "1322 B ST",
+          "owner": ""
+        },
+        {
+          "address": "401 N MINNEWAWA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "1621 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "1607 C ST",
+          "owner": ""
+        },
+        {
+          "address": "1960 N RING AVE",
+          "owner": ""
+        },
+        {
+          "address": "6601 W YALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "5866 W SHIELDS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "5215 E WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1439 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "1621 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "2449 S CHERRY AVE",
+          "owner": ""
+        },
+        {
+          "address": "3495 S MAPLE AVE",
+          "owner": ""
+        },
+        {
+          "address": "700 S HUGHES AVE",
+          "owner": ""
+        },
+        {
+          "address": "1734 N DELBERT AVE",
+          "owner": ""
+        },
+        {
+          "address": "5866 W SHIELDS AVE",
+          "owner": ""
+        },
+        {
+          "address": "8612 E MADISON AVE",
+          "owner": ""
+        },
+        {
+          "address": "517 E CORAL POINTE",
+          "owner": ""
+        },
+        {
+          "address": "3305 W DUDLEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "1715 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "5082 W LOS ALTOS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2913 E PLYMOUTH WAY",
+          "owner": ""
+        },
+        {
+          "address": "2828 E FLORENCE AVE",
+          "owner": ""
+        },
+        {
+          "address": "5563 E FLORENCE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1173 S APRICOT AVE",
+          "owner": ""
+        },
+        {
+          "address": "1439 S 5TH ST",
+          "owner": ""
+        },
+        {
+          "address": "933 G ST",
+          "owner": ""
+        },
+        {
+          "address": "3653 E BALCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "5095 E NEVADA AVE",
+          "owner": ""
+        },
+        {
+          "address": "4305 E WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "5082 E CLAY AVE",
+          "owner": ""
+        },
+        {
+          "address": "3255 W FLORADORA AVE",
+          "owner": ""
+        },
+        {
+          "address": "3110 W FLORADORA AVE",
+          "owner": ""
+        },
+        {
+          "address": "2014 N CORNELIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "2042 W MCKINLEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "4768 E WELDON AVE",
+          "owner": ""
+        },
+        {
+          "address": "2048 N ARTHUR AVE",
+          "owner": ""
+        },
+        {
+          "address": "2333 N 2ND ST",
+          "owner": ""
+        },
+        {
+          "address": "7434 E CLINTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "4694 E TERRACE AVE",
+          "owner": ""
+        },
+        {
+          "address": "4538 E MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "2883 N SOPHIE DR",
+          "owner": ""
+        },
+        {
+          "address": "2916 N BRIX AVE",
+          "owner": ""
+        },
+        {
+          "address": "3072 E SIMPSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "3405 N PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "635 W DAYTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "3504 E FEDORA AVE",
+          "owner": ""
+        },
+        {
+          "address": "428 E GARLAND AVE",
+          "owner": ""
+        },
+        {
+          "address": "3887 N WILSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "4710 N POLK AVE",
+          "owner": ""
+        },
+        {
+          "address": "496 E SAMPLE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2530 W PALO ALTO AVE",
+          "owner": ""
+        },
+        {
+          "address": "2264 W FIR AVE",
+          "owner": ""
+        },
+        {
+          "address": "1351 E SPRUCE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1022 E EVERETT AVE",
+          "owner": ""
+        },
+        {
+          "address": "7672 N RICEWOOD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lemon Tree",
+      "addresses": [
+        {
+          "address": "5866 W SHIELDS AVE",
+          "owner": ""
+        },
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "603 G ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lilac",
+      "addresses": [
+        {
+          "address": "6601 W YALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "517 E CORAL POINTE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Local Brewery",
+      "addresses": [
+        {
+          "address": "1068 G ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "3018 N WEBER AVE",
+          "owner": ""
+        },
+        {
+          "address": "1600 E UNIVERSITY AVE",
+          "owner": ""
+        },
+        {
+          "address": "3065 E SHAW AVE",
+          "owner": ""
+        },
+        {
+          "address": "231 W FIR AVE",
+          "owner": ""
+        },
+        {
+          "address": "4765 E BURNS AVE",
+          "owner": ""
+        },
+        {
+          "address": "3749 S CHERRY AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Zenith Terminal",
+      "addresses": [
+        {
+          "address": "1476 N VILLA AVE",
+          "owner": ""
+        },
+        {
+          "address": "4777 E GETTYSBURG AVE APT 121",
+          "owner": ""
+        },
+        {
+          "address": "1295 HERNDON AVE # 104",
+          "owner": ""
+        },
+        {
+          "address": "101 E YALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2555 S ORANGE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "1715 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "1439 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "2449 S CHERRY AVE",
+          "owner": ""
+        },
+        {
+          "address": "2504 W KEARNEY BLVD",
+          "owner": ""
+        },
+        {
+          "address": "3305 W DUDLEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "2691 N MARTY AVE",
+          "owner": ""
+        },
+        {
+          "address": "5082 W LOS ALTOS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "2913 E PLYMOUTH WAY",
+          "owner": ""
+        },
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "7542 N JACKSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2097 LOS ALTOS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "1544 TULARE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Uppany & Co. Edition",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "4553 E FLORENCE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "1544 TULARE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition",
+      "addresses": [
+        {
+          "address": "728 38 MERCED ST",
+          "owner": ""
+        },
+        {
+          "address": "536 E TUOLUMNE ST",
+          "owner": ""
+        },
+        {
+          "address": "1544 TULARE ST",
+          "owner": ""
+        },
+        {
+          "address": "3456 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "4678 E BYRD AVE",
+          "owner": ""
+        },
+        {
+          "address": "5240 N VAN NESS BLVD",
+          "owner": ""
+        },
+        {
+          "address": "5208 W INDIANAPOLIS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique Edition",
+      "addresses": [
+        {
+          "address": "1544 TULARE ST",
+          "owner": ""
+        },
+        {
+          "address": "3456 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "4553 E FLORENCE AVE",
+          "owner": ""
+        },
+        {
+          "address": "4145 E OLIVE AVE # C-D",
+          "owner": ""
+        },
+        {
+          "address": "5240 N VAN NESS BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Farmer Supply Edition",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition",
+      "addresses": [
+        {
+          "address": "728 38 MERCED ST",
+          "owner": ""
+        },
+        {
+          "address": "520 E TUOLUMNE ST",
+          "owner": ""
+        },
+        {
+          "address": "637 E ST",
+          "owner": ""
+        },
+        {
+          "address": "3456 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "5240 N VAN NESS BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "2072 E TEAGUE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mall of Upland",
+      "addresses": [
+        {
+          "address": "2183 S MAPLE AVE APT 201",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "2208 E CHRISTOPHER DR",
+          "owner": ""
+        },
+        {
+          "address": "520 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "4595 E SHIELDS AVE",
+          "owner": ""
+        },
+        {
+          "address": "5081 E LANE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1417 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "700 S HUGHES AVE",
+          "owner": ""
+        },
+        {
+          "address": "3305 W DUDLEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "3749 S CHERRY AVE",
+          "owner": ""
+        },
+        {
+          "address": "911 FRESNO ST",
+          "owner": ""
+        },
+        {
+          "address": "1068 S 8TH ST",
+          "owner": ""
+        },
+        {
+          "address": "914 W PONTIAC WAY",
+          "owner": ""
+        },
+        {
+          "address": "4783 N GOLDEN STATE BLVD",
+          "owner": ""
+        },
+        {
+          "address": "325 W BEECHWOOD AVE",
+          "owner": ""
+        },
+        {
+          "address": "7465 N MILLBROOK AVE",
+          "owner": ""
+        },
+        {
+          "address": "3482 E BELLAIRE WAY",
+          "owner": ""
+        },
+        {
+          "address": "1011 S MINNEWAWA AVE",
+          "owner": ""
+        },
+        {
+          "address": "534 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "585 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "2226 E NORMAL AVE",
+          "owner": ""
+        },
+        {
+          "address": "4022 E SUSSEX WAY",
+          "owner": ""
+        },
+        {
+          "address": "1804 W HAMPTON WAY",
+          "owner": ""
+        },
+        {
+          "address": "6647 N HANOVER AVE",
+          "owner": ""
+        },
+        {
+          "address": "6655 N HANOVER AVE",
+          "owner": ""
+        },
+        {
+          "address": "7743 N BARCUS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2569 E HOUSTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "2885 E DEYOUNG DR",
+          "owner": ""
+        },
+        {
+          "address": "525 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "524 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "572 E MARINERS CIR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Martial Arts Dojo",
+      "addresses": [
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "846 F ST",
+          "owner": ""
+        },
+        {
+          "address": "3365 E FAIRMONT AVE APT C",
+          "owner": ""
+        },
+        {
+          "address": "1981 SERENA AVE",
+          "owner": ""
+        },
+        {
+          "address": "8317 E SANDERS CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mile’s Beach Bikes",
+      "addresses": [
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mile’s Popcorn",
+      "addresses": [
+        {
+          "address": "1037 N GARDEN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "1068 G ST",
+          "owner": ""
+        },
+        {
+          "address": "3259 S ELM AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Monstera",
+      "addresses": [
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "1621 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "4455 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "1317 N ADLER AVE",
+          "owner": ""
+        },
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Moonbeam Diner",
+      "addresses": [
+        {
+          "address": "945 F ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Motel",
+      "addresses": [
+        {
+          "address": "3770 E EUGENIA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "1115 FRESNO ST",
+          "owner": ""
+        },
+        {
+          "address": "1518 TULARE ST",
+          "owner": ""
+        },
+        {
+          "address": "306 E LANSING WAY",
+          "owner": ""
+        },
+        {
+          "address": "1801 E TEAGUE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2493 E SHEPHERD AVE",
+          "owner": ""
+        },
+        {
+          "address": "3705 N CLOVIS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Musical Instrument Store",
+      "addresses": [
+        {
+          "address": "1340 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "2097 LOS ALTOS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Market",
+      "addresses": [
+        {
+          "address": "1476 N VILLA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "2810 W KEARNEY BLVD",
+          "owner": ""
+        },
+        {
+          "address": "532 N THIRD ST A",
+          "owner": ""
+        },
+        {
+          "address": "1662 S ADLER AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "637 E ST",
+          "owner": ""
+        },
+        {
+          "address": "3225 E HAMILTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1037 N GARDEN AVE",
+          "owner": ""
+        },
+        {
+          "address": "5156 E MADISON AVE",
+          "owner": ""
+        },
+        {
+          "address": "8317 E SANDERS CT",
+          "owner": ""
+        },
+        {
+          "address": "2596 E HOUSTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "3617 W SHAW AVE",
+          "owner": ""
+        },
+        {
+          "address": "6281 N BABIGIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1244 N HARRISON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "1266 G ST 103",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nomi Sushi Bar",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Office Complex",
+      "addresses": [
+        {
+          "address": "2440 S GEARHART AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "1476 N VILLA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Change center",
+      "addresses": [
+        {
+          "address": "4129 E VINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "1347 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1420 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1621 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "4455 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "515 E HAMPTON WAY",
+          "owner": ""
+        },
+        {
+          "address": "4140 N WILSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "1960 N RING AVE",
+          "owner": ""
+        },
+        {
+          "address": "520 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "528 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "2588 N LOCAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1456 N VALENTINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1618 E MALAGA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1230 E SAN GABRIEL AVE",
+          "owner": ""
+        },
+        {
+          "address": "534 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "585 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "4995 E KINGS CANYON RD STE 102",
+          "owner": ""
+        },
+        {
+          "address": "549 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "593 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "553 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "573 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "10544 N OLD COURSE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Olive Tree",
+      "addresses": [
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "6601 W YALE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Calla Lily",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "1456 N VALENTINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Daisy",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1621 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "1960 N RING AVE",
+          "owner": ""
+        },
+        {
+          "address": "911 FRESNO ST",
+          "owner": ""
+        },
+        {
+          "address": "3405 E FLORADORA AVE",
+          "owner": ""
+        },
+        {
+          "address": "5562 N EL ADOBE DR",
+          "owner": ""
+        },
+        {
+          "address": "1842 E EL PASO AVE",
+          "owner": ""
+        },
+        {
+          "address": "464 E FEATHER RIVER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "221 E STROTHER AVE",
+          "owner": ""
+        },
+        {
+          "address": "505 E KEARNEY BLVD",
+          "owner": ""
+        },
+        {
+          "address": "651 E HAMPTON WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "4140 N WILSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "6541 W WRENWOOD LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Petunia",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "1340 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "3551 E RIALTO AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2475 S CHERRY AVE",
+          "owner": ""
+        },
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "2691 N MARTY AVE",
+          "owner": ""
+        },
+        {
+          "address": "1960 N RING AVE",
+          "owner": ""
+        },
+        {
+          "address": "6601 W YALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "520 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "935 F ST",
+          "owner": ""
+        },
+        {
+          "address": "366 N MINNEWAWA AVE",
+          "owner": ""
+        },
+        {
+          "address": "6663 N HANOVER AVE",
+          "owner": ""
+        },
+        {
+          "address": "6671 N HANOVER AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "2588 N LOCAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "8612 E MADISON AVE",
+          "owner": ""
+        },
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "528 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "7097 N CARNEGIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1456 N VALENTINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "935 F ST",
+          "owner": ""
+        },
+        {
+          "address": "325 W BEECHWOOD AVE",
+          "owner": ""
+        },
+        {
+          "address": "7465 N MILLBROOK AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "639 E FLORADORA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1041 E PORTLAND AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "520 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "1131 FRESNO ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Police Detention center",
+      "addresses": [
+        {
+          "address": "3217 E LORENA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "846 F ST",
+          "owner": ""
+        },
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "415 E OLIVE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2515 W BARTON SQ",
+          "owner": ""
+        },
+        {
+          "address": "2306 BROWNING AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office Distribution Center",
+      "addresses": [
+        {
+          "address": "4455 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "2686 N LOCAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "829 833 F ST",
+          "owner": ""
+        },
+        {
+          "address": "1024 CALAVERAS ST",
+          "owner": ""
+        },
+        {
+          "address": "369 N POPLAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "339 W ROY AVE",
+          "owner": ""
+        },
+        {
+          "address": "1910 W DONNER AVE",
+          "owner": ""
+        },
+        {
+          "address": "3397 E FAIRMONT AVE APT E",
+          "owner": ""
+        },
+        {
+          "address": "271 FAIRMONT AVE APT 102",
+          "owner": ""
+        },
+        {
+          "address": "2647 NORWICH AVE",
+          "owner": ""
+        },
+        {
+          "address": "1633 E PRYOR DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Public Pool",
+      "addresses": [
+        {
+          "address": "3925 E LAURITE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple-White Calla Lily",
+      "addresses": [
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "1960 N RING AVE",
+          "owner": ""
+        },
+        {
+          "address": "1456 N VALENTINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "1141 G ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Recycling center",
+      "addresses": [
+        {
+          "address": "1431 G ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Hot Poker",
+      "addresses": [
+        {
+          "address": "1456 N VALENTINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "528 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "1317 N ADLER AVE",
+          "owner": ""
+        },
+        {
+          "address": "8612 E MADISON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1456 N VALENTINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "914 W PONTIAC WAY",
+          "owner": ""
+        },
+        {
+          "address": "6421 W CLINTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Tulip",
+      "addresses": [
+        {
+          "address": "2449 S CHERRY AVE",
+          "owner": ""
+        },
+        {
+          "address": "4165 N WILSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Regional Hospital",
+      "addresses": [
+        {
+          "address": "4569 E FLORENCE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Rick''s Sporting Goods",
+      "addresses": [
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Royal Nutcracker Shop",
+      "addresses": [
+        {
+          "address": "1620 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "911 F ST",
+          "owner": ""
+        },
+        {
+          "address": "2687 E COLE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Set Point Beach Club",
+      "addresses": [
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "106 108 W OLIVE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "2097 LOS ALTOS AVE",
+          "owner": ""
+        },
+        {
+          "address": "353 W SAMPLE AVE",
+          "owner": ""
+        },
+        {
+          "address": "350 S LEAD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "8317 E SANDERS CT",
+          "owner": ""
+        },
+        {
+          "address": "5126 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1037 N GARDEN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1960 S HAZELWOOD BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1232 WATERMAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "350 S LEAD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2139 N HARRISON AVE",
+          "owner": ""
+        },
+        {
+          "address": "548 E BUCKINGHAM WAY",
+          "owner": ""
+        },
+        {
+          "address": "2405 W HOLLAND AVE",
+          "owner": ""
+        },
+        {
+          "address": "1511 E GOSHEN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "832 F ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Soccer Field",
+      "addresses": [
+        {
+          "address": "2255 S MAPLE AVE 184",
+          "owner": ""
+        },
+        {
+          "address": "84 N SUNNYSIDE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 4x4",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "1120 N GLENN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sparklet Refinery",
+      "addresses": [
+        {
+          "address": "7034 W RIALTO AVE",
+          "owner": ""
+        },
+        {
+          "address": "5461 E HEATON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sports Courts",
+      "addresses": [
+        {
+          "address": "2255 S MAPLE AVE 184",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "STEM Foundry",
+      "addresses": [
+        {
+          "address": "7034 W RIALTO AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sunflower",
+      "addresses": [
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "4616 S CEDAR AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "4395 W CLINTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        },
+        {
+          "address": "4449 N BRAWLEY AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "2497 W SAN RAMON AVE",
+          "owner": ""
+        },
+        {
+          "address": "4310 N SAFFORD AVE",
+          "owner": ""
+        },
+        {
+          "address": "4220 W FIGARDEN DR # 104",
+          "owner": ""
+        },
+        {
+          "address": "745 G ST",
+          "owner": ""
+        },
+        {
+          "address": "750 MONO ST APT 132",
+          "owner": ""
+        },
+        {
+          "address": "442 N ST",
+          "owner": ""
+        },
+        {
+          "address": "2415 S CEDAR AVE",
+          "owner": ""
+        },
+        {
+          "address": "1618 E MALAGA AVE",
+          "owner": ""
+        },
+        {
+          "address": "8821 E CLINTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "1801 E TEAGUE AVE",
+          "owner": ""
+        },
+        {
+          "address": "5540 E LAMONA AVE STE 102",
+          "owner": ""
+        },
+        {
+          "address": "1322 B ST",
+          "owner": ""
+        },
+        {
+          "address": "700 S HUGHES AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "SynthTag Laser Tag",
+      "addresses": [
+        {
+          "address": "1501 TULARE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Taco Stand",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tattoo Studio",
+      "addresses": [
+        {
+          "address": "841 F ST",
+          "owner": ""
+        },
+        {
+          "address": "3980 N CLARK ST",
+          "owner": ""
+        },
+        {
+          "address": "3065 E SHAW AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "1230 E SAN GABRIEL AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tennis court",
+      "addresses": [
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "2255 S MAPLE AVE 184",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Arcade",
+      "addresses": [
+        {
+          "address": "929 F ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Firehouse",
+      "addresses": [
+        {
+          "address": "1620 F ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Oven Bakery",
+      "addresses": [
+        {
+          "address": "922 FAGAN ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Escape",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "746 F ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Empanada Kiosk",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "1037 N GARDEN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Golden Vault Bank",
+      "addresses": [
+        {
+          "address": "2504 W KEARNEY BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1340 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "3883 E CALWA AVE STE 108",
+          "owner": ""
+        },
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Rocket Cup Cafe",
+      "addresses": [
+        {
+          "address": "931 CHINA ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "3225 E HAMILTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "88 E OLIVE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "1410 KERN ST",
+          "owner": ""
+        },
+        {
+          "address": "88 E OLIVE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2098 POLSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Tipsy Tiki Bar",
+      "addresses": [
+        {
+          "address": "1068 G ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Upland Needle",
+      "addresses": [
+        {
+          "address": "1036 CHINA ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Upland Rodeo",
+      "addresses": [
+        {
+          "address": "5866 W SHIELDS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "651 E HAMPTON WAY",
+          "owner": ""
+        },
+        {
+          "address": "1340 MARIPOSA ST",
+          "owner": ""
+        },
+        {
+          "address": "2098 POLSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "8317 E SANDERS CT",
+          "owner": ""
+        },
+        {
+          "address": "3225 E HAMILTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "3482 E BELLAIRE WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Toy store",
+      "addresses": [
+        {
+          "address": "961 E FOXHILL DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Track & Field Complex",
+      "addresses": [
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "4625 E FLORENCE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3233 W OLIVE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "University",
+      "addresses": [
+        {
+          "address": "5285 E HOME AVE",
+          "owner": ""
+        },
+        {
+          "address": "5722 E DAYTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "3430 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "2341 S FAIRVIEW AVE P",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Upland Junior High",
+      "addresses": [
+        {
+          "address": "5285 E HOME AVE",
+          "owner": ""
+        },
+        {
+          "address": "2224 S MAPLE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "UPX Mint",
+      "addresses": [
+        {
+          "address": "7034 W RIALTO AVE",
+          "owner": ""
+        },
+        {
+          "address": "4264 W SHAW AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Violets",
+      "addresses": [
+        {
+          "address": "1310 N ENSLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "1607 C ST",
+          "owner": ""
+        },
+        {
+          "address": "1456 N VALENTINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2449 S CHERRY AVE",
+          "owner": ""
+        },
+        {
+          "address": "3165 W SHIELDS AVE APT 239",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "5320 E PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "967 E CROMWELL AVE",
+          "owner": ""
+        },
+        {
+          "address": "517 E CORAL POINTE",
+          "owner": ""
+        },
+        {
+          "address": "5866 W SHIELDS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1011 S MINNEWAWA AVE",
+          "owner": ""
+        },
+        {
+          "address": "366 N MINNEWAWA AVE",
+          "owner": ""
+        },
+        {
+          "address": "5837 E BROWN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Rose",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "935 F ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Tulip",
+      "addresses": [
+        {
+          "address": "2449 S CHERRY AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Wonderland Cocoa House",
+      "addresses": [
+        {
+          "address": "1340 MARIPOSA ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Calla Lily",
+      "addresses": [
+        {
+          "address": "1960 N RING AVE",
+          "owner": ""
+        },
+        {
+          "address": "1456 N VALENTINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "2798 E SHEA DR",
+          "owner": ""
+        },
+        {
+          "address": "528 E MARINERS CIR",
+          "owner": ""
+        },
+        {
+          "address": "1550 N PEACH AVE # A",
+          "owner": ""
+        },
+        {
+          "address": "1383 N ESTHER WAY",
+          "owner": ""
+        },
+        {
+          "address": "1456 N VALENTINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "935 F ST",
+          "owner": ""
+        },
+        {
+          "address": "1068 S 8TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4783 N GOLDEN STATE BLVD",
+          "owner": ""
+        },
+        {
+          "address": "5253 W CLINTON AVE",
+          "owner": ""
+        }
+      ]
+    }
+  ]
+}

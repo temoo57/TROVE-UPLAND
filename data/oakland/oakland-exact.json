@@ -1,0 +1,3182 @@
+{
+  "id": "oakland",
+  "name": "Oakland",
+  "buildings": [
+    {
+      "name": "🎄 Pine Tree (phase 5)",
+      "addresses": [
+        {
+          "address": "5700 THORNHILL DR",
+          "owner": ""
+        },
+        {
+          "address": "6337 VALLEY VIEW RD",
+          "owner": ""
+        },
+        {
+          "address": "1041 CAMERON AVE",
+          "owner": ""
+        },
+        {
+          "address": "322 HANOVER AVE",
+          "owner": ""
+        },
+        {
+          "address": "322 BROADWAY",
+          "owner": ""
+        },
+        {
+          "address": "2102 MAGELLAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1001 57TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1441 57TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "4240 HARBOR VIEW AVE",
+          "owner": ""
+        },
+        {
+          "address": "4250 HARBOR VIEW AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        },
+        {
+          "address": "322 BROADWAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "322 BROADWAY",
+          "owner": ""
+        },
+        {
+          "address": "170 PERKINS ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "201 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "4240 HARBOR VIEW AVE",
+          "owner": ""
+        },
+        {
+          "address": "2707 BONA ST",
+          "owner": ""
+        },
+        {
+          "address": "1441 57TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "227 7TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3451 JORDAN RD",
+          "owner": ""
+        },
+        {
+          "address": "556 47TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2806 HUMBOLDT AVE",
+          "owner": ""
+        },
+        {
+          "address": "3320 VICTOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "1 KELTON CT",
+          "owner": ""
+        },
+        {
+          "address": "9015 G ST",
+          "owner": ""
+        },
+        {
+          "address": "2544 CASTELLO ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "3522 REDWOOD RD",
+          "owner": ""
+        },
+        {
+          "address": "4248 DETROIT AVE",
+          "owner": ""
+        },
+        {
+          "address": "3009 MONTICELLO AVE",
+          "owner": ""
+        },
+        {
+          "address": "1406 EASTSHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "801 ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "6289 CLIVE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3038 HILLEGASS AVE",
+          "owner": ""
+        },
+        {
+          "address": "619 NEILSON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Art Museum",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Assisted Living Center",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Atomic Auto Service",
+      "addresses": [
+        {
+          "address": "2860 MCKILLOP RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "1702 KOFMAN PKWY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        },
+        {
+          "address": "3349 VICTOR AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Avocado Tree",
+      "addresses": [
+        {
+          "address": "322 BROADWAY",
+          "owner": ""
+        },
+        {
+          "address": "170 PERKINS ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "801 ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "1105 PEACH ST",
+          "owner": ""
+        },
+        {
+          "address": "22 VETERAN WAY",
+          "owner": ""
+        },
+        {
+          "address": "1210 EVERETT AVE",
+          "owner": ""
+        },
+        {
+          "address": "1648 LOWER GRAND AVE",
+          "owner": ""
+        },
+        {
+          "address": "3791 SHAFTER AVE",
+          "owner": ""
+        },
+        {
+          "address": "3055 HILLEGASS AVE",
+          "owner": ""
+        },
+        {
+          "address": "111 PANORAMIC WAY",
+          "owner": ""
+        },
+        {
+          "address": "5216 PROCTOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "1533 8TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "322 BROADWAY",
+          "owner": ""
+        },
+        {
+          "address": "333 WILLOW ST",
+          "owner": ""
+        },
+        {
+          "address": "10 NAKAYAMA CT",
+          "owner": ""
+        },
+        {
+          "address": "1627 FRANKLIN ST",
+          "owner": ""
+        },
+        {
+          "address": "1807 SAN LORENZO AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "2599 35TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "451 ATHOL AVE",
+          "owner": ""
+        },
+        {
+          "address": "1505 WEST ST",
+          "owner": ""
+        },
+        {
+          "address": "2638 WOOLSEY ST",
+          "owner": ""
+        },
+        {
+          "address": "167 INVERNESS WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bird Of Paradise",
+      "addresses": [
+        {
+          "address": "4240 HARBOR VIEW AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "2539 HILGARD AVE",
+          "owner": ""
+        },
+        {
+          "address": "1725 LE ROY AVE",
+          "owner": ""
+        },
+        {
+          "address": "1772 LE ROY AVE",
+          "owner": ""
+        },
+        {
+          "address": "2105 BANCROFT WAY",
+          "owner": ""
+        },
+        {
+          "address": "1924 CHANNING WAY",
+          "owner": ""
+        },
+        {
+          "address": "2185 ACTON ST",
+          "owner": ""
+        },
+        {
+          "address": "1517 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "17 GLENWOOD AVE",
+          "owner": ""
+        },
+        {
+          "address": "328 PACIFIC AVE",
+          "owner": ""
+        },
+        {
+          "address": "4817 PROCTOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "4027 LINWOOD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2751 BELLAIRE PL",
+          "owner": ""
+        },
+        {
+          "address": "2599 35TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "3201 MACARTHUR BLVD",
+          "owner": ""
+        },
+        {
+          "address": "5760 FOOTHILL BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1502 TUCKER ST # 17",
+          "owner": ""
+        },
+        {
+          "address": "10644 TOPANGA DR",
+          "owner": ""
+        },
+        {
+          "address": "153 SHANNON CIR",
+          "owner": ""
+        },
+        {
+          "address": "1533 UNION ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "1950 UNIVERSITY AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "801 ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "1336 PARK ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "11110 MONAN ST",
+          "owner": ""
+        },
+        {
+          "address": "549 47TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2251 MACARTHUR BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1705 CHESTNUT ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Brewery",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "57 SABLE PT",
+          "owner": ""
+        },
+        {
+          "address": "76 BERKSHIRE RD",
+          "owner": ""
+        },
+        {
+          "address": "241 SHEFFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "2719 OTIS DR",
+          "owner": ""
+        },
+        {
+          "address": "1134 BROADWAY",
+          "owner": ""
+        },
+        {
+          "address": "1424 FOUNTAIN ST",
+          "owner": ""
+        },
+        {
+          "address": "3310 CONSTANCE CIR",
+          "owner": ""
+        },
+        {
+          "address": "1406 EASTSHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "1441 57TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "1505 34TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "3538 BOSTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "3908 NORTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "3674 38TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "11900 CAMPUS DR",
+          "owner": ""
+        },
+        {
+          "address": "3810 DELMONT AVE",
+          "owner": ""
+        },
+        {
+          "address": "7849 CREST AVE",
+          "owner": ""
+        },
+        {
+          "address": "4090 OAK HILL RD",
+          "owner": ""
+        },
+        {
+          "address": "11 MARVIN CT",
+          "owner": ""
+        },
+        {
+          "address": "8925 SAN LEANDRO ST",
+          "owner": ""
+        },
+        {
+          "address": "541 CLARA ST",
+          "owner": ""
+        },
+        {
+          "address": "1501 ALAMEDA AVE",
+          "owner": ""
+        },
+        {
+          "address": "549 CENTRAL AVE",
+          "owner": ""
+        },
+        {
+          "address": "227 7TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1696 W GRAND AVE",
+          "owner": ""
+        },
+        {
+          "address": "539 W MACARTHUR BLVD",
+          "owner": ""
+        },
+        {
+          "address": "490 SHATTUCK AVE",
+          "owner": ""
+        },
+        {
+          "address": "576 56TH ST",
+          "owner": ""
+        },
+        {
+          "address": "6130 OCEAN VIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "221 LINDA AVE",
+          "owner": ""
+        },
+        {
+          "address": "6610 HEATHER RIDGE WAY",
+          "owner": ""
+        },
+        {
+          "address": "2360 TELEGRAPH AVE",
+          "owner": ""
+        },
+        {
+          "address": "1520 LE ROY AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "234 CHESWICK CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Candy shop",
+      "addresses": [
+        {
+          "address": "11 WELLFLEET BAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "21 ULSTER PL",
+          "owner": ""
+        },
+        {
+          "address": "208 CHANNING WAY",
+          "owner": ""
+        },
+        {
+          "address": "5 CLIPPER DR",
+          "owner": ""
+        },
+        {
+          "address": "1523 EASTSHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "8444 ASTER AVE",
+          "owner": ""
+        },
+        {
+          "address": "9514 LAWLOR ST",
+          "owner": ""
+        },
+        {
+          "address": "6966 BALSAM WAY",
+          "owner": ""
+        },
+        {
+          "address": "2607 WOOLSEY ST",
+          "owner": ""
+        },
+        {
+          "address": "2616 TELEGRAPH AVE",
+          "owner": ""
+        },
+        {
+          "address": "1929 CALIFORNIA ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "1944 109TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "6021 HOLWAY ST",
+          "owner": ""
+        },
+        {
+          "address": "3331 SAN LEANDRO ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        },
+        {
+          "address": "322 HANOVER AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Clinic",
+      "addresses": [
+        {
+          "address": "400 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "45 CRAIG AVE",
+          "owner": ""
+        },
+        {
+          "address": "130 SCENIC AVE",
+          "owner": ""
+        },
+        {
+          "address": "1622 LOWER GRAND AVE",
+          "owner": ""
+        },
+        {
+          "address": "65 MONTELL ST",
+          "owner": ""
+        },
+        {
+          "address": "3815 WEBSTER ST",
+          "owner": ""
+        },
+        {
+          "address": "2414 DOWLING PL",
+          "owner": ""
+        },
+        {
+          "address": "3040 BENVENUE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1324 SPRUCE ST",
+          "owner": ""
+        },
+        {
+          "address": "824 EVERETT AVE",
+          "owner": ""
+        },
+        {
+          "address": "1810 OAK ST",
+          "owner": ""
+        },
+        {
+          "address": "3277 FILLMORE ST",
+          "owner": ""
+        },
+        {
+          "address": "801 ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "220 AUGHINBAUGH WAY",
+          "owner": ""
+        },
+        {
+          "address": "1157 ROSEWOOD WAY",
+          "owner": ""
+        },
+        {
+          "address": "315 WASHINGTON ST",
+          "owner": ""
+        },
+        {
+          "address": "10619 ACALANES DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "15 CAPTAINS DR",
+          "owner": ""
+        },
+        {
+          "address": "267 ENNISMORE CT",
+          "owner": ""
+        },
+        {
+          "address": "145 SHANNON CIR",
+          "owner": ""
+        },
+        {
+          "address": "115 CREEDON CIR",
+          "owner": ""
+        },
+        {
+          "address": "1256 ROSEWOOD WAY",
+          "owner": ""
+        },
+        {
+          "address": "3310 CONSTANCE CIR",
+          "owner": ""
+        },
+        {
+          "address": "4630 TYRRELL ST",
+          "owner": ""
+        },
+        {
+          "address": "3430 DAVIS ST",
+          "owner": ""
+        },
+        {
+          "address": "3475 CHAMPION ST",
+          "owner": ""
+        },
+        {
+          "address": "777 RAND AVE",
+          "owner": ""
+        },
+        {
+          "address": "224 E 18TH ST",
+          "owner": ""
+        },
+        {
+          "address": "135 ALTA RD",
+          "owner": ""
+        },
+        {
+          "address": "3110 COLLEGE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2336 PIEDMONT AVE",
+          "owner": ""
+        },
+        {
+          "address": "1681 SCENIC AVE",
+          "owner": ""
+        },
+        {
+          "address": "1619 WALNUT ST",
+          "owner": ""
+        },
+        {
+          "address": "1330 ALBINA AVE",
+          "owner": ""
+        },
+        {
+          "address": "918 ENSENADA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1618 WARD ST",
+          "owner": ""
+        },
+        {
+          "address": "7025 SKYLINE BLVD",
+          "owner": ""
+        },
+        {
+          "address": "3215 MORCOM AVE",
+          "owner": ""
+        },
+        {
+          "address": "13613 CAMPUS DR",
+          "owner": ""
+        },
+        {
+          "address": "1 CATHY LN",
+          "owner": ""
+        },
+        {
+          "address": "261 SEQUOYAH VIEW DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "201 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Community Center",
+      "addresses": [
+        {
+          "address": "201 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coney Island Franks",
+      "addresses": [
+        {
+          "address": "515 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "600 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "2519 DURANT AVE",
+          "owner": ""
+        },
+        {
+          "address": "1815 68TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "2249 WARNER AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "2011 MACARTHUR BLVD",
+          "owner": ""
+        },
+        {
+          "address": "2453 CORDOVA ST",
+          "owner": ""
+        },
+        {
+          "address": "111 MAIDEN LN",
+          "owner": ""
+        },
+        {
+          "address": "18 LITTLEWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "6604 GUNN DR",
+          "owner": ""
+        },
+        {
+          "address": "5471 VICENTE WAY",
+          "owner": ""
+        },
+        {
+          "address": "464 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "785 7TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1935 HASTE ST",
+          "owner": ""
+        },
+        {
+          "address": "2125 MCGEE AVE",
+          "owner": ""
+        },
+        {
+          "address": "49 COVE RD",
+          "owner": ""
+        },
+        {
+          "address": "11144 GOLF LINKS RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "556 CREEDON CIR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Department store",
+      "addresses": [
+        {
+          "address": "3191 MECARTNEY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "DMV",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        },
+        {
+          "address": "2780 26TH AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dollar Store",
+      "addresses": [
+        {
+          "address": "5700 THORNHILL DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "1366 FERNSIDE BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1157 CRAGMONT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique Edition",
+      "addresses": [
+        {
+          "address": "1502 PACIFIC AVE",
+          "owner": ""
+        },
+        {
+          "address": "1927 GRANT ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy Edition",
+      "addresses": [
+        {
+          "address": "1914 CHANNING WAY",
+          "owner": ""
+        },
+        {
+          "address": "2101 MILVIA ST",
+          "owner": ""
+        },
+        {
+          "address": "1516 ADDISON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "1021 SHERMAN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Electronic Store",
+      "addresses": [
+        {
+          "address": "4622 PARK BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "515 CENTRE CT",
+          "owner": ""
+        },
+        {
+          "address": "2208 ACTON ST",
+          "owner": ""
+        },
+        {
+          "address": "1451 7TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fast Food Joint",
+      "addresses": [
+        {
+          "address": "10 ANDERSON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "5680 CABOT DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "539 CREEDON CIR",
+          "owner": ""
+        },
+        {
+          "address": "1400 EASTSHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station Headquarters",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        },
+        {
+          "address": "200 UNIVERSITY HALL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "130 NORWICH RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "130 NORWICH RD",
+          "owner": ""
+        },
+        {
+          "address": "408 FAIRWAY PL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "49 CAPTAINS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Glazed & Confused Donuts",
+      "addresses": [
+        {
+          "address": "515 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "358 TRALEE LN",
+          "owner": ""
+        },
+        {
+          "address": "1127 57TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "3029 BENVENUE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Hardware Store",
+      "addresses": [
+        {
+          "address": "700 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "High School",
+      "addresses": [
+        {
+          "address": "700 HARBOR RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Hook & Tackle Bait Shop",
+      "addresses": [
+        {
+          "address": "207 OYSTER POND RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "220 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "33 VISTA RD",
+          "owner": ""
+        },
+        {
+          "address": "1424 PARK ST",
+          "owner": ""
+        },
+        {
+          "address": "3633 ARDLEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "2429 MARTIN LUTHER KING JR WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "3310 CONSTANCE CIR",
+          "owner": ""
+        },
+        {
+          "address": "701 GRAND ST",
+          "owner": ""
+        },
+        {
+          "address": "227 7TH ST",
+          "owner": ""
+        },
+        {
+          "address": "7711 CLAREMONT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "1505 WEST ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "950 GILMAN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "3191 MECARTNEY RD",
+          "owner": ""
+        },
+        {
+          "address": "36TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "155 PURCELL DR",
+          "owner": ""
+        },
+        {
+          "address": "2314 EAGLE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3742 RANDOLPH AVE",
+          "owner": ""
+        },
+        {
+          "address": "4117 FONTAINE CT",
+          "owner": ""
+        },
+        {
+          "address": "1900 CHANNING WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "2519 DURANT AVE",
+          "owner": ""
+        },
+        {
+          "address": "1122 PARKER ST",
+          "owner": ""
+        },
+        {
+          "address": "3936 BAYO ST",
+          "owner": ""
+        },
+        {
+          "address": "3310 CONSTANCE CIR",
+          "owner": ""
+        },
+        {
+          "address": "2429 OTIS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1424 PARK ST",
+          "owner": ""
+        },
+        {
+          "address": "1546 EASTSHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "329 SUNSET RD",
+          "owner": ""
+        },
+        {
+          "address": "250 E 18TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3320 VICTOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "5968 CLAREMONT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "4023 EVERETT AVE",
+          "owner": ""
+        },
+        {
+          "address": "3457 MORRISON AVE",
+          "owner": ""
+        },
+        {
+          "address": "6795 CHELTON DR",
+          "owner": ""
+        },
+        {
+          "address": "5710 GENOA ST",
+          "owner": ""
+        },
+        {
+          "address": "3277 FILLMORE ST",
+          "owner": ""
+        },
+        {
+          "address": "4507 SAINT ANDREWS RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "3723 38TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "3951 35TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "2821 BROOKDALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3277 FILLMORE ST",
+          "owner": ""
+        },
+        {
+          "address": "354 VICTORIA BAY",
+          "owner": ""
+        },
+        {
+          "address": "2242 81ST AVE",
+          "owner": ""
+        },
+        {
+          "address": "2043 106TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "6117 MARTIN LUTHER KING JR WAY",
+          "owner": ""
+        },
+        {
+          "address": "1430 RUSSELL ST",
+          "owner": ""
+        },
+        {
+          "address": "2406 BONAR ST",
+          "owner": ""
+        },
+        {
+          "address": "920 SHATTUCK AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "24 BARNEGATE BAY",
+          "owner": ""
+        },
+        {
+          "address": "76 BERKSHIRE RD",
+          "owner": ""
+        },
+        {
+          "address": "78 JUSTIN CIR",
+          "owner": ""
+        },
+        {
+          "address": "3129 ELMWOOD AVE",
+          "owner": ""
+        },
+        {
+          "address": "3048 BONA ST",
+          "owner": ""
+        },
+        {
+          "address": "3009 MONTICELLO AVE",
+          "owner": ""
+        },
+        {
+          "address": "316 CHESTER ST",
+          "owner": ""
+        },
+        {
+          "address": "2829 7TH ST",
+          "owner": ""
+        },
+        {
+          "address": "200 UNIVERSITY HALL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "3951 35TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "3310 VICTOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "3800 ARDLEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "309 MAGNOLIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "5528 MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "1318 ASHBY AVE",
+          "owner": ""
+        },
+        {
+          "address": "2124 BANCROFT WAY",
+          "owner": ""
+        },
+        {
+          "address": "2519 DURANT AVE",
+          "owner": ""
+        },
+        {
+          "address": "13651 CAMPUS DR",
+          "owner": ""
+        },
+        {
+          "address": "575 SHEFFIELD RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "4240 HARBOR VIEW AVE",
+          "owner": ""
+        },
+        {
+          "address": "3951 35TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "2955 MORGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4017 EVERETT AVE",
+          "owner": ""
+        },
+        {
+          "address": "4189 MONTGOMERY ST",
+          "owner": ""
+        },
+        {
+          "address": "2512 DANA ST",
+          "owner": ""
+        },
+        {
+          "address": "2037 HEARST AVE",
+          "owner": ""
+        },
+        {
+          "address": "943 FRESNO AVE",
+          "owner": ""
+        },
+        {
+          "address": "1345 ALVARADO RD",
+          "owner": ""
+        },
+        {
+          "address": "3277 FILLMORE ST",
+          "owner": ""
+        },
+        {
+          "address": "575 SHEFFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "153 SHANNON CIR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Assisted Living Center",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Day care",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "6308 ASPINWALL RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "1338 E 38TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "1001 57TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3256 SHEFFIELD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "2102 MAGELLAN DR",
+          "owner": ""
+        },
+        {
+          "address": "5700 THORNHILL DR",
+          "owner": ""
+        },
+        {
+          "address": "322 HANOVER AVE",
+          "owner": ""
+        },
+        {
+          "address": "322 BROADWAY",
+          "owner": ""
+        },
+        {
+          "address": "1001 57TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4240 HARBOR VIEW AVE",
+          "owner": ""
+        },
+        {
+          "address": "1441 57TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "2715 BONA ST",
+          "owner": ""
+        },
+        {
+          "address": "556 47TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4817 PROCTOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "549 47TH ST",
+          "owner": ""
+        },
+        {
+          "address": "6337 VALLEY VIEW RD",
+          "owner": ""
+        },
+        {
+          "address": "3117 73RD AVE",
+          "owner": ""
+        },
+        {
+          "address": "326 COVINGTON ST",
+          "owner": ""
+        },
+        {
+          "address": "82 HAZELWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "1245 103RD AVE",
+          "owner": ""
+        },
+        {
+          "address": "1051 86TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "9220 BANCROFT AVE",
+          "owner": ""
+        },
+        {
+          "address": "1023 82ND AVE",
+          "owner": ""
+        },
+        {
+          "address": "3883 FAIRWAY AVE",
+          "owner": ""
+        },
+        {
+          "address": "5938 E 17TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2591 63RD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2451 MONTICELLO AVE",
+          "owner": ""
+        },
+        {
+          "address": "3600 LUNDHOLM AVE",
+          "owner": ""
+        },
+        {
+          "address": "4020 MERA ST",
+          "owner": ""
+        },
+        {
+          "address": "1617 35TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "4708 FAIRFAX AVE",
+          "owner": ""
+        },
+        {
+          "address": "4256 SUTER ST",
+          "owner": ""
+        },
+        {
+          "address": "2102 26TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "3443 SUTER ST",
+          "owner": ""
+        },
+        {
+          "address": "4250 HARBOR VIEW AVE",
+          "owner": ""
+        },
+        {
+          "address": "12525 BROOKPARK RD",
+          "owner": ""
+        },
+        {
+          "address": "3425 FRUITVALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "4296 NORTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "2350 WILBUR ST",
+          "owner": ""
+        },
+        {
+          "address": "3165 MONTEREY BLVD",
+          "owner": ""
+        },
+        {
+          "address": "6001 ASCOT DR",
+          "owner": ""
+        },
+        {
+          "address": "3780 LEIGHTON ST",
+          "owner": ""
+        },
+        {
+          "address": "428 37TH ST",
+          "owner": ""
+        },
+        {
+          "address": "6501 AITKEN DR",
+          "owner": ""
+        },
+        {
+          "address": "4601 SHATTUCK AVE",
+          "owner": ""
+        },
+        {
+          "address": "5206 PROCTOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "636 POIRIER ST",
+          "owner": ""
+        },
+        {
+          "address": "5723 BUENA VISTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "29 STARVIEW DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lemon Tree",
+      "addresses": [
+        {
+          "address": "322 BROADWAY",
+          "owner": ""
+        },
+        {
+          "address": "13195 CLAIREPOINTE WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        },
+        {
+          "address": "200 UNIVERSITY HALL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Live Theater",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Local Brewery",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "200 UNIVERSITY HALL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "2102 MAGELLAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "11110 MONAN ST",
+          "owner": ""
+        },
+        {
+          "address": "3475 CHAMPION ST",
+          "owner": ""
+        },
+        {
+          "address": "275 MACARTHUR BLVD",
+          "owner": ""
+        },
+        {
+          "address": "2257 MACARTHUR BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "515 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "1112 CRAGMONT AVE",
+          "owner": ""
+        },
+        {
+          "address": "40 CLIPPER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "1001 57TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Shoe Store Edition",
+      "addresses": [
+        {
+          "address": "1112 CRAGMONT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "62 BASINSIDE WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition",
+      "addresses": [
+        {
+          "address": "422 SHEFFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "3410 E 17TH ST",
+          "owner": ""
+        },
+        {
+          "address": "869 45TH ST",
+          "owner": ""
+        },
+        {
+          "address": "535 CRAGMONT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique Edition",
+      "addresses": [
+        {
+          "address": "3 SHARON CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "1525 DELAWARE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition",
+      "addresses": [
+        {
+          "address": "419 SHEFFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "1246 GRAND AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "1001 57TH ST",
+          "owner": ""
+        },
+        {
+          "address": "322 BROADWAY",
+          "owner": ""
+        },
+        {
+          "address": "5700 THORNHILL DR",
+          "owner": ""
+        },
+        {
+          "address": "2011 MACARTHUR BLVD",
+          "owner": ""
+        },
+        {
+          "address": "11110 MONAN ST",
+          "owner": ""
+        },
+        {
+          "address": "170 PERKINS ST",
+          "owner": ""
+        },
+        {
+          "address": "3451 JORDAN RD",
+          "owner": ""
+        },
+        {
+          "address": "2801 BEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "2128 E 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1034 E 21ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1057 WALKER AVE",
+          "owner": ""
+        },
+        {
+          "address": "3475 CHAMPION ST",
+          "owner": ""
+        },
+        {
+          "address": "6211 VALLEY VIEW RD",
+          "owner": ""
+        },
+        {
+          "address": "13463 SKYLINE BLVD",
+          "owner": ""
+        },
+        {
+          "address": "2681 NICOL AVE",
+          "owner": ""
+        },
+        {
+          "address": "2336 17TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "3003 FRUITVALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "4027 WOODRUFF AVE",
+          "owner": ""
+        },
+        {
+          "address": "4360 EVERETT AVE",
+          "owner": ""
+        },
+        {
+          "address": "415 40TH ST",
+          "owner": ""
+        },
+        {
+          "address": "6247 ASPINWALL RD",
+          "owner": ""
+        },
+        {
+          "address": "5271 BOYD AVE",
+          "owner": ""
+        },
+        {
+          "address": "7080 COLTON BLVD",
+          "owner": ""
+        },
+        {
+          "address": "6206 ROBIN HOOD WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Martial Arts Dojo",
+      "addresses": [
+        {
+          "address": "301 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "3522 REDWOOD RD",
+          "owner": ""
+        },
+        {
+          "address": "608 SAND HOOK ISLE",
+          "owner": ""
+        },
+        {
+          "address": "737 HENRY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mile’s Popcorn",
+      "addresses": [
+        {
+          "address": "515 CENTRE CT",
+          "owner": ""
+        },
+        {
+          "address": "389 15TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "700 HARBOR RD",
+          "owner": ""
+        },
+        {
+          "address": "1951 TELEGRAPH AVE",
+          "owner": ""
+        },
+        {
+          "address": "2102 MAGELLAN DR",
+          "owner": ""
+        },
+        {
+          "address": "11144 GOLF LINKS RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Motel",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "220 AUGHINBAUGH WAY",
+          "owner": ""
+        },
+        {
+          "address": "1014 BUENA VISTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "480 3RD ST",
+          "owner": ""
+        },
+        {
+          "address": "3291 LYNDE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "517 LAGUNARIA LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "2519 DURANT AVE",
+          "owner": ""
+        },
+        {
+          "address": "3300 ELMWOOD AVE",
+          "owner": ""
+        },
+        {
+          "address": "5737 HARMON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1256 ROSEWOOD WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Market",
+      "addresses": [
+        {
+          "address": "105 GAINSBOROUGH CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "3522 REDWOOD RD",
+          "owner": ""
+        },
+        {
+          "address": "2 ESTRELLA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1402 PARK ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "2917 MACARTHUR BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Change center",
+      "addresses": [
+        {
+          "address": "220 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "2102 MAGELLAN DR",
+          "owner": ""
+        },
+        {
+          "address": "4124 LYMAN RD",
+          "owner": ""
+        },
+        {
+          "address": "1068 62ND ST",
+          "owner": ""
+        },
+        {
+          "address": "3117 73RD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2000 LEIMERT BLVD",
+          "owner": ""
+        },
+        {
+          "address": "5185 MILES AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Old Asylum",
+      "addresses": [
+        {
+          "address": "521 CREEDON CIR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Daisy",
+      "addresses": [
+        {
+          "address": "3256 SHEFFIELD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2715 BONA ST",
+          "owner": ""
+        },
+        {
+          "address": "2806 HUMBOLDT AVE",
+          "owner": ""
+        },
+        {
+          "address": "3200 SHEFFIELD AVE",
+          "owner": ""
+        },
+        {
+          "address": "3461 CHAMPION ST",
+          "owner": ""
+        },
+        {
+          "address": "1068 62ND ST",
+          "owner": ""
+        },
+        {
+          "address": "45 CARY CT",
+          "owner": ""
+        },
+        {
+          "address": "2225 MACARTHUR BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "212 BRIGHTON CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "234 CHESWICK CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Petunia",
+      "addresses": [
+        {
+          "address": "11110 MONAN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "1406 EASTSHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "16 HAMPTON CT",
+          "owner": ""
+        },
+        {
+          "address": "3453 BIRDSALL AVE",
+          "owner": ""
+        },
+        {
+          "address": "554 ALCATRAZ AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Physical Therapy Clinic",
+      "addresses": [
+        {
+          "address": "16 NAKAYAMA CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "5700 THORNHILL DR",
+          "owner": ""
+        },
+        {
+          "address": "11110 MONAN ST",
+          "owner": ""
+        },
+        {
+          "address": "3426 FRUITVALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "549 47TH ST",
+          "owner": ""
+        },
+        {
+          "address": "6337 VALLEY VIEW RD",
+          "owner": ""
+        },
+        {
+          "address": "6211 VALLEY VIEW RD",
+          "owner": ""
+        },
+        {
+          "address": "275 MACARTHUR BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1 KELTON CT",
+          "owner": ""
+        },
+        {
+          "address": "6028 ASPINWALL RD",
+          "owner": ""
+        },
+        {
+          "address": "5900 SHERWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "6072 VALLEY VIEW RD",
+          "owner": ""
+        },
+        {
+          "address": "111 BEAUFOREST DR",
+          "owner": ""
+        },
+        {
+          "address": "6342 VALLEY VIEW RD",
+          "owner": ""
+        },
+        {
+          "address": "7121 PINEHAVEN RD",
+          "owner": ""
+        },
+        {
+          "address": "6480 FARALLON WAY",
+          "owner": ""
+        },
+        {
+          "address": "3100 FRUITVALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1617 HAMPEL ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "3451 JORDAN RD",
+          "owner": ""
+        },
+        {
+          "address": "1057 WALKER AVE",
+          "owner": ""
+        },
+        {
+          "address": "12025 SKYLINE BLVD",
+          "owner": ""
+        },
+        {
+          "address": "431 CLIFTON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "1112 CRAGMONT AVE",
+          "owner": ""
+        },
+        {
+          "address": "111 PANORAMIC WAY",
+          "owner": ""
+        },
+        {
+          "address": "934 EAGLE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1531 BENTON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "2702 BONA ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Police Detention center",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "1406 EASTSHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "2707 BONA ST",
+          "owner": ""
+        },
+        {
+          "address": "2242 81ST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office Distribution Center",
+      "addresses": [
+        {
+          "address": "1150 8TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "3304 FERNSIDE BLVD",
+          "owner": ""
+        },
+        {
+          "address": "3108 GIBBONS DR",
+          "owner": ""
+        },
+        {
+          "address": "33 VISTA RD",
+          "owner": ""
+        },
+        {
+          "address": "2850 SCHOOL ST",
+          "owner": ""
+        },
+        {
+          "address": "3633 ARDLEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "2102 MAGELLAN DR",
+          "owner": ""
+        },
+        {
+          "address": "2519 DURANT AVE",
+          "owner": ""
+        },
+        {
+          "address": "2235 MILVIA ST",
+          "owner": ""
+        },
+        {
+          "address": "5518 SAN PABLO AVE",
+          "owner": ""
+        },
+        {
+          "address": "9939 INTERNATIONAL BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Public Pool",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple Tulip",
+      "addresses": [
+        {
+          "address": "3256 SHEFFIELD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple-White Calla Lily",
+      "addresses": [
+        {
+          "address": "170 PERKINS ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "QuickRinse Self-Serve Carwash",
+      "addresses": [
+        {
+          "address": "782 LIMERICK LN",
+          "owner": ""
+        },
+        {
+          "address": "1556 7TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ramen Restaurant",
+      "addresses": [
+        {
+          "address": "2415 PROSPECT ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Recycling center",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Hot Poker",
+      "addresses": [
+        {
+          "address": "1001 57TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "3833 EVERETT AVE",
+          "owner": ""
+        },
+        {
+          "address": "330 41ST ST",
+          "owner": ""
+        },
+        {
+          "address": "6043 HARWOOD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Tulip",
+      "addresses": [
+        {
+          "address": "2128 E 27TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "155 PURCELL DR",
+          "owner": ""
+        },
+        {
+          "address": "4131 VALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1775 CASTERLINE RD",
+          "owner": ""
+        },
+        {
+          "address": "5822 GENOA ST",
+          "owner": ""
+        },
+        {
+          "address": "1600 FAIRVIEW ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "153 SHANNON CIR",
+          "owner": ""
+        },
+        {
+          "address": "1256 ROSEWOOD WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "40 CLIPPER DR",
+          "owner": ""
+        },
+        {
+          "address": "382 VICTORIA BAY",
+          "owner": ""
+        },
+        {
+          "address": "3741 RANDOLPH AVE",
+          "owner": ""
+        },
+        {
+          "address": "4774 REINHARDT DR",
+          "owner": ""
+        },
+        {
+          "address": "2022 DWIGHT WAY",
+          "owner": ""
+        },
+        {
+          "address": "55 HILL RD",
+          "owner": ""
+        },
+        {
+          "address": "26 POPPY LN",
+          "owner": ""
+        },
+        {
+          "address": "84 SAN MATEO RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 4x4",
+      "addresses": [
+        {
+          "address": "2102 MAGELLAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sparklet Refinery",
+      "addresses": [
+        {
+          "address": "200 UNIVERSITY HALL",
+          "owner": ""
+        },
+        {
+          "address": "2005 ALAMEDA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sports Courts",
+      "addresses": [
+        {
+          "address": "220 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "220 AUGHINBAUGH WAY",
+          "owner": ""
+        },
+        {
+          "address": "3430 DAVIS ST",
+          "owner": ""
+        },
+        {
+          "address": "669 23RD ST",
+          "owner": ""
+        },
+        {
+          "address": "20 UNIVERSITY DR",
+          "owner": ""
+        },
+        {
+          "address": "13840 CAMPUS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "700 HARBOR RD",
+          "owner": ""
+        },
+        {
+          "address": "2208 ACTON ST",
+          "owner": ""
+        },
+        {
+          "address": "3426 FRUITVALE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "SynthTag Laser Tag",
+      "addresses": [
+        {
+          "address": "1590 OREGON ST",
+          "owner": ""
+        },
+        {
+          "address": "1756 LE ROY AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tattoo Studio",
+      "addresses": [
+        {
+          "address": "8 WELLFLEET BAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "301 CENTRE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Burger Stop",
+      "addresses": [
+        {
+          "address": "515 CENTRE CT",
+          "owner": ""
+        },
+        {
+          "address": "2225 E 20TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Corner Drugstore",
+      "addresses": [
+        {
+          "address": "2125 38TH AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "2811 7TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "2429 OTIS DR",
+          "owner": ""
+        },
+        {
+          "address": "1125 SPRUCE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Twisted Pretzel",
+      "addresses": [
+        {
+          "address": "1406 EASTSHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "700 HARBOR RD",
+          "owner": ""
+        },
+        {
+          "address": "40 CASTLE PARK WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "1406 EASTSHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3310 CONSTANCE CIR",
+          "owner": ""
+        },
+        {
+          "address": "1256 ROSEWOOD WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Uppie Research Lab",
+      "addresses": [
+        {
+          "address": "200 UNIVERSITY HALL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Urgent care center",
+      "addresses": [
+        {
+          "address": "200 AUGHINBAUGH WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "312 ANDERSON RD",
+          "owner": ""
+        },
+        {
+          "address": "1380 EASTSHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "11110 MONAN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "2702 BONA ST",
+          "owner": ""
+        },
+        {
+          "address": "11110 MONAN ST",
+          "owner": ""
+        },
+        {
+          "address": "3461 CHAMPION ST",
+          "owner": ""
+        },
+        {
+          "address": "3475 CHAMPION ST",
+          "owner": ""
+        },
+        {
+          "address": "2251 MACARTHUR BLVD",
+          "owner": ""
+        },
+        {
+          "address": "4014 LA CRESTA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Wheel Alignment center",
+      "addresses": [
+        {
+          "address": "52 CAPTAINS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Rose",
+      "addresses": [
+        {
+          "address": "3200 SHEFFIELD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Tulip",
+      "addresses": [
+        {
+          "address": "3256 SHEFFIELD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2715 BONA ST",
+          "owner": ""
+        },
+        {
+          "address": "1121 7TH AVE",
+          "owner": ""
+        },
+        {
+          "address": "308 JACKSON ST",
+          "owner": ""
+        },
+        {
+          "address": "4639 EL CENTRO AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Calla Lily",
+      "addresses": [
+        {
+          "address": "170 PERKINS ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "2011 MACARTHUR BLVD",
+          "owner": ""
+        },
+        {
+          "address": "3256 SHEFFIELD AVE",
+          "owner": ""
+        },
+        {
+          "address": "556 47TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2801 BEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1034 E 21ST ST",
+          "owner": ""
+        },
+        {
+          "address": "4124 LYMAN RD",
+          "owner": ""
+        },
+        {
+          "address": "1207 E 17TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3931 GRAND AVE",
+          "owner": ""
+        },
+        {
+          "address": "3762 SHAFTER AVE",
+          "owner": ""
+        },
+        {
+          "address": "29 LIVE OAK RD",
+          "owner": ""
+        }
+      ]
+    }
+  ]
+}
