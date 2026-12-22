@@ -1,0 +1,42 @@
+name: Sync Los Angeles exact addresses
+
+on:
+  schedule:
+    # Every 6 hours, offset from the daily Steampunk workflow.
+    - cron: '5 2,8,14,20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trove-data-writers
+  cancel-in-progress: false
+
+jobs:
+  los_angeles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check Los Angeles completions
+        run: python3 los_angeles_sync.py
+      - name: Commit Los Angeles state and addresses
+        run: |
+          git config user.name "trove-sync-bot"
+          git config user.email "trove-sync-bot@users.noreply.github.com"
+          git add data/los-angeles
+          git diff --cached --quiet || git commit -m "chore: sync Los Angeles exact addresses $(date -u +%F)"
+          pushed=0
+          for i in 1 2 3; do
+            if git push; then pushed=1; break; fi
+            git pull --rebase
+          done
+          test "$pushed" = 1
+      - name: Apply Los Angeles to live site
+        run: python3 los_angeles_sync.py --trigger-only
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
