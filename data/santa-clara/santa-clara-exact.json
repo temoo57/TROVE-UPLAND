@@ -1736,6 +1736,10 @@
       "name": "Nathan’s Infamous Hot Dog Stand",
       "addresses": [
         {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
           "address": "3447 BELLA VISTA AVE",
           "owner": "wolfoupland"
         },
@@ -2062,6 +2066,10 @@
         {
           "address": "1775 HILLEBRANT PL",
           "owner": "thor015"
+        },
+        {
+          "address": "3447 BELLA VISTA AVE",
+          "owner": "wolfoupland"
         }
       ]
     },
