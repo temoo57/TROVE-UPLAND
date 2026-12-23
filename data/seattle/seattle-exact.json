@@ -1516,6 +1516,10 @@
       "name": "High School",
       "addresses": [
         {
+          "address": "2919 1ST AVE W",
+          "owner": "bry_coin"
+        },
+        {
           "address": "436 N 34TH ST",
           "owner": null
         }
@@ -3651,6 +3655,15 @@
     },
     {
       "name": "Santa Sleigh House",
+      "addresses": [
+        {
+          "address": "4142 3RD AVE NW",
+          "owner": "thunder01"
+        }
+      ]
+    },
+    {
+      "name": "Santas Alpine House",
       "addresses": [
         {
           "address": "4142 3RD AVE NW",
