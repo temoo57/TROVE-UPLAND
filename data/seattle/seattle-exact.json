@@ -3,6 +3,15 @@
   "name": "Seattle",
   "buildings": [
     {
+      "name": "Alpine Little Elf Toy Shop",
+      "addresses": [
+        {
+          "address": "4312 WOODLAND PARK AVE N",
+          "owner": "surfman221"
+        }
+      ]
+    },
+    {
       "name": "Animal Shelter",
       "addresses": [
         {
