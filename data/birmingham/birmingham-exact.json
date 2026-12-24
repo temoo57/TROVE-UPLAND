@@ -1,0 +1,1455 @@
+{
+  "id": "birmingham",
+  "name": "Birmingham",
+  "buildings": [
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "19 BREWERY ST",
+          "owner": ""
+        },
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "27 CAWDOR CRES",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "50D LIVINGSTONE RD",
+          "owner": ""
+        },
+        {
+          "address": "76 SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "90 VENTNOR AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "236 GROVE LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Avocado Tree",
+      "addresses": [
+        {
+          "address": "215 BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "1 GUILDFORD ST",
+          "owner": ""
+        },
+        {
+          "address": "12 STAMFORD RD",
+          "owner": ""
+        },
+        {
+          "address": "267F MONUMENT RD",
+          "owner": ""
+        },
+        {
+          "address": "323 SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "59 ROLAND RD",
+          "owner": ""
+        },
+        {
+          "address": "66 ALBION ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "25B SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "8A GREAT KING ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "20B SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Begonia Rex",
+      "addresses": [
+        {
+          "address": "59 TEWKESBURY RD",
+          "owner": ""
+        },
+        {
+          "address": "73 TEWKESBURY RD",
+          "owner": ""
+        },
+        {
+          "address": "80 KENILWORTH RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Birch Tree",
+      "addresses": [
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bird Of Paradise",
+      "addresses": [
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "addresses": [
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "100B CARVER ST",
+          "owner": ""
+        },
+        {
+          "address": "123 HAGLEY RD",
+          "owner": ""
+        },
+        {
+          "address": "224 WITTON LN",
+          "owner": ""
+        },
+        {
+          "address": "358A WITTON RD",
+          "owner": ""
+        },
+        {
+          "address": "6 HAMPTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "134 EDMUND ST",
+          "owner": ""
+        },
+        {
+          "address": "215 BROAD ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "1 BRUNSWICK SQUARE",
+          "owner": ""
+        },
+        {
+          "address": "105 SYMPHONY CRES",
+          "owner": ""
+        },
+        {
+          "address": "141A HAGLEY RD",
+          "owner": ""
+        },
+        {
+          "address": "1G LANCASTER CIRCUS",
+          "owner": ""
+        },
+        {
+          "address": "22 HEADINGLEY RD",
+          "owner": ""
+        },
+        {
+          "address": "228 BRIDGE ST WEST",
+          "owner": ""
+        },
+        {
+          "address": "252 BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "25B SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "312A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "40I GREAT HAMPTON ROW",
+          "owner": ""
+        },
+        {
+          "address": "45A HANLEY ST",
+          "owner": ""
+        },
+        {
+          "address": "50A CLIVELAND ST",
+          "owner": ""
+        },
+        {
+          "address": "69C GEACH ST",
+          "owner": ""
+        },
+        {
+          "address": "70 BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "78 BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "78 TAME RD",
+          "owner": ""
+        },
+        {
+          "address": "86C MELBOURNE AVE",
+          "owner": ""
+        },
+        {
+          "address": "90C NEW TOWN ROW",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "20A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Camp World",
+      "addresses": [
+        {
+          "address": "50A CLIVELAND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "171 MELBOURNE AVE",
+          "owner": ""
+        },
+        {
+          "address": "20 MANOR RD",
+          "owner": ""
+        },
+        {
+          "address": "25B SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "315C WITTON RD",
+          "owner": ""
+        },
+        {
+          "address": "9A SUMMER CROFT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "15 GEORGE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "4C SUMMER HILL TERRACE",
+          "owner": ""
+        },
+        {
+          "address": "64D SOHO HILL",
+          "owner": ""
+        },
+        {
+          "address": "8D WESTERN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "18B HOCKLEY CL",
+          "owner": ""
+        },
+        {
+          "address": "315C WITTON RD",
+          "owner": ""
+        },
+        {
+          "address": "5 TOWER ST",
+          "owner": ""
+        },
+        {
+          "address": "83 NURSERY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "40 GREAT HAMPTON ST",
+          "owner": ""
+        },
+        {
+          "address": "8 COLMORE ROW",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Delicatessen shop",
+      "addresses": [
+        {
+          "address": "58C GEORGE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "5B ELKINGTON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Antiquaire Edition",
+      "addresses": [
+        {
+          "address": "11A BROOK ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Butcher Edition",
+      "addresses": [
+        {
+          "address": "202 SOHO RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Restaurant Edition",
+      "addresses": [
+        {
+          "address": "13 PEMBERTON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Sports Bar",
+      "addresses": [
+        {
+          "address": "22 CLIVELAND ST",
+          "owner": ""
+        },
+        {
+          "address": "8C TENBY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "1B GREAT COLMORE ST",
+          "owner": ""
+        },
+        {
+          "address": "350 WHEELER ST",
+          "owner": ""
+        },
+        {
+          "address": "70 THOMAS ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "25B SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "9C BERKLEY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Game Exchange",
+      "addresses": [
+        {
+          "address": "20A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "523 PARK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Hook & Tackle Bait Shop",
+      "addresses": [
+        {
+          "address": "50A CLIVELAND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "201 BELL BARN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "47 HOSPITAL ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "104 WHITEHALL RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "20A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "5A WESTON RD",
+          "owner": ""
+        },
+        {
+          "address": "68 CECIL ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "12 NORTON ST",
+          "owner": ""
+        },
+        {
+          "address": "8D WESTERN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "3C BRINDLEY DR",
+          "owner": ""
+        },
+        {
+          "address": "4A VICARAGE RD",
+          "owner": ""
+        },
+        {
+          "address": "52 SYMPHONY CRES",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "33 THOMAS GEORGE WAY",
+          "owner": ""
+        },
+        {
+          "address": "5B ELKINGTON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "215 BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "12 CRABTREE RD",
+          "owner": ""
+        },
+        {
+          "address": "134 FENTHAM RD",
+          "owner": ""
+        },
+        {
+          "address": "14 NEW INN RD",
+          "owner": ""
+        },
+        {
+          "address": "15 ALMA ST NORTH",
+          "owner": ""
+        },
+        {
+          "address": "157A WARSTONE LN",
+          "owner": ""
+        },
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "215 BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "23 NAVIGATION WAY",
+          "owner": ""
+        },
+        {
+          "address": "25A KENT ST NORTH",
+          "owner": ""
+        },
+        {
+          "address": "27 CAWDOR CRES",
+          "owner": ""
+        },
+        {
+          "address": "2C HUNTLY RD",
+          "owner": ""
+        },
+        {
+          "address": "30A ROOKERY RD",
+          "owner": ""
+        },
+        {
+          "address": "312C SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "34D BROMFIELD CL",
+          "owner": ""
+        },
+        {
+          "address": "35 SHAKESPEAR CRES",
+          "owner": ""
+        },
+        {
+          "address": "39 GROVE HILL RD",
+          "owner": ""
+        },
+        {
+          "address": "45 CONSTITUTION HILL",
+          "owner": ""
+        },
+        {
+          "address": "45A HANLEY ST",
+          "owner": ""
+        },
+        {
+          "address": "4D MALTHOUSE GARDENS",
+          "owner": ""
+        },
+        {
+          "address": "50A CLIVELAND ST",
+          "owner": ""
+        },
+        {
+          "address": "52 MOSTYN RD",
+          "owner": ""
+        },
+        {
+          "address": "5B NORTON ST",
+          "owner": ""
+        },
+        {
+          "address": "5F SHERBORNE ST",
+          "owner": ""
+        },
+        {
+          "address": "6 KINGSLEIGH RD",
+          "owner": ""
+        },
+        {
+          "address": "74 ALDERSEA DR",
+          "owner": ""
+        },
+        {
+          "address": "76 HEATHFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "88A ARDEN RD",
+          "owner": ""
+        },
+        {
+          "address": "90 VENTNOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "92A NEW SPRING ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lemon Tree",
+      "addresses": [
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "45A HANLEY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "105A SOHO HILL",
+          "owner": ""
+        },
+        {
+          "address": "12C FULMER WALK",
+          "owner": ""
+        },
+        {
+          "address": "323 SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "326B HAMSTEAD RD",
+          "owner": ""
+        },
+        {
+          "address": "38A FULMER WALK",
+          "owner": ""
+        },
+        {
+          "address": "50A CLIVELAND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "235C ICKNIELD ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "14 BERRY CL",
+          "owner": ""
+        },
+        {
+          "address": "15A PORCHESTER ST",
+          "owner": ""
+        },
+        {
+          "address": "185B TAME RD",
+          "owner": ""
+        },
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "20A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "20B SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "21 HAMPTON RD",
+          "owner": ""
+        },
+        {
+          "address": "285B ALBERT RD",
+          "owner": ""
+        },
+        {
+          "address": "312A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "31D LIONEL ST",
+          "owner": ""
+        },
+        {
+          "address": "41 PORCHESTER DR",
+          "owner": ""
+        },
+        {
+          "address": "43C PORCHESTER ST",
+          "owner": ""
+        },
+        {
+          "address": "69C GEACH ST",
+          "owner": ""
+        },
+        {
+          "address": "73B GEACH ST",
+          "owner": ""
+        },
+        {
+          "address": "77B GEACH ST",
+          "owner": ""
+        },
+        {
+          "address": "89A HAMSTEAD RD",
+          "owner": ""
+        },
+        {
+          "address": "9A SUMMER CROFT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "20B SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "24B HOCKLEY CL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "36 THE PRIORY QUEENSWAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "1G LANCASTER CIRCUS",
+          "owner": ""
+        },
+        {
+          "address": "31A VENTNOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "8A GREAT KING ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "31 LOWER LOVEDAY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neon Glide Roller Rink",
+      "addresses": [
+        {
+          "address": "34 CLIVELAND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "200A BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "33 WILLIAM ST",
+          "owner": ""
+        },
+        {
+          "address": "86C MELBOURNE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Change center",
+      "addresses": [
+        {
+          "address": "140A CHESTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "117D WESTERN RD",
+          "owner": ""
+        },
+        {
+          "address": "136 TOWNLEY GARDENS",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Calla Lily",
+      "addresses": [
+        {
+          "address": "102 SPENCER ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Daisy",
+      "addresses": [
+        {
+          "address": "27 CAWDOR CRES",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "64B WELLINGTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Petunia",
+      "addresses": [
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "43 GUEST GROVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "134 EDMUND ST",
+          "owner": ""
+        },
+        {
+          "address": "14E SUMMER CROFT",
+          "owner": ""
+        },
+        {
+          "address": "14G SUMMER CROFT",
+          "owner": ""
+        },
+        {
+          "address": "20A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "228 BRIDGE ST WEST",
+          "owner": ""
+        },
+        {
+          "address": "260 SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "27 CAWDOR CRES",
+          "owner": ""
+        },
+        {
+          "address": "312A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "312C SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "34 GEACH ST",
+          "owner": ""
+        },
+        {
+          "address": "45A HANLEY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "134 EDMUND ST",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "74 UPPER SUTTON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "54B LOZELLS RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "18B HOCKLEY CL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "8A GREAT KING ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "19 BREWERY ST",
+          "owner": ""
+        },
+        {
+          "address": "260 SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "26 HALL ST",
+          "owner": ""
+        },
+        {
+          "address": "41 PUTNEY RD",
+          "owner": ""
+        },
+        {
+          "address": "45A HANLEY ST",
+          "owner": ""
+        },
+        {
+          "address": "60 MASON WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple-White Calla Lily",
+      "addresses": [
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "215 BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Tulip",
+      "addresses": [
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "45A HANLEY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Rick''s Sporting Goods",
+      "addresses": [
+        {
+          "address": "50A CLIVELAND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "STEM Foundry",
+      "addresses": [
+        {
+          "address": "5 STEELHOUSE LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "43C PORCHESTER ST",
+          "owner": ""
+        },
+        {
+          "address": "86C MELBOURNE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "20A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "15 HAMPTON RD",
+          "owner": ""
+        },
+        {
+          "address": "2 DUCHESS RD",
+          "owner": ""
+        },
+        {
+          "address": "28B GREAT HAMPTON ST",
+          "owner": ""
+        },
+        {
+          "address": "51C DOLMAN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sparklet Refinery",
+      "addresses": [
+        {
+          "address": "134B BREARLEY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sunflower",
+      "addresses": [
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "24B HOCKLEY CL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "33 CHARLOTTE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Swiggly Soda Shop",
+      "addresses": [
+        {
+          "address": "14 CHESTERWOOD GARDENS",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "200B BROAD ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "76 SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Violets",
+      "addresses": [
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "20B SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "260 SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "312C SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "45A HANLEY ST",
+          "owner": ""
+        },
+        {
+          "address": "64B WELLINGTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Rose",
+      "addresses": [
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "215 BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "45A HANLEY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Tulip",
+      "addresses": [
+        {
+          "address": "200C BROAD ST",
+          "owner": ""
+        },
+        {
+          "address": "229C CHURCH HILL RD",
+          "owner": ""
+        },
+        {
+          "address": "312A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "134 EDMUND ST",
+          "owner": ""
+        },
+        {
+          "address": "232A SOHO HILL",
+          "owner": ""
+        },
+        {
+          "address": "314A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "33 CHARLOTTE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "🎄 Pine Tree (phase 5)",
+      "addresses": [
+        {
+          "address": "14E SUMMER CROFT",
+          "owner": ""
+        },
+        {
+          "address": "14G SUMMER CROFT",
+          "owner": ""
+        },
+        {
+          "address": "20A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "228 BRIDGE ST WEST",
+          "owner": ""
+        },
+        {
+          "address": "260 SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "312A SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "312C SUMMER LN",
+          "owner": ""
+        },
+        {
+          "address": "34 GEACH ST",
+          "owner": ""
+        }
+      ]
+    }
+  ]
+}

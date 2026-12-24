@@ -1,0 +1,1793 @@
+{
+  "id": "trenton",
+  "name": "Trenton",
+  "buildings": [
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "1300 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Antique Store",
+      "addresses": [
+        {
+          "address": "102 BUCKINGHAM AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "147 TRENT AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "19 HEIL AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "1322 BRUNSWICK AVE",
+          "owner": "ann2queen2"
+        },
+        {
+          "address": "1322 BRUNSWICK AVE",
+          "owner": "ann2queen2"
+        },
+        {
+          "address": "156 WAYNE AVE",
+          "owner": "checkmanyke"
+        },
+        {
+          "address": "26-30-1/2 E HANOVER ST",
+          "owner": "99bottles"
+        },
+        {
+          "address": "307 CHAMBERS ST",
+          "owner": "leflof2p"
+        },
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        },
+        {
+          "address": "644 INDIANA AVE",
+          "owner": "happymfr"
+        },
+        {
+          "address": "650 NEW YORK AVE",
+          "owner": "tfmedia"
+        }
+      ]
+    },
+    {
+      "name": "Art Museum",
+      "addresses": [
+        {
+          "address": "800 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Atomic Auto Service",
+      "addresses": [
+        {
+          "address": "450 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "1300 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        },
+        {
+          "address": "572 BRUNSWICK AVE",
+          "owner": "ann2queen2"
+        },
+        {
+          "address": "624 MULBERRY ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "902 CALHOUN ST",
+          "owner": "meh443"
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1200 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "142 E STATE ST",
+          "owner": "anderson1975"
+        },
+        {
+          "address": "57 PERRY ST",
+          "owner": "fatalerrorx"
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "642 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "849 OHIO AVE",
+          "owner": "foureskin"
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "116 CORNWALL AVE",
+          "owner": "swarley129"
+        },
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "538 N WILLOW ST",
+          "owner": "thads"
+        },
+        {
+          "address": "701 STRAWBERRY ST",
+          "owner": "meh443"
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "210 CORNWALL AVE",
+          "owner": "kveinvest_"
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "38 HARRIS AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "38 HARRIS AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "650 NEW YORK AVE",
+          "owner": "tfmedia"
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "10 DEXTER ST",
+          "owner": "meh443"
+        },
+        {
+          "address": "106 ROSE CT",
+          "owner": "meh443"
+        },
+        {
+          "address": "107 HOWELL ST",
+          "owner": "coachfunk"
+        },
+        {
+          "address": "1200 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "121 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "1225 INDIANA AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "125 TRENT AVE",
+          "owner": "foureskin"
+        },
+        {
+          "address": "128 MICHIGAN AVE",
+          "owner": "fklee"
+        },
+        {
+          "address": "1289-REAR PRINCETON AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "129 COLUMBUS AVE",
+          "owner": "sigitjh"
+        },
+        {
+          "address": "138 W INGHAM AVE",
+          "owner": "scientist"
+        },
+        {
+          "address": "14 KIRKBRIDE AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "1550 PRINCETON AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "177 BRUNSWICK AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "197 W INGHAM AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "20 CAIN AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "208 PHILLIPS AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "232 ELLIS AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "27 CHASE ST",
+          "owner": "meh443"
+        },
+        {
+          "address": "27 FELL ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "30 GEORGE ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "314 E STATE ST",
+          "owner": "rtwin28"
+        },
+        {
+          "address": "315 ASHMORE AVE",
+          "owner": "sigitjh"
+        },
+        {
+          "address": "33 BOND ST",
+          "owner": "meh443"
+        },
+        {
+          "address": "38 HARRIS AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "384 BRUNSWICK AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "43 RACE ST",
+          "owner": "jamespyatt02"
+        },
+        {
+          "address": "440 MRTN KING JR BLV",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "440 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "440 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "461 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "517 MRTN KING JR BLV",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "54 BOND ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "58 E PAUL AVE",
+          "owner": "bc4fun"
+        },
+        {
+          "address": "593 CENTRE ST",
+          "owner": "padrinho_br"
+        },
+        {
+          "address": "603 SPRUCE ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "609 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "617 MRTN KING JR BLV",
+          "owner": "bc4fun"
+        },
+        {
+          "address": "626 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "632 MULBERRY ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "65 E PAUL AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "683 MRTN KING JR BLV",
+          "owner": "meh443"
+        },
+        {
+          "address": "701 BRUNSWICK AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "719 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "741 PURITAN AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "816 MULBERRY ST",
+          "owner": "meh443"
+        },
+        {
+          "address": "829 INDIANA AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "852 MELROSE AVE",
+          "owner": "sigitjh"
+        },
+        {
+          "address": "86 E PAUL AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "863 SPRUCE ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "868 OHIO AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "902 CALHOUN ST",
+          "owner": "meh443"
+        },
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "440 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "13 TRENT AVE",
+          "owner": "x707xogkilla"
+        },
+        {
+          "address": "304 N WARREN ST",
+          "owner": "badlacanian"
+        },
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "54 BOND ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "626 INDIANA AVE",
+          "owner": "ann2queen2"
+        }
+      ]
+    },
+    {
+      "name": "Cinnaboom",
+      "addresses": [
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "1289-REAR PRINCETON AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "902 CALHOUN ST",
+          "owner": "meh443"
+        }
+      ]
+    },
+    {
+      "name": "Clinic",
+      "addresses": [
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "832 BRUNSWICK AVE",
+          "owner": "mulecow"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "125 TRENT AVE",
+          "owner": "foureskin"
+        },
+        {
+          "address": "220 ALLEN ST",
+          "owner": "brrian"
+        },
+        {
+          "address": "517 COLUMBUS AVE",
+          "owner": "smat5577"
+        },
+        {
+          "address": "572 BRUNSWICK AVE",
+          "owner": "ann2queen2"
+        },
+        {
+          "address": "883 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1200 HAMILTON AVE",
+          "owner": "urideari"
+        },
+        {
+          "address": "1728 RIVERSIDE DR",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "243 BERNARD ST",
+          "owner": "bjackmatador"
+        },
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        }
+      ]
+    },
+    {
+      "name": "Coney Island Franks",
+      "addresses": [
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "430 NEW YORK AVE",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "1428 RIVERSIDE DR",
+          "owner": "huyang"
+        },
+        {
+          "address": "25 KIRKBRIDE AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "72 ABERNETHY DR",
+          "owner": "jayblock1"
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "1110 N OLDEN AVE",
+          "owner": "funkybeats"
+        }
+      ]
+    },
+    {
+      "name": "Department store",
+      "addresses": [
+        {
+          "address": "316 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "121 VROOM ST",
+          "owner": "coachfunk"
+        },
+        {
+          "address": "202 PHILLIPS AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "750 N OLDEN AVE",
+          "owner": "mulecow"
+        },
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop",
+      "addresses": [
+        {
+          "address": "208 PHILLIPS AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "314 E STATE ST",
+          "owner": "rtwin28"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant",
+      "addresses": [
+        {
+          "address": "750 N OLDEN AVE",
+          "owner": "mulecow"
+        },
+        {
+          "address": "883 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Little Havana Grill Edition",
+      "addresses": [
+        {
+          "address": "917 S BROAD ST",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store",
+      "addresses": [
+        {
+          "address": "619 MULBERRY ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "902 FRANKLIN ST",
+          "owner": "coachfunk"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Money Exchange Edition",
+      "addresses": [
+        {
+          "address": "619 MULBERRY ST",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon",
+      "addresses": [
+        {
+          "address": "208 PHILLIPS AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "619 MULBERRY ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "750 N OLDEN AVE",
+          "owner": "mulecow"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy",
+      "addresses": [
+        {
+          "address": "701 BRUNSWICK AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "750 N OLDEN AVE",
+          "owner": "mulecow"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "202 PHILLIPS AVE",
+          "owner": "meh443"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular: Liquor Store Edition",
+      "addresses": [
+        {
+          "address": "811 ADELINE ST",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "917 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Store",
+      "addresses": [
+        {
+          "address": "828 N OLDEN AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "165 OAKLAND ST",
+          "owner": "tb125"
+        },
+        {
+          "address": "626 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Farmers Market",
+      "addresses": [
+        {
+          "address": "828 N OLDEN AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Fast Food Joint",
+      "addresses": [
+        {
+          "address": "24 HOWELL ST",
+          "owner": "coachfunk"
+        },
+        {
+          "address": "800 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1200 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "650 NEW YORK AVE",
+          "owner": "tfmedia"
+        },
+        {
+          "address": "828 N OLDEN AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "27 FELL ST",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "440 MRTN KING JR BLV",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Fresh Pick Fruit Stand",
+      "addresses": [
+        {
+          "address": "100 WARD AVE",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "811 ADELINE ST",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "1574 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Glazed & Confused Donuts",
+      "addresses": [
+        {
+          "address": "21 S LENAPE AVE",
+          "owner": "booboo22"
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "26 YARD AVE",
+          "owner": "nhguy42"
+        },
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "508 HAMILTON AVE",
+          "owner": "leflof2p"
+        },
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        },
+        {
+          "address": "883 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "954 OHIO AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Hardware Store",
+      "addresses": [
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "121 NEW YORK AVE",
+          "owner": "starlabs3d"
+        }
+      ]
+    },
+    {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "800 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "1030 BRUNSWICK AVE",
+          "owner": "ann2queen2"
+        },
+        {
+          "address": "110 S WARREN ST",
+          "owner": "callmelater"
+        },
+        {
+          "address": "250 ALLEN ST",
+          "owner": "nicelytoxic"
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "440 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "811 ADELINE ST",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "917 S BROAD ST",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "461 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "811 ADELINE ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "1 CHASE ST",
+          "owner": "meh443"
+        },
+        {
+          "address": "1004 PARK AVE",
+          "owner": "jeolima80"
+        },
+        {
+          "address": "46 VINE ST",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "156 WAYNE AVE",
+          "owner": "checkmanyke"
+        },
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "125 TRENT AVE",
+          "owner": "foureskin"
+        },
+        {
+          "address": "17 FELL ST",
+          "owner": "mulecow"
+        },
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        },
+        {
+          "address": "814 E STATE ST",
+          "owner": "yogipt"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "1068 FRANKLIN ST",
+          "owner": "matzgitz"
+        },
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        },
+        {
+          "address": "811 ADELINE ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "540 BRUNSWICK AVE",
+          "owner": "tfmedia"
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "27 RACE ST",
+          "owner": "fluffers2023"
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "1140 PENNSYLVANIA AVE",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "306 E STATE ST",
+          "owner": "rtwin28"
+        },
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "517 COLUMBUS AVE",
+          "owner": "smat5577"
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "872 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "917 S BROAD ST",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "619 MULBERRY ST",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pier Pressure Fish Market",
+      "addresses": [
+        {
+          "address": "619 MULBERRY ST",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "800 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Shoe Store Edition",
+      "addresses": [
+        {
+          "address": "619 MULBERRY ST",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Uppany & Co. Edition",
+      "addresses": [
+        {
+          "address": "619 MULBERRY ST",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "901 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "25 ATTERBURY AVE",
+          "owner": "champkingj"
+        },
+        {
+          "address": "619 MULBERRY ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "750 N OLDEN AVE",
+          "owner": "mulecow"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition building",
+      "addresses": [
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "750 N OLDEN AVE",
+          "owner": "mulecow"
+        },
+        {
+          "address": "800 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Farmer Supply Editions",
+      "addresses": [
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "125 CADWALADER DR",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "750 N OLDEN AVE",
+          "owner": "mulecow"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition building",
+      "addresses": [
+        {
+          "address": "750 N OLDEN AVE",
+          "owner": "mulecow"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
+      "addresses": [
+        {
+          "address": "619 MULBERRY ST",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "750 N OLDEN AVE",
+          "owner": "mulecow"
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "119 RENFREW AVE",
+          "owner": "swarley129"
+        },
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "177 BRUNSWICK AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "37 HARRIS AVE",
+          "owner": "starlabs3d"
+        },
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Mile''s Popcorn",
+      "addresses": [
+        {
+          "address": "811 ADELINE ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "461 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "143 E STATE ST",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "457 MULBERRY ST",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "30 SIEGEL AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "981-985 MRTN KING JR BLV",
+          "owner": "meh443"
+        }
+      ]
+    },
+    {
+      "name": "Natural History Museum",
+      "addresses": [
+        {
+          "address": "800 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "1200 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "531 N CLINTON AVE",
+          "owner": "bcrclau"
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "1300 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Off the Wall Skate Park",
+      "addresses": [
+        {
+          "address": "872 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Old Asylum",
+      "addresses": [
+        {
+          "address": "426 MRTN KING JR BLV",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Optometrist",
+      "addresses": [
+        {
+          "address": "94 E PAUL AVE",
+          "owner": "meh443"
+        }
+      ]
+    },
+    {
+      "name": "Paintball Upland",
+      "addresses": [
+        {
+          "address": "872 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "101 W INGHAM AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Performing Arts Center",
+      "addresses": [
+        {
+          "address": "650 NEW YORK AVE",
+          "owner": "tfmedia"
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "883 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "917 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Police Detention center",
+      "addresses": [
+        {
+          "address": "461 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "461 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "440 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "660 CENTRE ST",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "15 S BROAD ST",
+          "owner": "callmelater"
+        },
+        {
+          "address": "440 MRTN KING JR BLV",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Post Office Distribution Center",
+      "addresses": [
+        {
+          "address": "450 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        },
+        {
+          "address": "828 N OLDEN AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Public Pool",
+      "addresses": [
+        {
+          "address": "457 MULBERRY ST",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "QuickCash ATM",
+      "addresses": [
+        {
+          "address": "86 E PAUL AVE",
+          "owner": "meh443"
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "440 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Ramen Restaurant",
+      "addresses": [
+        {
+          "address": "1038 BRUNSWICK AVE",
+          "owner": "camoville"
+        }
+      ]
+    },
+    {
+      "name": "Science Museum",
+      "addresses": [
+        {
+          "address": "19 HEIL AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "642 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "128 MICHIGAN AVE",
+          "owner": "fklee"
+        },
+        {
+          "address": "1400 N WILLOW ST",
+          "owner": "obiwanpr"
+        },
+        {
+          "address": "1432 BRUNSWICK AVE",
+          "owner": "andia2"
+        },
+        {
+          "address": "1552 PRINCETON AVE",
+          "owner": "shaktilyn"
+        },
+        {
+          "address": "709 PINE ST",
+          "owner": "chiun307"
+        },
+        {
+          "address": "832 BRUNSWICK AVE",
+          "owner": "mulecow"
+        },
+        {
+          "address": "931 MRTN KING JR BLV",
+          "owner": "kuronekos"
+        }
+      ]
+    },
+    {
+      "name": "Southside Boxing Club",
+      "addresses": [
+        {
+          "address": "440 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Steakhouse",
+      "addresses": [
+        {
+          "address": "19 HEIL AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "63 PERRINE AVE",
+          "owner": "badlacanian"
+        },
+        {
+          "address": "801 N OLDEN AVE",
+          "owner": "meh443"
+        },
+        {
+          "address": "951 PENNSYLVANIA AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "1200 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Taco Stand",
+      "addresses": [
+        {
+          "address": "811 ADELINE ST",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Tattoo Studio",
+      "addresses": [
+        {
+          "address": "440 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "440 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "The Burger Stop",
+      "addresses": [
+        {
+          "address": "811 ADELINE ST",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "The Crooked Cod",
+      "addresses": [
+        {
+          "address": "1401 NEW YORK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "811 ADELINE ST",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "920 S BROAD ST",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "25 KIRKBRIDE AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "1319 INDIANA AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Upland Axes",
+      "addresses": [
+        {
+          "address": "901 BRUNSWICK AVE",
+          "owner": "almoshuman"
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "9 BELMONT CIR",
+          "owner": "jerseysouth"
+        }
+      ]
+    }
+  ]
+}

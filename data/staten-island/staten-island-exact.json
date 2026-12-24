@@ -1,0 +1,1148 @@
+{
+  "id": "staten-island",
+  "name": "Staten Island",
+  "buildings": [
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "1630 FOREST AVE",
+          "owner": "leftymcghee"
+        },
+        {
+          "address": "2026 RICHMOND RD",
+          "owner": "grud09"
+        },
+        {
+          "address": "231 WATCHOGUE RD",
+          "owner": "mattydefi"
+        },
+        {
+          "address": "408 MEDINA ST",
+          "owner": "abramley"
+        },
+        {
+          "address": "5180 AMBOY RD",
+          "owner": "grud09"
+        },
+        {
+          "address": "678 CLOVE RD",
+          "owner": "justjustin"
+        },
+        {
+          "address": "83 STOBE AVE",
+          "owner": "pugs08"
+        },
+        {
+          "address": "914 FOREST AVE",
+          "owner": "cito638"
+        }
+      ]
+    },
+    {
+      "name": "Art Gallery",
+      "addresses": [
+        {
+          "address": "75 JEFFERSON AVE",
+          "owner": "pugs08"
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "1582 RICHMOND AVE",
+          "owner": "okbrancho"
+        },
+        {
+          "address": "5 EBBITTS ST",
+          "owner": "francesca87"
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "291 BROAD ST",
+          "owner": "pector"
+        },
+        {
+          "address": "776 PORT RICHMOND AVE",
+          "owner": "leftymcghee"
+        },
+        {
+          "address": "85 STOBE AVE",
+          "owner": "pugs08"
+        },
+        {
+          "address": "88 FINLEY AVE",
+          "owner": "francesca87"
+        },
+        {
+          "address": "89 CUBA AVE",
+          "owner": "damnllama"
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1579 FOREST AVE",
+          "owner": "leftymcghee"
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "17 MARTLING AVE",
+          "owner": "phynx"
+        },
+        {
+          "address": "739 PORT RICHMOND AVE",
+          "owner": "leftymcghee"
+        }
+      ]
+    },
+    {
+      "name": "Barn & Nobles",
+      "addresses": [
+        {
+          "address": "114 SEAVIEW AVE",
+          "owner": "pugs08"
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "111 SEA GATE RD",
+          "owner": "drpr0ph3t"
+        },
+        {
+          "address": "1123 FOREST AVE",
+          "owner": "buffalos70"
+        },
+        {
+          "address": "158 FOX LN",
+          "owner": "cryptoshisan"
+        },
+        {
+          "address": "186 DECKER AVE",
+          "owner": "worv"
+        },
+        {
+          "address": "190 LIBERTY AVE",
+          "owner": "pugs08"
+        },
+        {
+          "address": "220 DONGAN HILLS AVE",
+          "owner": "pugs08"
+        },
+        {
+          "address": "354 JEWETT AVE",
+          "owner": "goshancheg"
+        },
+        {
+          "address": "7631 AMBOY RD",
+          "owner": "ronsen"
+        },
+        {
+          "address": "8 BRANDIS AVE",
+          "owner": "grud09"
+        },
+        {
+          "address": "90 WINHAM AVE",
+          "owner": "francesca87"
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "31 EVERTON AVE",
+          "owner": "justinwilder"
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "103 ST PAULS AVE",
+          "owner": "kevinhos"
+        },
+        {
+          "address": "1190 CLOVE RD",
+          "owner": "phynx"
+        },
+        {
+          "address": "143 PARK ST",
+          "owner": "oleblueeye"
+        },
+        {
+          "address": "1762 RICHMOND TER",
+          "owner": "cheezy_poof"
+        },
+        {
+          "address": "185 SWINNERTON ST",
+          "owner": "utopia78"
+        },
+        {
+          "address": "190 LIBERTY AVE",
+          "owner": "pugs08"
+        },
+        {
+          "address": "193 GUYON AVE",
+          "owner": "scollaytable"
+        },
+        {
+          "address": "21 WINDMILL CT",
+          "owner": "rudyg144"
+        },
+        {
+          "address": "220 DONGAN HILLS AVE",
+          "owner": "pugs08"
+        },
+        {
+          "address": "26 LIBERTY AVE",
+          "owner": "pugs08"
+        },
+        {
+          "address": "266 DOANE AVE",
+          "owner": "citypigeon"
+        },
+        {
+          "address": "2980 RICHMOND TER",
+          "owner": "cheezy_poof"
+        },
+        {
+          "address": "30 DANIEL LOW TER",
+          "owner": "armywarvet"
+        },
+        {
+          "address": "32 HENDRICKS AVE",
+          "owner": "cito638"
+        },
+        {
+          "address": "344 DONGAN HILLS AVE",
+          "owner": "superchill"
+        },
+        {
+          "address": "43 HARTFORD ST",
+          "owner": "weave36"
+        },
+        {
+          "address": "44 WAVECREST ST",
+          "owner": "francesca87"
+        },
+        {
+          "address": "45 VERA ST",
+          "owner": "pugs08"
+        },
+        {
+          "address": "760 PORT RICHMOND AVE",
+          "owner": "leftymcghee"
+        },
+        {
+          "address": "79B HETT AVE",
+          "owner": "francesca87"
+        },
+        {
+          "address": "914 FOREST AVE",
+          "owner": "cito638"
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "798 ANNADALE RD",
+          "owner": "vsilly"
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "12 SCRIBNER AVE",
+          "owner": "berenor"
+        },
+        {
+          "address": "150 FINLEY AVE",
+          "owner": "damnllama"
+        },
+        {
+          "address": "21 MARTLING AVE",
+          "owner": "phynx"
+        },
+        {
+          "address": "750 PORT RICHMOND AVE",
+          "owner": "leftymcghee"
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "401 MCCLEAN AVE",
+          "owner": "treborstew"
+        },
+        {
+          "address": "66 MELROSE AVE",
+          "owner": "oak6"
+        },
+        {
+          "address": "77 COTTAGE PL",
+          "owner": "treborstew"
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "40 OLD MILL RD",
+          "owner": "jdesu"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "106 PAGE AVE",
+          "owner": "mickis"
+        },
+        {
+          "address": "1741 RICHMOND TER",
+          "owner": "kveinvest_"
+        },
+        {
+          "address": "218 FISHER AVE",
+          "owner": "alado"
+        },
+        {
+          "address": "29 SCHMIDTS LN",
+          "owner": "solesource"
+        },
+        {
+          "address": "350 FRONT ST",
+          "owner": "eduardsson"
+        },
+        {
+          "address": "45 HARTFORD ST",
+          "owner": "usernametbd"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1 BEACON PL",
+          "owner": "uplanddood"
+        },
+        {
+          "address": "209 HART BLVD",
+          "owner": "gandalf73"
+        },
+        {
+          "address": "29 HARBOR VIEW PL",
+          "owner": "drpr0ph3t"
+        },
+        {
+          "address": "31 EVERTON AVE",
+          "owner": "justinwilder"
+        },
+        {
+          "address": "32 DEVON PL",
+          "owner": "grud09"
+        },
+        {
+          "address": "345 GEORGE ST",
+          "owner": "bmfk1"
+        },
+        {
+          "address": "39 BRUNO LN",
+          "owner": "grud09"
+        },
+        {
+          "address": "55 SEA GATE RD",
+          "owner": "drpr0ph3t"
+        },
+        {
+          "address": "74 TYNDALE ST",
+          "owner": "kialei"
+        },
+        {
+          "address": "90 GOODWIN AVE",
+          "owner": "wjtupx2000"
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "66 MELROSE AVE",
+          "owner": "oak6"
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "15 STOBE AVE",
+          "owner": "pugs08"
+        },
+        {
+          "address": "49 HARBOR VIEW PL",
+          "owner": "drpr0ph3t"
+        },
+        {
+          "address": "612 FOREST AVE",
+          "owner": "grud09"
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "2187 RICHMOND AVE",
+          "owner": "mickis"
+        }
+      ]
+    },
+    {
+      "name": "Dollar Store",
+      "addresses": [
+        {
+          "address": "242 LIBERTY AVE",
+          "owner": "pugs08"
+        }
+      ]
+    },
+    {
+      "name": "Dry Cleaner",
+      "addresses": [
+        {
+          "address": "101 LIBERTY AVE",
+          "owner": "pugs08"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon",
+      "addresses": [
+        {
+          "address": "62 SEIDMAN AVE",
+          "owner": "jaehoonjeong"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy",
+      "addresses": [
+        {
+          "address": "5 VERA ST",
+          "owner": "pugs08"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Store",
+      "addresses": [
+        {
+          "address": "341 POWELL ST",
+          "owner": "serob"
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "1190 CLOVE RD",
+          "owner": "phynx"
+        },
+        {
+          "address": "300 BENEDICT RD",
+          "owner": "smith2vr"
+        },
+        {
+          "address": "5180 AMBOY RD",
+          "owner": "grud09"
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "825 WILLOWBROOK RD",
+          "owner": "josejuan"
+        }
+      ]
+    },
+    {
+      "name": "Fast Food Joint",
+      "addresses": [
+        {
+          "address": "820 ANNADALE RD",
+          "owner": "vsilly"
+        },
+        {
+          "address": "86 BUEL AVE",
+          "owner": "pugs08"
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "140 RIDGE AVE",
+          "owner": "berenor"
+        },
+        {
+          "address": "20 CLIFF ST",
+          "owner": "nmbr2alboz26"
+        },
+        {
+          "address": "78 SELKIRK ST",
+          "owner": "gtrapp"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "155 EBBITTS ST",
+          "owner": "francesca87"
+        },
+        {
+          "address": "1833 HYLAN BLVD",
+          "owner": "kuronekos"
+        },
+        {
+          "address": "41 HUSSON ST",
+          "owner": "pugs08"
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "302 BUEL AVE",
+          "owner": "pugs08"
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "157 MASON ST",
+          "owner": "jayblock1"
+        },
+        {
+          "address": "668 CLOVE RD",
+          "owner": "justjustin"
+        },
+        {
+          "address": "800 ANNADALE RD",
+          "owner": "vsilly"
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "1190 CLOVE RD",
+          "owner": "phynx"
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "820 ANNADALE RD",
+          "owner": "vsilly"
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1190 CLOVE RD",
+          "owner": "phynx"
+        },
+        {
+          "address": "302 HART AVE",
+          "owner": "ladyllanowar"
+        },
+        {
+          "address": "560 NEW DORP LN",
+          "owner": "francesca87"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "207 ESSEX DR",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "53 BERTHA PL",
+          "owner": "fstein113"
+        },
+        {
+          "address": "692 HUGUENOT AVE",
+          "owner": "pbsnation"
+        },
+        {
+          "address": "808 LEVERETT AVE",
+          "owner": "whiskeys"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "115 HETT AVE",
+          "owner": "francesca87"
+        },
+        {
+          "address": "229 GOWER ST",
+          "owner": "mentalhealst"
+        },
+        {
+          "address": "32 DEVON PL",
+          "owner": "grud09"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "155 WEED AVE",
+          "owner": "silvre"
+        },
+        {
+          "address": "212 SIMONSON AVE",
+          "owner": "notmrdurden"
+        },
+        {
+          "address": "24 TOPPING ST",
+          "owner": "francesca87"
+        },
+        {
+          "address": "403 JERSEY ST",
+          "owner": "trendyprop"
+        },
+        {
+          "address": "449 ANNADALE RD",
+          "owner": "serob"
+        },
+        {
+          "address": "487 CLIFTON AVE",
+          "owner": "knightking"
+        },
+        {
+          "address": "629 HENDERSON AVE",
+          "owner": "galaga82"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "185 SWINNERTON ST",
+          "owner": "utopia78"
+        },
+        {
+          "address": "190 LIBERTY AVE",
+          "owner": "pugs08"
+        },
+        {
+          "address": "233 FATHER CAPODANNO BLVD",
+          "owner": "optionguru"
+        },
+        {
+          "address": "29 SCHMIDTS LN",
+          "owner": "solesource"
+        },
+        {
+          "address": "37 BROADWAY",
+          "owner": "nikkilla16"
+        },
+        {
+          "address": "42 GARIBALDI AVE",
+          "owner": "francesca87"
+        },
+        {
+          "address": "66 LOCUST AVE",
+          "owner": "superchill"
+        },
+        {
+          "address": "677 BRITTON AVE",
+          "owner": "kulin"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "17 WOLVERINE ST",
+          "owner": "wagon_master"
+        },
+        {
+          "address": "20 CLIFF ST",
+          "owner": "nmbr2alboz26"
+        },
+        {
+          "address": "207 ESSEX DR",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "24 TOPPING ST",
+          "owner": "francesca87"
+        },
+        {
+          "address": "32 HENDRICKS AVE",
+          "owner": "cito638"
+        },
+        {
+          "address": "73 TILLER CT",
+          "owner": "jonstown"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "28 NEUTRAL AVE",
+          "owner": "francesca87"
+        },
+        {
+          "address": "28 NEUTRAL AVE",
+          "owner": "francesca87"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "154 WEED AVE",
+          "owner": "silvre"
+        },
+        {
+          "address": "28 WHEELING AVE",
+          "owner": "nikulas"
+        },
+        {
+          "address": "30 CONGRESS ST",
+          "owner": "safemoonadam"
+        },
+        {
+          "address": "360 MAIN ST",
+          "owner": "safemoonadam"
+        },
+        {
+          "address": "633 BARLOW AVE",
+          "owner": "whiskeys"
+        },
+        {
+          "address": "7 EDGAR PL",
+          "owner": "delux"
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "244 ARLINGTON AVE",
+          "owner": "hopsnschnapp"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "591 STEUBEN ST",
+          "owner": "solesource"
+        },
+        {
+          "address": "723 SINCLAIR AVE",
+          "owner": "neek81"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition building",
+      "addresses": [
+        {
+          "address": "40 OLD MILL RD",
+          "owner": "jdesu"
+        },
+        {
+          "address": "73 SUMMIT RD",
+          "owner": "grud09"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique",
+      "addresses": [
+        {
+          "address": "651 BROADWAY",
+          "owner": "trendyprop"
+        },
+        {
+          "address": "73 SUMMIT RD",
+          "owner": "grud09"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition building",
+      "addresses": [
+        {
+          "address": "1950 RICHMOND TER",
+          "owner": "inflewinzer"
+        },
+        {
+          "address": "280 BIDWELL AVE",
+          "owner": "edcracker"
+        },
+        {
+          "address": "424 STEWART AVE",
+          "owner": "johnwolt"
+        },
+        {
+          "address": "73 SUMMIT RD",
+          "owner": "grud09"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
+      "addresses": [
+        {
+          "address": "55 JEFFERSON BLVD",
+          "owner": "vsilly"
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "1630 FOREST AVE",
+          "owner": "leftymcghee"
+        },
+        {
+          "address": "205 DOUGLAS RD",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "37 BROOKSPOND PL",
+          "owner": "phynx"
+        }
+      ]
+    },
+    {
+      "name": "Nathan''s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "1105 FATHER CAPODANNO BLVD",
+          "owner": "julien51530"
+        },
+        {
+          "address": "40 OLD MILL RD",
+          "owner": "jdesu"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "69 MALLOW ST",
+          "owner": "grud09"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "287 JEWETT AVE",
+          "owner": "goodwill"
+        },
+        {
+          "address": "40 OLD MILL RD",
+          "owner": "jdesu"
+        },
+        {
+          "address": "41 PILOT LN",
+          "owner": "buffalos70"
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "60 LEGGETT PL",
+          "owner": "adamantium7"
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "461 ARLENE ST",
+          "owner": "johnwolt"
+        },
+        {
+          "address": "55 JEFFERSON BLVD",
+          "owner": "vsilly"
+        },
+        {
+          "address": "750 PORT RICHMOND AVE",
+          "owner": "leftymcghee"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "35A BAY ST",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "415 ANNADALE RD",
+          "owner": "husker19951"
+        },
+        {
+          "address": "820 ANNADALE RD",
+          "owner": "vsilly"
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "30 DANIEL LOW TER",
+          "owner": "armywarvet"
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "570 WATCHOGUE RD",
+          "owner": "johnwolt"
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "15 WOODSIDE AVE",
+          "owner": "grud09"
+        },
+        {
+          "address": "308 RIDGECREST AVE",
+          "owner": "okbrancho"
+        },
+        {
+          "address": "847 ANNADALE RD",
+          "owner": "vsilly"
+        },
+        {
+          "address": "949 RATHBUN AVE",
+          "owner": "oleblueeye"
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "296 RARITAN AVE",
+          "owner": "genpeipei"
+        },
+        {
+          "address": "32 HENDRICKS AVE",
+          "owner": "cito638"
+        },
+        {
+          "address": "59 POMPEY AVE",
+          "owner": "genpeipei"
+        },
+        {
+          "address": "59 POMPEY AVE",
+          "owner": "genpeipei"
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "244 ARLINGTON AVE",
+          "owner": "hopsnschnapp"
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "31 EVERTON AVE",
+          "owner": "justinwilder"
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "30 BAY ST",
+          "owner": "leftymcghee"
+        },
+        {
+          "address": "36 OLD TOWN RD",
+          "owner": "grud09"
+        },
+        {
+          "address": "65 RIDGEWOOD AVE",
+          "owner": "kuronekos"
+        },
+        {
+          "address": "95 HOLLY AVE",
+          "owner": "sorpha"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "55 SEA GATE RD",
+          "owner": "drpr0ph3t"
+        },
+        {
+          "address": "754 MANOR RD",
+          "owner": "twilk"
+        },
+        {
+          "address": "803 FOREST AVE",
+          "owner": "leftymcghee"
+        }
+      ]
+    },
+    {
+      "name": "Tennis court",
+      "addresses": [
+        {
+          "address": "62 HILLSIDE TER",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Oven Bakery",
+      "addresses": [
+        {
+          "address": "672 CLOVE RD",
+          "owner": "justjustin"
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "910 VAN DUZER ST",
+          "owner": "nikulas"
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "159 BADEN PL",
+          "owner": "phoenixfini"
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "40 OLD MILL RD",
+          "owner": "jdesu"
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "143 TRENTON CT",
+          "owner": "phoenixfini"
+        }
+      ]
+    },
+    {
+      "name": "Wheel Alignment center",
+      "addresses": [
+        {
+          "address": "118 SEAVIEW AVE",
+          "owner": "pugs08"
+        }
+      ]
+    }
+  ]
+}

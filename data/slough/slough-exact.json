@@ -1,0 +1,804 @@
+{
+  "id": "slough",
+  "name": "Slough",
+  "buildings": [
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "132 WEEKES DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "1B WELLINGTON ST",
+          "owner": ""
+        },
+        {
+          "address": "27 KENDRICK RD",
+          "owner": ""
+        },
+        {
+          "address": "135 UPTON CT RD",
+          "owner": ""
+        },
+        {
+          "address": "42 DOWNS RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "36 HADLOW CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "1 STRATFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "23 ST PAULS AVE",
+          "owner": ""
+        },
+        {
+          "address": "6B BRISTOL WY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "112 MARLBOROUGH RD",
+          "owner": ""
+        },
+        {
+          "address": "10 COFTARDS",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Birch Tree",
+      "addresses": [
+        {
+          "address": "132 WEEKES DR",
+          "owner": ""
+        },
+        {
+          "address": "252 LONDON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "26 FARNHAM RD",
+          "owner": ""
+        },
+        {
+          "address": "51B PETERSFIELD AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "37 WINDSOR RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "24 HEMPSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "19 BELFAST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "42 BLANDFORD RD S",
+          "owner": ""
+        },
+        {
+          "address": "162 LANGLEY RD",
+          "owner": ""
+        },
+        {
+          "address": "226 TRELAWNEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "12 JACKSON CL",
+          "owner": ""
+        },
+        {
+          "address": "155 TRELAWNEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "41 SPENCER RD",
+          "owner": ""
+        },
+        {
+          "address": "7B SPENCER RD",
+          "owner": ""
+        },
+        {
+          "address": "324 LANGLEY RD",
+          "owner": ""
+        },
+        {
+          "address": "312 LANGLEY RD",
+          "owner": ""
+        },
+        {
+          "address": "7 LASCELLES RD",
+          "owner": ""
+        },
+        {
+          "address": "55 YEW TREE RD",
+          "owner": ""
+        },
+        {
+          "address": "40A MERE RD",
+          "owner": ""
+        },
+        {
+          "address": "61 CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "3 BATH RD",
+          "owner": ""
+        },
+        {
+          "address": "30 BATH RD",
+          "owner": ""
+        },
+        {
+          "address": "26 FARNHAM RD",
+          "owner": ""
+        },
+        {
+          "address": "18 STOKE POGES LN",
+          "owner": ""
+        },
+        {
+          "address": "56 STOKE POGES LN",
+          "owner": ""
+        },
+        {
+          "address": "183 FARNHAM RD",
+          "owner": ""
+        },
+        {
+          "address": "390 FARNHAM RD",
+          "owner": ""
+        },
+        {
+          "address": "307 FARNHAM RD",
+          "owner": ""
+        },
+        {
+          "address": "250 WEXHAM RD",
+          "owner": ""
+        },
+        {
+          "address": "4 ELMWOOD RD",
+          "owner": ""
+        },
+        {
+          "address": "51 VICTORIA RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Car Rental",
+      "addresses": [
+        {
+          "address": "30 BATH RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "65 ALEXANDRA RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "3 ST MARYS RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "5B WELLINGTON ST",
+          "owner": ""
+        },
+        {
+          "address": "38 BRUCE CL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "51B PETERSFIELD AVE",
+          "owner": ""
+        },
+        {
+          "address": "32 LEITH CL",
+          "owner": ""
+        },
+        {
+          "address": "5A BRISTOL WY",
+          "owner": ""
+        },
+        {
+          "address": "15 CRESS RD",
+          "owner": ""
+        },
+        {
+          "address": "11 THE CHERRIES",
+          "owner": ""
+        },
+        {
+          "address": "6B HUXLEY CL",
+          "owner": ""
+        },
+        {
+          "address": "24 HEMPSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "12 BANNISTER CL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "1B WELLINGTON ST",
+          "owner": ""
+        },
+        {
+          "address": "5 WINDSOR RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "6 LISMORE PARK",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Restaurant Edition",
+      "addresses": [
+        {
+          "address": "6 TWINCHES LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "1B WELLINGTON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "30 BATH RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "2 CEDAR WY",
+          "owner": ""
+        },
+        {
+          "address": "53 ST PAULS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "23A PARK ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "23 ASPECTS CT",
+          "owner": ""
+        },
+        {
+          "address": "72 ADELPHI GDNS",
+          "owner": ""
+        },
+        {
+          "address": "20 TALBOT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "36 HADLOW CT",
+          "owner": ""
+        },
+        {
+          "address": "2 CASTLE ST",
+          "owner": ""
+        },
+        {
+          "address": "75 CHERRY AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "1 GOODMAN PARK",
+          "owner": ""
+        },
+        {
+          "address": "79 ELMWOOD RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "23 BELFAST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "1 LONDON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "117 CHURCHILL RD",
+          "owner": ""
+        },
+        {
+          "address": "253 TRELAWNEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "175 LANGLEY RD",
+          "owner": ""
+        },
+        {
+          "address": "44 CHERRY AVE",
+          "owner": ""
+        },
+        {
+          "address": "33 HALKINGCROFT",
+          "owner": ""
+        },
+        {
+          "address": "285 GOODMAN PARK",
+          "owner": ""
+        },
+        {
+          "address": "326 ROCHFORDS GDNS",
+          "owner": ""
+        },
+        {
+          "address": "294 ROCHFORDS GDNS",
+          "owner": ""
+        },
+        {
+          "address": "5 SHEEHY WY",
+          "owner": ""
+        },
+        {
+          "address": "104 THE FRITHE",
+          "owner": ""
+        },
+        {
+          "address": "106 THE FRITHE",
+          "owner": ""
+        },
+        {
+          "address": "42 KENDAL DR",
+          "owner": ""
+        },
+        {
+          "address": "55 SHAGGY CALF LN",
+          "owner": ""
+        },
+        {
+          "address": "6 GALLOWAY CH",
+          "owner": ""
+        },
+        {
+          "address": "107 MONTAGUE RD",
+          "owner": ""
+        },
+        {
+          "address": "47A CARRINGTON RD",
+          "owner": ""
+        },
+        {
+          "address": "18 LODDON SPUR",
+          "owner": ""
+        },
+        {
+          "address": "36 WOODLAND AVE",
+          "owner": ""
+        },
+        {
+          "address": "1 FISHGUARD SPUR",
+          "owner": ""
+        },
+        {
+          "address": "46 WINVALE",
+          "owner": ""
+        },
+        {
+          "address": "132 WEEKES DR",
+          "owner": ""
+        },
+        {
+          "address": "115 ALDERBURY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lemon Tree",
+      "addresses": [
+        {
+          "address": "119 THE FRITHE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "19 BELFAST AVE",
+          "owner": ""
+        },
+        {
+          "address": "54 BRADLEY RD",
+          "owner": ""
+        },
+        {
+          "address": "49 THE CHERRIES",
+          "owner": ""
+        },
+        {
+          "address": "3 ST MARYS RD",
+          "owner": ""
+        },
+        {
+          "address": "117 CHURCHILL RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "284 LONDON RD",
+          "owner": ""
+        },
+        {
+          "address": "73A STILE RD",
+          "owner": ""
+        },
+        {
+          "address": "11A AMANDA CT",
+          "owner": ""
+        },
+        {
+          "address": "44 CHERRY AVE",
+          "owner": ""
+        },
+        {
+          "address": "1 LONDON RD",
+          "owner": ""
+        },
+        {
+          "address": "64B UPTON CT RD",
+          "owner": ""
+        },
+        {
+          "address": "10 CASTLEVIEW RD",
+          "owner": ""
+        },
+        {
+          "address": "42 WINVALE",
+          "owner": ""
+        },
+        {
+          "address": "46 WINVALE",
+          "owner": ""
+        },
+        {
+          "address": "108 THE CRESCENT",
+          "owner": ""
+        },
+        {
+          "address": "19 BELFAST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "248 REDDINGTON DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "39 WINDSOR RD",
+          "owner": ""
+        },
+        {
+          "address": "40 ALBERT ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "180 THE FRITHE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "46 WINVALE",
+          "owner": ""
+        },
+        {
+          "address": "42 WINVALE",
+          "owner": ""
+        },
+        {
+          "address": "24 HEMPSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "19 BELFAST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "24 HEMPSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "28 GLENAVON GDNS",
+          "owner": ""
+        },
+        {
+          "address": "10 CASTLEVIEW RD",
+          "owner": ""
+        },
+        {
+          "address": "1B WELLINGTON ST",
+          "owner": ""
+        },
+        {
+          "address": "54 BRADLEY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "1 ST MARYS RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "1B WELLINGTON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "55 YEW TREE RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "1B WELLINGTON ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "1 LONDON RD",
+          "owner": ""
+        },
+        {
+          "address": "135 UPTON CT RD",
+          "owner": ""
+        },
+        {
+          "address": "108 THE CRESCENT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "1 LONDON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "132 WEEKES DR",
+          "owner": ""
+        },
+        {
+          "address": "55 BERRYFIELD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "54 BRADLEY RD",
+          "owner": ""
+        },
+        {
+          "address": "46 WINVALE",
+          "owner": ""
+        },
+        {
+          "address": "23 BARTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Wheel Alignment center",
+      "addresses": [
+        {
+          "address": "5 WINDSOR RD",
+          "owner": ""
+        },
+        {
+          "address": "38 PARK ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "13 CRANBOURNE RD",
+          "owner": ""
+        }
+      ]
+    }
+  ]
+}
