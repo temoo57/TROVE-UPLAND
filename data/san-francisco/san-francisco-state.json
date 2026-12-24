@@ -3,7 +3,7 @@
   "created_at": "2026-12-22T00:00:00.000Z",
   "backfill_days": 0,
   "san_francisco_city_id": "1",
-  "watermark_build": "2026-12-24T08:49:04.000Z",
+  "watermark_build": "2026-12-24T08:55:47.000Z",
   "watermark_n511": "2026-12-24T08:49:04.000Z",
   "registry": {
     "10198536": {
@@ -1500,7 +1500,8 @@
     "10206378",
     "10206403",
     "10206458",
-    "10206461"
+    "10206461",
+    "10206512"
   ],
   "pending": {},
   "pending_completions": {},
