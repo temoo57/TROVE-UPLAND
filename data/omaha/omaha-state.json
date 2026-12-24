@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "created_at": "2026-12-22T00:00:00.000Z",
+  "backfill_days": 0,
+  "omaha_city_id": "138",
+  "watermark_build": "2026-12-22T00:00:00.000Z",
+  "watermark_n511": "2026-12-22T00:00:00.000Z",
+  "registry": {},
+  "finished": [],
+  "seen_n511": [],
+  "seen_builds": [],
+  "pending": {},
+  "pending_completions": {},
+  "applied_build_ids": []
+}

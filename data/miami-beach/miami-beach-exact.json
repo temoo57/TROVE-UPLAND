@@ -1,0 +1,6447 @@
+{
+  "id": "miami-beach",
+  "name": "Miami Beach",
+  "buildings": [
+    {
+      "name": "Antique Store",
+      "addresses": [
+        {
+          "address": "1800 MERIDIAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "1210 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "1400 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1720 W 28TH ST",
+          "owner": ""
+        },
+        {
+          "address": "222 E RIVO ALTO DR",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "2401 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "40 28TH ST",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "616 W 51ST ST",
+          "owner": ""
+        },
+        {
+          "address": "7925 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "533 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "650 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "910 BAY DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "1025 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1040 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1245 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "125 VENETIAN WAY RIVO ALTO IS",
+          "owner": ""
+        },
+        {
+          "address": "1327 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1434 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1455 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1522 CLEVELAND RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1701 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1756 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "241 28TH ST",
+          "owner": ""
+        },
+        {
+          "address": "29 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "320 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "324 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "334 20TH ST",
+          "owner": ""
+        },
+        {
+          "address": "34 LAGORCE CIR",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4015 N MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4682 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "531 ESPANOLA WAY",
+          "owner": ""
+        },
+        {
+          "address": "5800 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "6605 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "725 81ST ST",
+          "owner": ""
+        },
+        {
+          "address": "7601a BYRON AVE",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "1369 BIARRITZ DR",
+          "owner": ""
+        },
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "3776 PRAIRIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3907 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "500 W DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "555 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "6100 AQUA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Art Museum",
+      "addresses": [
+        {
+          "address": "1760 BAY DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Assisted Living Center",
+      "addresses": [
+        {
+          "address": "6616 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Atomic Auto Service",
+      "addresses": [
+        {
+          "address": "625 77TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "1316 NORMANDY DR",
+          "owner": ""
+        },
+        {
+          "address": "7671 FISHER ISLAND DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "2206 PARK AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Avocado Tree",
+      "addresses": [
+        {
+          "address": "1040 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1045 N SHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1124 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1210 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "1221 STILLWATER DR",
+          "owner": ""
+        },
+        {
+          "address": "1400 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1416 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1520 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "222 E RIVO ALTO DR",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "2401 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4354 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4505 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "536 W 49TH ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "1021 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1434 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1750 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1800 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1875 PURDY AVE",
+          "owner": ""
+        },
+        {
+          "address": "1875 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1935 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "50 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "6370 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "6910 BYRON AVE",
+          "owner": ""
+        },
+        {
+          "address": "6964 ABBOTT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "104 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1415 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1568 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1625 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "2524 REGATTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "4365 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "5480 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "6100 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "7125 RUE GRANVILLE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "1430 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1849 JAMES AVE",
+          "owner": ""
+        },
+        {
+          "address": "2131 CALAIS DR",
+          "owner": ""
+        },
+        {
+          "address": "4777 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "6767 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "1315 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "1668 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1916 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "2024 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "215 N SHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3014 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "312 PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "320 W SAN MARINO DR",
+          "owner": ""
+        },
+        {
+          "address": "323 23RD ST",
+          "owner": ""
+        },
+        {
+          "address": "354 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "5220 LAGORCE DR",
+          "owner": ""
+        },
+        {
+          "address": "6886 BREST ESPLANADE",
+          "owner": ""
+        },
+        {
+          "address": "701 W 51ST ST",
+          "owner": ""
+        },
+        {
+          "address": "7145 CARLYLE AVE",
+          "owner": ""
+        },
+        {
+          "address": "734 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "8040 HARDING AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Beach Feet Sandals",
+      "addresses": [
+        {
+          "address": "1 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Beach Pavilion",
+      "addresses": [
+        {
+          "address": "1720 W 28TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3040 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "626 OCEAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Beachside Tacos",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1946 MARSEILLE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Begonia Rex",
+      "addresses": [
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3232 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4304a ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4420 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "536 W 49TH ST",
+          "owner": ""
+        },
+        {
+          "address": "616 W 51ST ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Big Fish Balls",
+      "addresses": [
+        {
+          "address": "1245 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2535 REGATTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "406 W 25TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Birch Tree",
+      "addresses": [
+        {
+          "address": "1016 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "1400 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bird Of Paradise",
+      "addresses": [
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1520 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1567 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "255 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4505 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "985 S SHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Black Cat Curiosities Shop",
+      "addresses": [
+        {
+          "address": "3445 GARDEN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "addresses": [
+        {
+          "address": "1520 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1567 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2121 REGATTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "424 E DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "7925 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "1035b 15TH ST",
+          "owner": ""
+        },
+        {
+          "address": "109 1ST SAN MARINO TER",
+          "owner": ""
+        },
+        {
+          "address": "1620 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1960 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "2340 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2344 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "2509",
+          "owner": ""
+        },
+        {
+          "address": "2905 PRAIRIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3591 FLAMINGO DR",
+          "owner": ""
+        },
+        {
+          "address": "4 W STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4565 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "55 E RIVO ALTO DR",
+          "owner": ""
+        },
+        {
+          "address": "603 7TH ST",
+          "owner": ""
+        },
+        {
+          "address": "6180 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "619 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "6964 ABBOTT AVE",
+          "owner": ""
+        },
+        {
+          "address": "730 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "7336 CARLYLE AVE",
+          "owner": ""
+        },
+        {
+          "address": "8031 HAWTHORNE AVE",
+          "owner": ""
+        },
+        {
+          "address": "900 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "900 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "919 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "927 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "983 WASHINGTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "1035 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1875 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1935 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "4625 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "601 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "846 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "880 71ST ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bougainvillea",
+      "addresses": [
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "1016 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "1430 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1804 BIARRITZ DR",
+          "owner": ""
+        },
+        {
+          "address": "1945 NORMANDY DR",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "29 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "3047 PRAIRIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "31 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "320 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4360 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "4635 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "4682 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "531 ESPANOLA WAY",
+          "owner": ""
+        },
+        {
+          "address": "550 W 51ST ST",
+          "owner": ""
+        },
+        {
+          "address": "725 81ST ST",
+          "owner": ""
+        },
+        {
+          "address": "7711 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "809 2ND ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Burger Pavilion",
+      "addresses": [
+        {
+          "address": "1516 WASHINGTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "1001 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1029 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1111a LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "1245 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1401 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1416 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1425 16TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1455 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1455 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1520 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1545 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1560 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1600 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1601 W 24TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1620 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1621 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1622 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1860 BAY DR",
+          "owner": ""
+        },
+        {
+          "address": "1875 PURDY AVE",
+          "owner": ""
+        },
+        {
+          "address": "1901h CONVENTION CTR DR",
+          "owner": ""
+        },
+        {
+          "address": "1985 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "2108 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "221 W SAN MARINO DR",
+          "owner": ""
+        },
+        {
+          "address": "225 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "2350 PRAIRIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "260 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "262 S COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "2837 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "29 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "3000 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "3445 GARDEN AVE",
+          "owner": ""
+        },
+        {
+          "address": "3736 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "3801a COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "4265 N MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "430 W 63RD ST",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4335 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4412 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "450 E DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4505 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "455 W DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4625 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "4630 PRAIRIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "4711 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4779 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "50 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "534 W 30TH ST",
+          "owner": ""
+        },
+        {
+          "address": "5423 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "601 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "635 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "6494 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "6565 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "657 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "704 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "7050 BONITA DR",
+          "owner": ""
+        },
+        {
+          "address": "7439 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "7671 FISHER ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "865 W 47TH ST",
+          "owner": ""
+        },
+        {
+          "address": "900 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "915 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "919 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "929 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "935 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "969 BAY DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "1327 WEST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1060 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1111a LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "1320 14TH TER",
+          "owner": ""
+        },
+        {
+          "address": "1501 NE 12TH PL",
+          "owner": ""
+        },
+        {
+          "address": "1542 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1545 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1620 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1800 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1925 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1935 CALAIS DR",
+          "owner": ""
+        },
+        {
+          "address": "1985 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "200 E SAN MARINO DR",
+          "owner": ""
+        },
+        {
+          "address": "2001 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "220 E DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "269 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "414 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "415 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "417 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "419 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4561 POST AVE",
+          "owner": ""
+        },
+        {
+          "address": "5145 LAKEVIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "5446 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5777 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "657 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "7135 RUE GRANVILLE",
+          "owner": ""
+        },
+        {
+          "address": "834 W 47TH ST",
+          "owner": ""
+        },
+        {
+          "address": "929 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Cinnaboom",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "337 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Circus",
+      "addresses": [
+        {
+          "address": "5900 N BAY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "344 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "6061 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "650 WEST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "1300 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1431 W 24TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4595 NAUTILUS DR",
+          "owner": ""
+        },
+        {
+          "address": "88 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "117 1ST SAN MARINO TER",
+          "owner": ""
+        },
+        {
+          "address": "1418 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1440 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1620 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1914 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "210 PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "2121 REGATTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "260 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "275 S HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "416 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "4200 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "555 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "5633 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "6001 LAGUNA PATH",
+          "owner": ""
+        },
+        {
+          "address": "6320 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "670 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "6966 BYRON AVE",
+          "owner": ""
+        },
+        {
+          "address": "720 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "7636 HARDING AVE",
+          "owner": ""
+        },
+        {
+          "address": "7920 BISCAYNEPOINT CIR",
+          "owner": ""
+        },
+        {
+          "address": "830 E DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "8321 HARDING AVE",
+          "owner": ""
+        },
+        {
+          "address": "865 W 47TH ST",
+          "owner": ""
+        },
+        {
+          "address": "880 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "927 JEFFERSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1945 NORMANDY DR",
+          "owner": ""
+        },
+        {
+          "address": "2323 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2509",
+          "owner": ""
+        },
+        {
+          "address": "2535 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "400 W 62ND ST",
+          "owner": ""
+        },
+        {
+          "address": "410 76TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4144 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4315 N JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "4425 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5215 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "55 E RIVO ALTO DR",
+          "owner": ""
+        },
+        {
+          "address": "550 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "625 S SHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "642 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "6856 ABBOTT AVE",
+          "owner": ""
+        },
+        {
+          "address": "6964 ABBOTT AVE",
+          "owner": ""
+        },
+        {
+          "address": "7919 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "7920 BYRON AVE",
+          "owner": ""
+        },
+        {
+          "address": "801 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "814 W DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "903 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "915 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "920 N VENETIAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Community Center",
+      "addresses": [
+        {
+          "address": "512 12TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coney Island Franks",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "1520 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "8401 BYRON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "824 W 47TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dairy King Ice Cream",
+      "addresses": [
+        {
+          "address": "6705 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "1 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "124 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "3012 FLAMINGO DR",
+          "owner": ""
+        },
+        {
+          "address": "4420 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "4447 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5150 LAGORCE DR",
+          "owner": ""
+        },
+        {
+          "address": "6225 LAGORCE DR",
+          "owner": ""
+        },
+        {
+          "address": "701 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "744 LAKEVIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "915 8TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Deep Fillings Empanadas",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "31 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "34 LAGORCE CIR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dreamspace VR",
+      "addresses": [
+        {
+          "address": "4210 NAUTILUS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dry Cleaner",
+      "addresses": [
+        {
+          "address": "1600 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "6145 PINETREE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dunder Office Supplies",
+      "addresses": [
+        {
+          "address": "2837 PINE TREE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "5350 N BAY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "1545 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1777 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "2436 FLAMINGO DR",
+          "owner": ""
+        },
+        {
+          "address": "320 S COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4601 POST AVE",
+          "owner": ""
+        },
+        {
+          "address": "6633 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "673 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "740 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop Edition",
+      "addresses": [
+        {
+          "address": "2110 LUCERNE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant Edition",
+      "addresses": [
+        {
+          "address": "1236 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique Edition",
+      "addresses": [
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Little Havana Grill Edition",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2344 N BAY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store Edition",
+      "addresses": [
+        {
+          "address": "1670 JAMES AVE",
+          "owner": ""
+        },
+        {
+          "address": "320 S COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "673 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Money Exchange",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon Edition",
+      "addresses": [
+        {
+          "address": "1236 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "4349 SHERIDAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy Edition",
+      "addresses": [
+        {
+          "address": "1001 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "529 15TH ST",
+          "owner": ""
+        },
+        {
+          "address": "673 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "1236 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1416 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "2436 FLAMINGO DR",
+          "owner": ""
+        },
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular: Liquor Store Edition",
+      "addresses": [
+        {
+          "address": "1000 71ST ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "54 LAGORCE CIR",
+          "owner": ""
+        },
+        {
+          "address": "5565 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "6700 INDIAN CREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "7000 RUE GRANVILLE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "1436 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "285 N SHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "824 W 47TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Farmers Market",
+      "addresses": [
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "512 12TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fast Food Joint",
+      "addresses": [
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1455 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1460 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1784 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "3445 GARDEN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4400 POST AVE",
+          "owner": ""
+        },
+        {
+          "address": "4625 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "811 S POINTE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "1111a LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "1455 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1930 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 FLAMINGO DR",
+          "owner": ""
+        },
+        {
+          "address": "324 E RIVO ALTO DR",
+          "owner": ""
+        },
+        {
+          "address": "333 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "410 W 45TH ST",
+          "owner": ""
+        },
+        {
+          "address": "5262 LAGORCE DR",
+          "owner": ""
+        },
+        {
+          "address": "535 73RD ST",
+          "owner": ""
+        },
+        {
+          "address": "932 7TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "406 W 25TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "900 WEST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Market",
+      "addresses": [
+        {
+          "address": "650 WEST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Forsythia",
+      "addresses": [
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fresh Pick Fruit Stand",
+      "addresses": [
+        {
+          "address": "1245 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1940 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gardenia",
+      "addresses": [
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Glazed & Confused Donuts",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1038 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "109 4TH RIVO ALTO TER",
+          "owner": ""
+        },
+        {
+          "address": "121 E 3RD CT",
+          "owner": ""
+        },
+        {
+          "address": "1339 FLAMINGO WAY",
+          "owner": ""
+        },
+        {
+          "address": "1552 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1820 JAMES AVE",
+          "owner": ""
+        },
+        {
+          "address": "200 E SAN MARINO DR",
+          "owner": ""
+        },
+        {
+          "address": "4779 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "5763 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "890 N VENETIAN DR",
+          "owner": ""
+        },
+        {
+          "address": "926 79TH TER",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Hallow Spirit Costumes",
+      "addresses": [
+        {
+          "address": "5181 LAGORCE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "1901h CONVENTION CTR DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "1750 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4505 ADAMS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "1050 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "4430 NAUTILUS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "5226 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "740 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "7671 FISHER ISLAND DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "4588 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "1619 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1620 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "2162 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "2534 FLAMINGO DR",
+          "owner": ""
+        },
+        {
+          "address": "4555 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "704 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "901 JEFFERSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1375 CLEVELAND RD",
+          "owner": ""
+        },
+        {
+          "address": "1506 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1668 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "312 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "5842 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "6470 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "824 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "839 COMMERCE ST",
+          "owner": ""
+        },
+        {
+          "address": "919 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "1111b LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "1157 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "117 1ST SAN MARINO TER",
+          "owner": ""
+        },
+        {
+          "address": "1335 CLEVELAND RD",
+          "owner": ""
+        },
+        {
+          "address": "1620 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "2444 FLAMINGO PL",
+          "owner": ""
+        },
+        {
+          "address": "2535 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "3100 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "340 23RD ST",
+          "owner": ""
+        },
+        {
+          "address": "3717 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "600 N SHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "7671 FISHER ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "824 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "1157 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "117 1ST SAN MARINO TER",
+          "owner": ""
+        },
+        {
+          "address": "127 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1420 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1524 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "1620 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "801 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "117 1ST SAN MARINO TER",
+          "owner": ""
+        },
+        {
+          "address": "1545 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1620 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "210 23RD ST",
+          "owner": ""
+        },
+        {
+          "address": "2162 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "2243 CALAIS DR",
+          "owner": ""
+        },
+        {
+          "address": "616 W 47TH ST",
+          "owner": ""
+        },
+        {
+          "address": "824 W 47TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "1665 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1860 BAY DR",
+          "owner": ""
+        },
+        {
+          "address": "3100 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "927 2ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "1157 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1532 DREXEL AVE",
+          "owner": ""
+        },
+        {
+          "address": "1545 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1620 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1946 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "3100 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "6470 ALLISON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Electronic store",
+      "addresses": [
+        {
+          "address": "555 JEFFERSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "1455 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "600 OCEAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "666 71ST ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "1025 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1040 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1125 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1221 STILLWATER DR",
+          "owner": ""
+        },
+        {
+          "address": "1455 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1567 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "3200 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3529 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4354 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4829 CHEROKEE AVE",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "644 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "7025 RUE GRANVILLE",
+          "owner": ""
+        },
+        {
+          "address": "725 81ST ST",
+          "owner": ""
+        },
+        {
+          "address": "825 ARTHURGODFREY RD",
+          "owner": ""
+        },
+        {
+          "address": "860 W 43RD CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "1025 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1032 W 47TH CT",
+          "owner": ""
+        },
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1125 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "114 3RD SAN MARINO TER",
+          "owner": ""
+        },
+        {
+          "address": "1145 BAY DR",
+          "owner": ""
+        },
+        {
+          "address": "1221 STILLWATER DR",
+          "owner": ""
+        },
+        {
+          "address": "1318 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1329 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1356 BIARRITZ DR",
+          "owner": ""
+        },
+        {
+          "address": "1500 BAY DR",
+          "owner": ""
+        },
+        {
+          "address": "1510 CLEVELAND RD",
+          "owner": ""
+        },
+        {
+          "address": "1520 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1575 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "1630 BAY DR",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1670 BAY DR",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1720 W 28TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1733 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1785 CLEVELAND RD",
+          "owner": ""
+        },
+        {
+          "address": "2014 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "2204b N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "2344 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "2401 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "247 E RIVO ALTO DR",
+          "owner": ""
+        },
+        {
+          "address": "2535 REGATTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "255 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "2601 FLAMINGO DR",
+          "owner": ""
+        },
+        {
+          "address": "2601 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "262 S COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "2815 REGATTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "29 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "29 N SHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "316 S COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "34 LAGORCE CIR",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3746 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "40 28TH ST",
+          "owner": ""
+        },
+        {
+          "address": "400 W RIVO ALTO DR",
+          "owner": ""
+        },
+        {
+          "address": "4315 N JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "434 W 43RD ST",
+          "owner": ""
+        },
+        {
+          "address": "4412 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "515 W 30TH ST",
+          "owner": ""
+        },
+        {
+          "address": "610 W DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "6200 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "626 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "6605 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "670 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "6925 TROUVILLE ESPLANADE",
+          "owner": ""
+        },
+        {
+          "address": "7025 RUE GRANVILLE",
+          "owner": ""
+        },
+        {
+          "address": "727 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "732 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "8109 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "8216 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "830 9TH ST",
+          "owner": ""
+        },
+        {
+          "address": "835 80TH ST",
+          "owner": ""
+        },
+        {
+          "address": "880 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "901 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "911 STILLWATER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lemon Tree",
+      "addresses": [
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1210 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "1400 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1434 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1520 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1567 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "1601 W 24TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2301 LAKE AVE",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "255 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "2829 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "424 E DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "616 W 51ST ST",
+          "owner": ""
+        },
+        {
+          "address": "626 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "7820 HARDING AVE",
+          "owner": ""
+        },
+        {
+          "address": "880 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "410 W 41ST ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lilac",
+      "addresses": [
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1520 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "734 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Live Theater",
+      "addresses": [
+        {
+          "address": "1750 MICHIGAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Local Brewery",
+      "addresses": [
+        {
+          "address": "6895 BYRON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "1666 WEST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Luxury Fashion Boutique",
+      "addresses": [
+        {
+          "address": "1600 WASHINGTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Madame Moon’s Fortune Telling",
+      "addresses": [
+        {
+          "address": "2505 SUNSET DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1125 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1425 16TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1511 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1520 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1526 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1601 W 24TH ST",
+          "owner": ""
+        },
+        {
+          "address": "255 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "2829 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "3047 PRAIRIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "406 W 25TH ST",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4304b ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4682 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "536 W 49TH ST",
+          "owner": ""
+        },
+        {
+          "address": "549 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "6061 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "6200 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "644 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "6605 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "6650 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "725 81ST ST",
+          "owner": ""
+        },
+        {
+          "address": "775 84TH ST",
+          "owner": ""
+        },
+        {
+          "address": "8200 BYRON AVE",
+          "owner": ""
+        },
+        {
+          "address": "8320 HAWTHORNE AVE",
+          "owner": ""
+        },
+        {
+          "address": "839 COMMERCE ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "1242 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1245 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pier Pressure Fish Market Edition",
+      "addresses": [
+        {
+          "address": "801 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "1130 VENETIAN WAY",
+          "owner": ""
+        },
+        {
+          "address": "1432 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "2064 PRAIRIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "6880 ABBOTT AVE",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Shoe Store Edition",
+      "addresses": [
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Uppany & Co. Edition",
+      "addresses": [
+        {
+          "address": "1236 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "1416 MICHIGAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "632 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "801 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "830 9TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "1111a LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "1416 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1800 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "320 S COCONUT LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition",
+      "addresses": [
+        {
+          "address": "1509 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1515 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1600 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1800 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1985 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "2001 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "235 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "320 S COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "324 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "4 W STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "529 15TH ST",
+          "owner": ""
+        },
+        {
+          "address": "673 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "8545 HARDING AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique Edition",
+      "addresses": [
+        {
+          "address": "100 W SAN MARINO DR",
+          "owner": ""
+        },
+        {
+          "address": "1600 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "2444 FLAMINGO PL",
+          "owner": ""
+        },
+        {
+          "address": "320 S COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "643 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "673 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "830 9TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "6880 ABBOTT AVE",
+          "owner": ""
+        },
+        {
+          "address": "801 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pawn Shop Edition",
+      "addresses": [
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "6880 ABBOTT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition",
+      "addresses": [
+        {
+          "address": "1000 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1405 STILLWATER DR",
+          "owner": ""
+        },
+        {
+          "address": "1573 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1616 W 22ND ST",
+          "owner": ""
+        },
+        {
+          "address": "305 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "4 W STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "6380 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "673 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "740 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "8545 HARDING AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular: The Salty Anchor Marine Supply",
+      "addresses": [
+        {
+          "address": "6880 ABBOTT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "1032 W 47TH CT",
+          "owner": ""
+        },
+        {
+          "address": "1201 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "125 VENETIAN WAY RIVO ALTO IS",
+          "owner": ""
+        },
+        {
+          "address": "126 8TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1340 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "1455 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1601 W 24TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "2030 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "2204b N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "29 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "31 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "320 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "330 N SHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "428 W 43RD ST",
+          "owner": ""
+        },
+        {
+          "address": "429 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4514 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "4540 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "5090 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5300 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5720 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "636 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "695 S SHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "710 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "8010 TATUM WATERWAY DR",
+          "owner": ""
+        },
+        {
+          "address": "983 WASHINGTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Marigold",
+      "addresses": [
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "117 1ST SAN MARINO TER",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Martial Arts Dojo",
+      "addresses": [
+        {
+          "address": "5577 LAGORCE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "1035 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "109 4TH RIVO ALTO TER",
+          "owner": ""
+        },
+        {
+          "address": "1506 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1523 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1620 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "222 39TH ST",
+          "owner": ""
+        },
+        {
+          "address": "846 JEFFERSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mile’s Beach Bikes",
+      "addresses": [
+        {
+          "address": "1500 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "5900 N BAY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mile’s Popcorn",
+      "addresses": [
+        {
+          "address": "1245 MERIDIAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "824 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "2233 CALAIS DR",
+          "owner": ""
+        },
+        {
+          "address": "3122 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "3735 INDIAN CREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "6565 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Monstera",
+      "addresses": [
+        {
+          "address": "1000a VENETIAN WAY",
+          "owner": ""
+        },
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "5565 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Motel",
+      "addresses": [
+        {
+          "address": "5350 N BAY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "1000 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "1001 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1045 DADE BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1801 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "846 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "871 N VENETIAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "1600 WASHINGTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1940 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1946 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "412 W DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "6705 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Market",
+      "addresses": [
+        {
+          "address": "5120 LAKEVIEW DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "1545 EUCLID AVE",
+          "owner": ""
+        },
+        {
+          "address": "233 11TH ST",
+          "owner": ""
+        },
+        {
+          "address": "5261 LAGORCE DR",
+          "owner": ""
+        },
+        {
+          "address": "5290 PINETREE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4505 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4625 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "642 6TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "400 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "4345 N MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "5130 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "6261 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "900 OCEAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nomi Sushi Bar",
+      "addresses": [
+        {
+          "address": "1535 W 27TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "1436 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1736 BIARRITZ DR",
+          "owner": ""
+        },
+        {
+          "address": "2424 N BAY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "1025 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1031 N VENETIAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1035 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1040 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1124 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1390 S VENETIAN WAY",
+          "owner": ""
+        },
+        {
+          "address": "1415 N VIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "1416 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1417 N VENETIAN WAY",
+          "owner": ""
+        },
+        {
+          "address": "1420 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1421 N VENETIAN WAY",
+          "owner": ""
+        },
+        {
+          "address": "1455 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1455 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1458 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1500 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1520 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1525 N VIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "1610 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1631 W 28TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1800 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1844 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "1860 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "1870 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "1888 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "2024 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "2100 BIARRITZ DR",
+          "owner": ""
+        },
+        {
+          "address": "2121 REGATTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "216 PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "22 W STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "2229 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "255 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "262 S COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "2700 BAY AVE",
+          "owner": ""
+        },
+        {
+          "address": "2897 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "29 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "29 N SHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3090 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "320 S COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "320 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3415 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3445 GARDEN AVE",
+          "owner": ""
+        },
+        {
+          "address": "3716 GARDEN AVE",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "424 E DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "434 W 43RD ST",
+          "owner": ""
+        },
+        {
+          "address": "435 W 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "4500 N MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4505 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4635 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "4682 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5 W STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "5090 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5262 LAGORCE DR",
+          "owner": ""
+        },
+        {
+          "address": "5300 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5420 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "5465 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "55 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "5565 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "5625 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "58 LAGORCE CIR",
+          "owner": ""
+        },
+        {
+          "address": "6061 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "620 W DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "626 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "660 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "6985 ABBOTT AVE",
+          "owner": ""
+        },
+        {
+          "address": "7 CENTURY LN",
+          "owner": ""
+        },
+        {
+          "address": "7050 BONITA DR",
+          "owner": ""
+        },
+        {
+          "address": "714 1ST ST",
+          "owner": ""
+        },
+        {
+          "address": "734 1ST ST",
+          "owner": ""
+        },
+        {
+          "address": "734 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "741 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "7925 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "805 4TH ST",
+          "owner": ""
+        },
+        {
+          "address": "8227 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "830 E DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "839 COMMERCE ST",
+          "owner": ""
+        },
+        {
+          "address": "861 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "926 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "930 10TH ST",
+          "owner": ""
+        },
+        {
+          "address": "975 W 41ST ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Olive Tree",
+      "addresses": [
+        {
+          "address": "1025 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1221 STILLWATER DR",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2401 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "6061 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "7925 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "911 STILLWATER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Optometrist",
+      "addresses": [
+        {
+          "address": "601 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Calla Lily",
+      "addresses": [
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "255 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "3232 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "718 84TH ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Daisy",
+      "addresses": [
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "12 FARREY LN",
+          "owner": ""
+        },
+        {
+          "address": "1416 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1455 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1701 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "2914 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "3020 PRAIRIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "400 W RIVO ALTO DR",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4304a ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4829 CHEROKEE AVE",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "5800 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "6061 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "809 2ND ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "919 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "926 LENOX AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "1390 BIARRITZ DR",
+          "owner": ""
+        },
+        {
+          "address": "601 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "801 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Petunia",
+      "addresses": [
+        {
+          "address": "1025 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1040 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "5440 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "1498 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1601 W 24TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2837 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "29 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "2914 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3529 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4220 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "424 E DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4625 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "4838 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "5524 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "6938 RUE VENDOME",
+          "owner": ""
+        },
+        {
+          "address": "809 2ND ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "1025 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1125 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1401 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1701 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "2229 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "241 28TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2505 SUNSET DR",
+          "owner": ""
+        },
+        {
+          "address": "424 E DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "428 W 43RD ST",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "644 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "710 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "717 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "1761 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "710 JEFFERSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "601 ESPANOLA WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Planetarium",
+      "addresses": [
+        {
+          "address": "100 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Police Detention center",
+      "addresses": [
+        {
+          "address": "1545 EUCLID AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "1125 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1691b MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "943 N VENETIAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "1200 NORMANDY DR",
+          "owner": ""
+        },
+        {
+          "address": "2216 PARK AVE",
+          "owner": ""
+        },
+        {
+          "address": "2505 SUNSET DR",
+          "owner": ""
+        },
+        {
+          "address": "5665 LAGORCE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "1221 STILLWATER DR",
+          "owner": ""
+        },
+        {
+          "address": "2001 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "2401 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "7633 HARDING AVE",
+          "owner": ""
+        },
+        {
+          "address": "7921 ABBOTT AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Private Swim Club",
+      "addresses": [
+        {
+          "address": "4304a ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "1034 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1395 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "1400 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1569 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1616 DREXEL AVE",
+          "owner": ""
+        },
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2001 MERIDIAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pure Pose Yoga",
+      "addresses": [
+        {
+          "address": "1901 MARSEILLE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple Tulip",
+      "addresses": [
+        {
+          "address": "10 W STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "11 W STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "1125 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "22 W STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "404 W DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4635 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple-White Calla Lily",
+      "addresses": [
+        {
+          "address": "1025 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3232 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "6061 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "644 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "714 1ST ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "QuickCash ATM",
+      "addresses": [
+        {
+          "address": "1631 W 28TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2301 LAKE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Quickserver Surf Co",
+      "addresses": [
+        {
+          "address": "2121 REGATTA AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Hot Poker",
+      "addresses": [
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "1025 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1455 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1711 DAYTONIA RD",
+          "owner": ""
+        },
+        {
+          "address": "2024 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "22 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "2401 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "3232 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "334 20TH ST",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4420 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "4540 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "5262 LAGORCE DR",
+          "owner": ""
+        },
+        {
+          "address": "5401 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "660 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "734 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "7601a BYRON AVE",
+          "owner": ""
+        },
+        {
+          "address": "861 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Tulip",
+      "addresses": [
+        {
+          "address": "1040 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1455 WEST AVE",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "42 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "4304a ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4635 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "6061 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Regal Roots Salon",
+      "addresses": [
+        {
+          "address": "1925 MARSEILLE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Regional Hospital",
+      "addresses": [
+        {
+          "address": "4304b ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Royal Nutcracker Shop",
+      "addresses": [
+        {
+          "address": "1516 WASHINGTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Salem Shawarma Kiosk",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "4625 N BAY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "157 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "205 S HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "6470 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "901 JEFFERSON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "1245 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1940 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1946 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "7920 HARDING AVE",
+          "owner": ""
+        },
+        {
+          "address": "8216 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "1060 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1601 W 24TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2 W STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "5828 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "1 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "1220 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "126 8TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1400 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1446 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1545 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1600 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1731 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1741 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1757 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1901 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2001 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "2399 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "2831 PRAIRIE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3144 SHERIDAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4401 SHERIDAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4585 NAUTILUS DR",
+          "owner": ""
+        },
+        {
+          "address": "530 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "5401 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "801 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "1600 WASHINGTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 2x2",
+      "addresses": [
+        {
+          "address": "1025 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "4505 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "6605 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "715 5TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 4x4",
+      "addresses": [
+        {
+          "address": "1221 STILLWATER DR",
+          "owner": ""
+        },
+        {
+          "address": "2401 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "4505 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "6605 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sports Courts",
+      "addresses": [
+        {
+          "address": "900 WEST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Steakhouse",
+      "addresses": [
+        {
+          "address": "1455 OCEAN DR",
+          "owner": ""
+        },
+        {
+          "address": "4475 NAUTILUS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sunflower",
+      "addresses": [
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "801 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sunglass Shack",
+      "addresses": [
+        {
+          "address": "1500 OCEAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "1111b LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "1920 SUNSET RD",
+          "owner": ""
+        },
+        {
+          "address": "2707",
+          "owner": ""
+        },
+        {
+          "address": "4000 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "555 WASHINGTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "4779 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "800 WEST AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Swiggly Soda Shop",
+      "addresses": [
+        {
+          "address": "734 MICHIGAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Taco Stand",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tandoor House",
+      "addresses": [
+        {
+          "address": "4526 SHERIDAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "1436 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "4779 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "802 S POINTE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Oven Bakery",
+      "addresses": [
+        {
+          "address": "1888 BAY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Burger Stop",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Corner",
+      "addresses": [
+        {
+          "address": "18 LAGORCE CIR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Escape",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Crust Pizza",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Empanada Kiosk",
+      "addresses": [
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Golden Vault Bank",
+      "addresses": [
+        {
+          "address": "4045 SHERIDAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1940 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1946 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "245 9TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "1245 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1685 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1940 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1946 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "910 LENOX AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Tipsy Tiki Bar",
+      "addresses": [
+        {
+          "address": "2535 REGATTA AVE",
+          "owner": ""
+        },
+        {
+          "address": "3040 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "839 COMMERCE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Totally Official Cup Flag Stand",
+      "addresses": [
+        {
+          "address": "1245 MERIDIAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Upland Needle",
+      "addresses": [
+        {
+          "address": "408 LINCOLN RD",
+          "owner": ""
+        },
+        {
+          "address": "910 BAY DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "616 W 51ST ST",
+          "owner": ""
+        },
+        {
+          "address": "801 LINCOLN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "1940 MARSEILLE DR",
+          "owner": ""
+        },
+        {
+          "address": "1946 MARSEILLE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Toy store",
+      "addresses": [
+        {
+          "address": "1358 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1568 MERIDIAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1600 WASHINGTON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1935 MARSEILLE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "UPX Mint",
+      "addresses": [
+        {
+          "address": "1420 W 23RD ST",
+          "owner": ""
+        },
+        {
+          "address": "400 W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Upland Axes",
+      "addresses": [
+        {
+          "address": "109 8TH DILIDO TER",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Uppie Research Center",
+      "addresses": [
+        {
+          "address": "6767 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "4717 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Violets",
+      "addresses": [
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1416 MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3232 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "7925 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "1210 LENOX AVE",
+          "owner": ""
+        },
+        {
+          "address": "1400 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1601 W 24TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "345 W 46TH ST",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "1120 N VENETIAN DR",
+          "owner": ""
+        },
+        {
+          "address": "1125 71ST ST",
+          "owner": ""
+        },
+        {
+          "address": "1498 JEFFERSON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1511 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1601 W 24TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2204b N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "2829 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4354 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4420 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "5625 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "720 W DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "7925 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "8045 NOREMAC AVE",
+          "owner": ""
+        },
+        {
+          "address": "8109 CRESPI BLVD",
+          "owner": ""
+        },
+        {
+          "address": "860 W 43RD CT",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "920 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Welcome Point Travel Center",
+      "addresses": [
+        {
+          "address": "2301 LAKE AVE",
+          "owner": ""
+        },
+        {
+          "address": "3040 N BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Rose",
+      "addresses": [
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2505 SUNSET DR",
+          "owner": ""
+        },
+        {
+          "address": "3232 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "404 W DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4304a ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "6605 ALLISON RD",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "930 10TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Tulip",
+      "addresses": [
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "235 N COCONUT LN",
+          "owner": ""
+        },
+        {
+          "address": "255 N HIBISCUS DR",
+          "owner": ""
+        },
+        {
+          "address": "3529 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "404 W DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4635 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "901a W 42ND ST",
+          "owner": ""
+        },
+        {
+          "address": "929 MICHIGAN AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Calla Lily",
+      "addresses": [
+        {
+          "address": "1050 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1100 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3232 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "5181 PINETREE DR",
+          "owner": ""
+        },
+        {
+          "address": "6061 COLLINS AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "1032 W 47TH CT",
+          "owner": ""
+        },
+        {
+          "address": "1615 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1635 W 27TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1674 BAY RD",
+          "owner": ""
+        },
+        {
+          "address": "1720 W 28TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1756 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "1775 CALAIS DR",
+          "owner": ""
+        },
+        {
+          "address": "2505 SUNSET DR",
+          "owner": ""
+        },
+        {
+          "address": "29 E STAR ISLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "3232 CHASE AVE",
+          "owner": ""
+        },
+        {
+          "address": "424 E DILIDO DR",
+          "owner": ""
+        },
+        {
+          "address": "4304a ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4308 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4354 N MICHIGAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "4396 PINE TREE DR",
+          "owner": ""
+        },
+        {
+          "address": "4441 ALTON RD",
+          "owner": ""
+        },
+        {
+          "address": "4578 ROYAL PALM AVE",
+          "owner": ""
+        },
+        {
+          "address": "6061 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "7050 BONITA DR",
+          "owner": ""
+        },
+        {
+          "address": "801 COLLINS AVE",
+          "owner": ""
+        },
+        {
+          "address": "983 WASHINGTON AVE",
+          "owner": ""
+        }
+      ]
+    }
+  ]
+}

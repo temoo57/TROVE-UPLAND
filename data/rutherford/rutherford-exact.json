@@ -1,0 +1,356 @@
+{
+  "id": "rutherford",
+  "name": "Rutherford",
+  "buildings": [
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "131 FERONIA WAY",
+          "owner": "dawgfanusa"
+        },
+        {
+          "address": "195 W NEWELL AVE",
+          "owner": "chefscooter"
+        },
+        {
+          "address": "201 IRVING PL",
+          "owner": "brrian"
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "6 HERRICK ST",
+          "owner": "brrian"
+        },
+        {
+          "address": "63 E PIERREPONT AVE",
+          "owner": "blaqueak"
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "322 HOBOKEN RD",
+          "owner": "brrian"
+        },
+        {
+          "address": "88 PROSPECT TER",
+          "owner": "brrian"
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "1 MEADOWLANDS PLZ",
+          "owner": "lakhe"
+        },
+        {
+          "address": "200 HOBOKEN RD",
+          "owner": "cryptopapo"
+        },
+        {
+          "address": "244 SANTIAGO AVE",
+          "owner": "cryptopapo"
+        },
+        {
+          "address": "63 FERONIA WAY",
+          "owner": "salvo11"
+        }
+      ]
+    },
+    {
+      "name": "Brewery",
+      "addresses": [
+        {
+          "address": "149 ATKINS TER",
+          "owner": "gubio"
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "109 FERONIA WAY",
+          "owner": "dawgfanusa"
+        },
+        {
+          "address": "56 DONALDSON AVE",
+          "owner": "brrian"
+        },
+        {
+          "address": "9 ELYCROFT PKWY",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "1 MEADOWLANDS PLZ",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "1 MEADOWLANDS PLZ",
+          "owner": "lakhe"
+        },
+        {
+          "address": "131 FERONIA WAY",
+          "owner": "dawgfanusa"
+        },
+        {
+          "address": "146 VREELAND AVE",
+          "owner": "trendyprop"
+        },
+        {
+          "address": "228 CARLTON AVE",
+          "owner": "dizzydee3n3"
+        },
+        {
+          "address": "44 ELYCROFT PKWY",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "768 MORTON ST",
+          "owner": "joe528"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "37 VREELAND AVE",
+          "owner": "bennist"
+        },
+        {
+          "address": "85 CLINTON PL",
+          "owner": "gubio"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store",
+      "addresses": [
+        {
+          "address": "231 WOODWARD AVE",
+          "owner": "blanchskee"
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "138 W PASSAIC AVE",
+          "owner": "m00nunit"
+        },
+        {
+          "address": "21 E UNION AVE",
+          "owner": "b10kcaptain"
+        }
+      ]
+    },
+    {
+      "name": "Game Exchange",
+      "addresses": [
+        {
+          "address": "74 WOODWARD AVE",
+          "owner": "juanwanman1"
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1 MEADOWLANDS PLZ",
+          "owner": "lakhe"
+        },
+        {
+          "address": "113 FERONIA WAY",
+          "owner": "dawgfanusa"
+        },
+        {
+          "address": "30 JOHN ST",
+          "owner": "brrian"
+        },
+        {
+          "address": "456 PATERSON AVE",
+          "owner": "brrian"
+        }
+      ]
+    },
+    {
+      "name": "High School",
+      "addresses": [
+        {
+          "address": "401 CENTRAL AVE",
+          "owner": "mistermojave"
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "401 CENTRAL AVE",
+          "owner": "mistermojave"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "49 FERONIA WAY",
+          "owner": "scientist"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "39 ELYCROFT PKWY",
+          "owner": "jones03"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "277 MONTROSS AVE",
+          "owner": "brrian"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "1 MEADOWLANDS PLZ",
+          "owner": "lakhe"
+        }
+      ]
+    },
+    {
+      "name": "Martial Arts Dojo",
+      "addresses": [
+        {
+          "address": "325 MONTROSS AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "445 STUYVESANT AVE",
+          "owner": "johnwolt"
+        }
+      ]
+    },
+    {
+      "name": "Nathan''s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "279 FERONIA WAY",
+          "owner": "jdesu"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "125 HUMBOLDT ST",
+          "owner": "mmanjally"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "59 ELYCROFT PKWY",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "37 VREELAND AVE",
+          "owner": "bennist"
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "1 MEADOWLANDS PLZ",
+          "owner": "lakhe"
+        },
+        {
+          "address": "825 MORTON ST",
+          "owner": "brrian"
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "135 HOME AVE",
+          "owner": "grud09"
+        }
+      ]
+    },
+    {
+      "name": "SynthTag Laser Tag",
+      "addresses": [
+        {
+          "address": "77 WOODWARD AVE",
+          "owner": "juanwanman1"
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "19 CHESTNUT ST",
+          "owner": "dbarcci"
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "165 FAIRVIEW AVE",
+          "owner": "salvo11"
+        }
+      ]
+    }
+  ]
+}

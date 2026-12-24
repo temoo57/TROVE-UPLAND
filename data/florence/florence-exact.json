@@ -1,0 +1,6841 @@
+{
+  "id": "florence",
+  "name": "Florence",
+  "buildings": [
+    {
+      "name": "Antique Store",
+      "addresses": [
+        {
+          "address": "VIA AMILCARE PONCHIELLI, 54",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PESCIONI, 1A",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI PAISIELLO, 15R",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "BORGO DEGLI ALBIZI, 72R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PECORI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RONDINELLI, 16R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL LEONE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 50A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RUSTICI, 16",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 14A",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DELLORO, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA BENEDETTO MARCELLO, 57",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANTON FRANCESCO DONI, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MARIA, 54",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 71N",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S FRANCESCO DI PAOLA, 1",
+          "owner": ""
+        },
+        {
+          "address": "PONTE VECCHIO, 49R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 5B",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 26N",
+          "owner": ""
+        },
+        {
+          "address": "PZA DELLA SIGNORIA, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA LORENZO BARTOLINI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DEL FERRO, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE SEGGIOLE, 12R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI MEZZO, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 125",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SAN LORENZO, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA RICASOLI, 60",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA NAZIONALE, 93",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA SAN MARCO, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIERLUIGI DA PALESTRINA, 7C",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 86",
+          "owner": ""
+        },
+        {
+          "address": "VIA BENEDETTO MARCELLO, 9",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DELLE CASCINE, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 46",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO TOSELLI, 144",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI BOCCHERINI, 38",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUIDO MONACO, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 118R",
+          "owner": ""
+        },
+        {
+          "address": "VIA ALESSANDRO SCARLATTI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA SER VENTURA MONACHI, 31R",
+          "owner": ""
+        },
+        {
+          "address": "BORGO TEGOLAIO, 39",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 24",
+          "owner": ""
+        },
+        {
+          "address": "LARGO PIETRO ANNIGONI, 9B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PANDOLFINI, 30R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PESCIONI, 1C",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE BELLE DONNE, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SPADA, 48",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEGLI ANTINORI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI MELEGNANO, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI MELEGNANO, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 88",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUSTAVO MODENA, 20",
+          "owner": ""
+        },
+        {
+          "address": "VIA FRANCESCO LANDINI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA GASPARE LUIGI SPONTINI, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI PAISIELLO, 112B",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO TOSELLI, 131",
+          "owner": ""
+        },
+        {
+          "address": "VIA FRANCESCO VERACINI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA FRANCESCO VERACINI, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA MARAGLIANO, 71",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "VIA FELICE FONTANA, 9",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Art Museum",
+      "addresses": [
+        {
+          "address": "VIA DI S LEONARDO, 76",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DEGLI UFFIZI, 5",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Avocado Tree",
+      "addresses": [
+        {
+          "address": "VIA DEI SASSETTI, 23",
+          "owner": ""
+        },
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL GIARDINO SERRISTORI, 11R",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "VIA DEL PORCELLANA, 55",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL LEONE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S LEONARDO, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MACCHERONI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 7",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 40",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "VIA SANTA CATERINA DALESSANDRIA, 32",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Begonia Rex",
+      "addresses": [
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 2A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Birch Tree",
+      "addresses": [
+        {
+          "address": "COSTA S GIORGIO, 29",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bird Of Paradise",
+      "addresses": [
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "addresses": [
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI PAISIELLO, 15R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI STROZZI, 4",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE TERME, 35R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIAMBATTISTA LULLI, 30",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "VIA PALAZZUOLO, 135",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLASSE, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA FRANCESCO VERACINI, 55A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "VIA DEL LEONE, 18",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bougainvillea",
+      "addresses": [
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RUSTICI, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA CATERINA DALESSANDRIA, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANDREA DEL VERROCCHIO, 8R",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIESOLANA, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE COVERELLI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA FELICE FONTANA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA UGO FOSCOLO, 73",
+          "owner": ""
+        },
+        {
+          "address": "VIA PARIONCINO, 3",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA PERGOLA, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 3N",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 59",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ALFANI, 107",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 50",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 10",
+          "owner": ""
+        },
+        {
+          "address": "CORSO DEI TINTORI, 39",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI NERI, 68",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAMBERTESCA, 24",
+          "owner": ""
+        },
+        {
+          "address": "BORGO S FREDIANO, 103",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ALFANI, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 59",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA COLONNA, 38B",
+          "owner": ""
+        },
+        {
+          "address": "VIA VITTORIO GUI, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIALE MACHIAVELLI, 17",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMANA, 36R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 172",
+          "owner": ""
+        },
+        {
+          "address": "VIA BENEDETTO MARCELLO, 24",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 43",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRATELLI ROSSELLI, 61",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAFFIA, 58",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA TORQUATO TASSO, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE TORNABUONI, 48C",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA PIATTELLINA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI VAGELLAI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAFFIA, 12",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SANTA CROCE, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIALE DELLA GIOVINE ITALIA, 17",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 137",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PURGATORIO, 16R",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUNGO LE MURA DI SANTA ROSA, 3R",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRAPIANA, 9",
+          "owner": ""
+        },
+        {
+          "address": "BORGO OGNISSANTI, 3B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CERCHI, 37",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI FOSSI, 42R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 37",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLALLORO, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLALLORO, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL MELARANCIO, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CARRA, 6B",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 90",
+          "owner": ""
+        },
+        {
+          "address": "VIA MARAGLIANO, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLASSE, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLASSE, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO TOSELLI, 126A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Build-A-Bowl Workshop",
+      "addresses": [
+        {
+          "address": "VIA GIUSEPPE TARTINI, 9",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "VIA PALAZZUOLO, 135",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S PAOLINO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PESCIONI, 1A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PECORI, 6",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO DEGLI ACCIAIUOLI, 24",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DELLORO, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PANDOLFINI, 16",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 68",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRAPIANA, 66",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 199",
+          "owner": ""
+        },
+        {
+          "address": "VLE SPARTACO LAVAGNINI, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 7",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "VIA GHIBELLINA, 75R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA COLONNA, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 80",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI PAISIELLO, 11",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "PIAZZA DEL DUOMO, 20",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MEDICI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI STROZZI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI BRUNELLESCHI, 17B",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA CATERINA DALESSANDRIA, 35",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 7",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "PZA MASSIMO DAZEGLIO, 47",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIESOLANA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PANDOLFINI, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PECORI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RONDINELLI, 16R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE TORNABUONI, 101",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA ARRIGO BOITO, 23",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "VIA DELLA COLONNA, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA FORNACE, 10",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Deep Fillings Empanadas",
+      "addresses": [
+        {
+          "address": "VLE SPARTACO LAVAGNINI, 7",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Delicatessen shop",
+      "addresses": [
+        {
+          "address": "VIA DEI BRUNELLESCHI, 9R",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "El Plate-o Grande",
+      "addresses": [
+        {
+          "address": "VIALE FRANCESCO PETRARCA, 106",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "VIA TRIPOLI, 11",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Antiquaire Edition",
+      "addresses": [
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 62",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI STROZZI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI GONDI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI GEORGOFILI, 1R",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 72R",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRAPIANA, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANDREA DEL VERROCCHIO, 8R",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI ALAMANNI, 33",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMANA, 67",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Big Ben’s Gift Shoppe Edition",
+      "addresses": [
+        {
+          "address": "VIA DE TORNABUONI, 18",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Butcher Edition",
+      "addresses": [
+        {
+          "address": "BORGO DEGLI ALBIZI, 72R",
+          "owner": ""
+        },
+        {
+          "address": "VIA OTTAVIO RINUCCINI, 24A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Galerie d’Art Edition",
+      "addresses": [
+        {
+          "address": "BORGO DEGLI ALBIZI, 72R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI STROZZI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MONACA, 17N",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Ice cream Shop",
+      "addresses": [
+        {
+          "address": "VIA PIETRAPIANA, 21",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 72R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL GIARDINO SERRISTORI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA BONIFACIO LUPI, 2N",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Mantequeria Edition",
+      "addresses": [
+        {
+          "address": "BORGO DEGLI ALBIZI, 72R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI STROZZI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA FELICE FONTANA, 18",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Restaurant Edition",
+      "addresses": [
+        {
+          "address": "VIA PELLICCERIA, 26",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 72R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERVI, 49",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Sports Bar",
+      "addresses": [
+        {
+          "address": "BORGO DEGLI ALBIZI, 72R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOSUE CARDUCCI, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 68",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA PERGOLESI, 1",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "VIALE FRANCESCO PETRARCA, 40",
+          "owner": ""
+        },
+        {
+          "address": "VIA FILIPPO PACINI, 31",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "VIA GHIBELLINA, 30",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL MERCATO NUOVO, 5R",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Florence Retro Googie Farmers Market",
+      "addresses": [
+        {
+          "address": "VIA IL PRATO, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRATELLI ROSSELLI, 61",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CARRA, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLE MOSSE, 62",
+          "owner": ""
+        },
+        {
+          "address": "VIA OTTAVIO RINUCCINI, 15",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SASSETTI, 23",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CONDOTTA, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELL ORIUOLO, 19",
+          "owner": ""
+        },
+        {
+          "address": "V DEI BASTIONI, 48",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Forsythia",
+      "addresses": [
+        {
+          "address": "VIA GIAMBATTISTA LULLI, 30",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gardenia",
+      "addresses": [
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 69",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "High School",
+      "addresses": [
+        {
+          "address": "V GIUSEPPE GIUSTI, 29",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "PZA DI SANTA MARIA NOVELLA, 11B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI TOSINGHI, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA CATERINA DALESSANDRIA, 32",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "V GIUSEPPE GIUSTI, 29",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI SALVATORE CHERUBINI, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA OTTAVIO RINUCCINI, 24A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "VIA DEI PANDOLFINI, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI SALVATORE CHERUBINI, 10",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "VIA LUIGI SALVATORE CHERUBINI, 10",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "VIA DELLA COLONNA, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PANDOLFINI, 29",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DE CERCHI, 1",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "VIA DEI PANDOLFINI, 29",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "VIA PIERLUIGI DA PALESTRINA, 22",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "VIA CAVOUR, 86",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA CATERINA DALESSANDRIA, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA NAZIONALE, 93",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 59",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 69",
+          "owner": ""
+        },
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMANA, 36R",
+          "owner": ""
+        },
+        {
+          "address": "VIALE MACHIAVELLI, 17",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 3N",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA PERGOLA, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI CARLO FARINI, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIA BENEDETTO MARCELLO, 24",
+          "owner": ""
+        },
+        {
+          "address": "VIA BENEDETTO MARCELLO, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 40",
+          "owner": ""
+        },
+        {
+          "address": "VIA FELICE FONTANA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANTON FRANCESCO DONI, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO TOSELLI, 144",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 33",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL MORO, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLINFERNO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRAPIANA, 48R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 1A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE PUCCI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CANNETO, 4A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MALCONTENTI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRATELLI ROSSELLI, 43",
+          "owner": ""
+        },
+        {
+          "address": "VIA MADONNA DELLA PACE, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRANCESCO PETRARCA, 62",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLORTO, 39R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 121",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA MATTONAIA, 24A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL GIGLIO, 51",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLARIENTO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 4A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 82R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 115R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 32",
+          "owner": ""
+        },
+        {
+          "address": "CORSO DEI TINTORI, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S FRANCESCO DI PAOLA, 3",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO DELLE GRAZIE, 6B",
+          "owner": ""
+        },
+        {
+          "address": "VIA OSTERIA DEL GUANTO, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MACCI, 24R",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAMBERTESCA, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIA LORENZO BARTOLINI, 6",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA S MARTINO, 1",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 52",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI FEDERIGHI, 27",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA GAETANO SALVEMINI, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI MEZZO, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLOCHE, 27R",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMA, 23",
+          "owner": ""
+        },
+        {
+          "address": "PZA MASSIMO DAZEGLIO, 21N",
+          "owner": ""
+        },
+        {
+          "address": "BORGO PINTI, 39",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA COLONNA, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAURA, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA FAENZA, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA TADDEA, 6N",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLA STAZIONE, 50",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DELLA PORTA AL PRATO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI SALVATORE CHERUBINI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA CITTADELLA, 23",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 96N",
+          "owner": ""
+        },
+        {
+          "address": "VIA GASPARE LUIGI SPONTINI, 113",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA MARAGLIANO, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 20",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CASONE, 3A",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 44",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 15",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 76",
+          "owner": ""
+        },
+        {
+          "address": "VIA VINCENZO MALENCHINI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO THOUAR, 20",
+          "owner": ""
+        },
+        {
+          "address": "VIA POR SANTA MARIA, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA VERDIANA, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 87",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CROCIFISSO, 7",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA CARLO GOLDONI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIRALDI, 15",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CORSO, 36R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA GAETANO SALVEMINI, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE BELLE DONNE, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLO STUDIO, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE TORNABUONI, 107",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLOCHE, 22R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEGLI ANTINORI, 4R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL MELARANCIO, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 110",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALESTRO, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA NAZIONALE, 157",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 30",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLA INDIPENDENZA, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI BARBANO, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA FELICE FONTANA, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO TOSELLI, 153",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "VIA DEL GIARDINO SERRISTORI, 5",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MEDICI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI STROZZI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RONDINELLI, 16R",
+          "owner": ""
+        },
+        {
+          "address": "VIA PARIONCINO, 3",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUIDO MONACO, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 67",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANTON FRANCESCO DONI, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 19",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAURA, 50",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTO SPIRITO, 17",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DELLA PORTA AL PRATO, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA GASPARE LUIGI SPONTINI, 97",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MARIA, 52",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI NERI, 1",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 46",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CAMPANILE, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA NICCOLINI, 3C",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI CARLO FARINI, 6",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL MERCATO CENTRALE, 14",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DELLA PORTA AL PRATO, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLE MOSSE, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 69",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO PERI, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 82",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 122",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIAMBATTISTA LULLI, 105",
+          "owner": ""
+        },
+        {
+          "address": "VIA MARAGLIANO, 137",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lemon Tree",
+      "addresses": [
+        {
+          "address": "BORGO DEGLI ALBIZI, 68",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 118R",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DELLORO, 12",
+          "owner": ""
+        },
+        {
+          "address": "COSTA S GIORGIO, 54",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 59",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI PAISIELLO, 15R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "VIALE BELFIORE, 41",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Luxury Fashion Boutique",
+      "addresses": [
+        {
+          "address": "VIA SANTA MONACA, 12",
+          "owner": ""
+        },
+        {
+          "address": "BORGO TEGOLAIO, 46N",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "VIA GHIBELLINA, 47",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA AMILCARE PONCHIELLI, 54",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 4A",
+          "owner": ""
+        },
+        {
+          "address": "VIA FELICE FONTANA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 40",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA ALESSANDRO SCARLATTI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 50",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 19",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DELLA PORTA AL PRATO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA IL PRATO, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 59",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 55",
+          "owner": ""
+        },
+        {
+          "address": "PZA DI SANTA MARIA NOVELLA, 11C",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SPADA, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLINFERNO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ANSELMI, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA PARIONCINO, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 78R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 1A",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAFFIA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTAGOSTINO, 44R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE COVERELLI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI GEORGOFILI, 1R",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAMBERTESCA, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLOCHE, 27R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 14A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE PUCCI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PANDOLFINI, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 121",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 52",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIESOLANA, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ALFANI, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA COLONNA, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAURA, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA COLONNA, 38B",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI CARLO FARINI, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA MATTONAIA, 24A",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA CESARE BECCARIA, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 3N",
+          "owner": ""
+        },
+        {
+          "address": "CORSO DEI TINTORI, 39",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO DELLE GRAZIE, 6B",
+          "owner": ""
+        },
+        {
+          "address": "CORSO DEI TINTORI, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RUSTICI, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI NERI, 68",
+          "owner": ""
+        },
+        {
+          "address": "VIA OSTERIA DEL GUANTO, 22",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL GRANO, 9B",
+          "owner": ""
+        },
+        {
+          "address": "COSTA S GIORGIO, 54",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "COSTA S GIORGIO, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RONDINELLI, 16R",
+          "owner": ""
+        },
+        {
+          "address": "VIA FAENZA, 27",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLA STAZIONE, 50",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL FOSSO MACINANTE, 13",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA TORQUATO TASSO, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO METASTASIO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA UGO FOSCOLO, 73",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE SEGGIOLE, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA ELISABETTA, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL TREBBIO, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIA FAENZA, 49N",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA REPARATA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA CITTADELLA, 6N",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 196",
+          "owner": ""
+        },
+        {
+          "address": "VIA MADONNA DELLA PACE, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL BALUARDO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMANA, 32N",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 46",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MARIA, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CAMPUCCIO, 7R",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRANCESCO PETRARCA, 30",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CAMPUCCIO, 39",
+          "owner": ""
+        },
+        {
+          "address": "BORGO SANTA CROCE, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RUSTICI, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CONCE, 8",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SANTA CROCE, 23",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASINE, 19N",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE VECCHIE CARCERI, 4",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 43",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CONDOTTA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PROCONSOLO, 4",
+          "owner": ""
+        },
+        {
+          "address": "BORGO ALLEGRI, 60",
+          "owner": ""
+        },
+        {
+          "address": "VIALE ANTONIO GRAMSCI, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLOCHE, 17",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 3B",
+          "owner": ""
+        },
+        {
+          "address": "PZA DI SANTA MARIA NOVELLA, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE VECCHIETTI, 17",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SAN GIOVANNI, 26R",
+          "owner": ""
+        },
+        {
+          "address": "PZA DI SANTA MARIA NOVELLA, 13",
+          "owner": ""
+        },
+        {
+          "address": "BORGO PINTI, 58",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA PERGOLA, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA CURTATONE, 9",
+          "owner": ""
+        },
+        {
+          "address": "CORSO ITALIA, 13",
+          "owner": ""
+        },
+        {
+          "address": "CORSO ITALIA, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIALE ANTONIO GRAMSCI, 49",
+          "owner": ""
+        },
+        {
+          "address": "CORSO ITALIA, 31N",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 35",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CANTO DEI NELLI, 8R",
+          "owner": ""
+        },
+        {
+          "address": "VIA BERNARDO RUCELLAI, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTANTONINO, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA TADDEA, 2",
+          "owner": ""
+        },
+        {
+          "address": "V GINO CAPPONI, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA IL PRATO, 96",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 116",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 66R",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 4N",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRATELLI ROSSELLI, 57",
+          "owner": ""
+        },
+        {
+          "address": "VIA CITTADELLA, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIERLUIGI DA PALESTRINA, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA CATERINA DALESSANDRIA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA BONIFACIO LUPI, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA DUCA DAOSTA, 15",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI S JACOPINO, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI PAISIELLO, 115",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 15",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 58",
+          "owner": ""
+        },
+        {
+          "address": "VIA GASPARE LUIGI SPONTINI, 113",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 32",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA VINCENZO BELLINI, 38A",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIAMBATTISTA LULLI, 37",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIAMBATTISTA LULLI, 52",
+          "owner": ""
+        },
+        {
+          "address": "VIA FRANCESCO VERACINI, 33N",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANTON FRANCESCO DONI, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 33",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRANCESCO PETRARCA, 60N",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S FRANCESCO DI PAOLA, 25",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DEGLI UFFIZI, 42",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MACCI, 98",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SAN LORENZO, 35",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S LEONARDO, 70",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL BOBOLINO, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL BOBOLINO, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL BOBOLINO, 35",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DI PORTA ROMANA, 17",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DE PITTI, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIA TRIPOLI, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTAGOSTINO, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLO SPRONE, 1C",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE GUICCIARDINI, 58R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE GUICCIARDINI, 22R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI VELLUTI, 28",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA MENTANA, 2",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA MENTANA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 16R",
+          "owner": ""
+        },
+        {
+          "address": "BORGO STELLA, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CONCE, 16",
+          "owner": ""
+        },
+        {
+          "address": "BORGO SANTI APOSTOLI, 26A",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEI NERLI, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 12N",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA LORENZO GHIBERTI, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 59",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PROCONSOLO, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CORSO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA ALESSANDRO MANZONI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELL ORIUOLO, 15A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI FOSSI, 55R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOSUE CARDUCCI, 55R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI FOSSI, 59R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 17B",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLOLIO, 5R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLOLIO, 15R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE MARTELLI, 2",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 7A",
+          "owner": ""
+        },
+        {
+          "address": "BORGO OGNISSANTI, 142",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 63A",
+          "owner": ""
+        },
+        {
+          "address": "VIA RICASOLI, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLARIENTO, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLARIENTO, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 31N",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA ZANNONI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 99",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLARIENTO, 40",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLA STAZIONE, 1",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL MERCATO CENTRALE, 12A",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 106",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA FAENZA, 69",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 15",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 20",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI ALAMANNI, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA NAZIONALE, 146",
+          "owner": ""
+        },
+        {
+          "address": "VIA CITTADELLA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 57",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE PORTE NUOVE, 61",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE GHIACCIAIE, 15B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DUCA DAOSTA, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 105",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLE MOSSE, 145",
+          "owner": ""
+        },
+        {
+          "address": "VIA VINCENZO BELLINI, 38B",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 77",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "PZA MASSIMO DAZEGLIO, 21N",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIESOLANA, 19",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 14A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 118R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MEDICI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SPADA, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 69",
+          "owner": ""
+        },
+        {
+          "address": "VIA PARIONCINO, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAFFIA, 58",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 3",
+          "owner": ""
+        },
+        {
+          "address": "BORGO S FREDIANO, 103",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S FRANCESCO DI PAOLA, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRATELLI ROSSELLI, 43",
+          "owner": ""
+        },
+        {
+          "address": "VIA CITTADELLA, 6N",
+          "owner": ""
+        },
+        {
+          "address": "VIA BENEDETTO MARCELLO, 57",
+          "owner": ""
+        },
+        {
+          "address": "VIA FELICE FONTANA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 34",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL GIARDINO SERRISTORI, 11R",
+          "owner": ""
+        },
+        {
+          "address": "V DEI BASTIONI, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA ZANNONI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CONCE, 26",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA CARLO GOLDONI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE TORNABUONI, 48A",
+          "owner": ""
+        },
+        {
+          "address": "BORGO LA CROCE, 59",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEGLI ANTINORI, 3",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEGLI OTTAVIANI, 4R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLALLORO, 20R",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 3R",
+          "owner": ""
+        },
+        {
+          "address": "VIA IL PRATO, 58",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 2",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DELLA PORTA AL PRATO, 51",
+          "owner": ""
+        },
+        {
+          "address": "VIA BERNARDO CENNINI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA VENTISETTE APRILE, 12R",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 40B",
+          "owner": ""
+        },
+        {
+          "address": "VIA GASPARE LUIGI SPONTINI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLASSE, 30",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANTON FRANCESCO DONI, 20C",
+          "owner": ""
+        },
+        {
+          "address": "VIA MARAGLIANO, 98A",
+          "owner": ""
+        },
+        {
+          "address": "VIA ARRIGO BOITO, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 33",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIA CANTAGALLI, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI VELLUTI, 6",
+          "owner": ""
+        },
+        {
+          "address": "CORSO DEI TINTORI, 7",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO MARZIO, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA POR SANTA MARIA, 1",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DELLORO, 3",
+          "owner": ""
+        },
+        {
+          "address": "BORGO SANTI APOSTOLI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE PINZOCHERE, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLANGUILLARA, 10",
+          "owner": ""
+        },
+        {
+          "address": "VOLTA DEI MERCANTI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CAVALIERI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PRESTO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MEDICI, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOSUE CARDUCCI, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 4C",
+          "owner": ""
+        },
+        {
+          "address": "BORGO PINTI, 28",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SAN LORENZO, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA RICASOLI, 38",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 46",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERVI, 124R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE GINORI, 27A",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUIDO MONACO, 15",
+          "owner": ""
+        },
+        {
+          "address": "VIA OTTAVIO RINUCCINI, 27B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Monstera",
+      "addresses": [
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 19",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANDREA DEL VERROCCHIO, 8R",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nail Salon",
+      "addresses": [
+        {
+          "address": "VIA DE BARDI, 14",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "VIA LUIGI CARLO FARINI, 2A",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA SAN MARCO, 7A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 9",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Market",
+      "addresses": [
+        {
+          "address": "VIA MARAGLIANO, 12B",
+          "owner": ""
+        },
+        {
+          "address": "VIA FELICE FONTANA, 18",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "VIA SANTA CATERINA DALESSANDRIA, 32",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DE CERCHI, 1",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "VIA PIERLUIGI DA PALESTRINA, 22",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "VIA LUIGI SALVATORE CHERUBINI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ALFANI, 107",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 118R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PECORI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 78R",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTAGOSTINO, 44R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 8",
+          "owner": ""
+        },
+        {
+          "address": "COSTA S GIORGIO, 54",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA S MARTINO, 1",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRAPIANA, 48R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA ZANNONI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA ALESSANDRO SCARLATTI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA MADONNA DELLA PACE, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 130",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMANA, 30R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE BARDI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA TRIPOLI, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RUSTICI, 4",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO AMERIGO VESPUCCI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 33",
+          "owner": ""
+        },
+        {
+          "address": "VIA UGO FOSCOLO, 75",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI TAVOLINI, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MARGHERITA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CONTI, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA ELIO GABBUGGIANI, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLE MOSSE, 119B",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 99",
+          "owner": ""
+        },
+        {
+          "address": "VIA VINCENZO BELLINI, 24",
+          "owner": ""
+        },
+        {
+          "address": "VIA FILIPPO PACINI, 34",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Olive Tree",
+      "addresses": [
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAURA, 52",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Calla Lily",
+      "addresses": [
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTAGOSTINO, 44R",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Daisy",
+      "addresses": [
+        {
+          "address": "VIA ARRIGO BOITO, 18",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DELLE CASCINE, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI PAISIELLO, 115",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 4A",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA GASPARE LUIGI SPONTINI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA BENEDETTO MARCELLO, 57",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 40B",
+          "owner": ""
+        },
+        {
+          "address": "VIA CITTADELLA, 6N",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRATELLI ROSSELLI, 43",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRATELLI ROSSELLI, 57",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA IL PRATO, 58",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 35",
+          "owner": ""
+        },
+        {
+          "address": "CORSO ITALIA, 14",
+          "owner": ""
+        },
+        {
+          "address": "CORSO ITALIA, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA CURTATONE, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA IL PRATO, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 125",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 18",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO AMERIGO VESPUCCI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 3B",
+          "owner": ""
+        },
+        {
+          "address": "VIA LORENZO BARTOLINI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 5B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 71N",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MARIA, 54",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CAMPUCCIO, 39",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CAMPUCCIO, 7R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 25",
+          "owner": ""
+        },
+        {
+          "address": "PONTE VECCHIO, 49R",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAMBERTESCA, 24",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DE CERCHI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CONDOTTA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PROCONSOLO, 4",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE SEGGIOLE, 12R",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 68",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIESOLANA, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ALFANI, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA PERGOLA, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA COLONNA, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA COLONNA, 38B",
+          "owner": ""
+        },
+        {
+          "address": "V GINO CAPPONI, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIA RICASOLI, 60",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 116",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA SAN MARCO, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ALFANI, 107",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA TADDEA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 3R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE PUCCI, 4",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 14A",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA ELISABETTA, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MEDICI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DEL FERRO, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA PELLICCERIA, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE TORNABUONI, 48A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLINFERNO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SPADA, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 62",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 78R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA CARLO GOLDONI, 5",
+          "owner": ""
+        },
+        {
+          "address": "PZA DI SANTA MARIA NOVELLA, 11C",
+          "owner": ""
+        },
+        {
+          "address": "PZA DI SANTA MARIA NOVELLA, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL TREBBIO, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTANTONINO, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLARIENTO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CANTO DEI NELLI, 8R",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 4N",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA CATERINA DALESSANDRIA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA BONIFACIO LUPI, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA DUCA DAOSTA, 15",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 199",
+          "owner": ""
+        },
+        {
+          "address": "VIALE ANTONIO GRAMSCI, 49",
+          "owner": ""
+        },
+        {
+          "address": "VIALE ANTONIO GRAMSCI, 7",
+          "owner": ""
+        },
+        {
+          "address": "BORGO LA CROCE, 59",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 26N",
+          "owner": ""
+        },
+        {
+          "address": "BORGO ALLEGRI, 60",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRAPIANA, 48R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI MEZZO, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI CARLO FARINI, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE VECCHIE CARCERI, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASINE, 19N",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MALCONTENTI, 1",
+          "owner": ""
+        },
+        {
+          "address": "V DEI BASTIONI, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 46",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 50A",
+          "owner": ""
+        },
+        {
+          "address": "CORSO DEI TINTORI, 39",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RUSTICI, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RUSTICI, 16",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL GRANO, 9B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CANNETO, 4A",
+          "owner": ""
+        },
+        {
+          "address": "COSTA S GIORGIO, 54",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SANTA CROCE, 23",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 3N",
+          "owner": ""
+        },
+        {
+          "address": "VIA MADONNA DELLA PACE, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL BALUARDO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRANCESCO PETRARCA, 62",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO METASTASIO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA VINCENZO BELLINI, 38A",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIAMBATTISTA LULLI, 52",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANTON FRANCESCO DONI, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA MARAGLIANO, 98A",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RENAI, 6",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEI PERUZZI, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE TORNABUONI, 69",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 117",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI TARGIONI TOZZETTI, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL BALUARDO, 20",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL BALUARDO, 35A",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DE MOZZI, 2",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DE MOZZI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CAMPUCCIO, 30",
+          "owner": ""
+        },
+        {
+          "address": "COSTA DEI MAGNOLI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA TOSCANELLA, 39",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 64R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE BARDI, 82R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI VAGELLAI, 4B",
+          "owner": ""
+        },
+        {
+          "address": "BORGO SAN IACOPO, 6",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA PIATTELLINA, 12R",
+          "owner": ""
+        },
+        {
+          "address": "LARGO PIERO BARGELLINI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 2R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLANGUILLARA, 27R",
+          "owner": ""
+        },
+        {
+          "address": "BORGO ALLEGRI, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 12",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 46R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 13R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 61",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA MATTONAIA, 15",
+          "owner": ""
+        },
+        {
+          "address": "VIA ALESSANDRO MANZONI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLO STUDIO, 19R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MEDICI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 75",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLO STUDIO, 25R",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 2B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA NICCOLINI, 5",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 107",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI BANCHI, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 146-RED",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE MARTELLI, 44",
+          "owner": ""
+        },
+        {
+          "address": "V GIUSEPPE GIUSTI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA IL PRATO, 101",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE PORTE NUOVE, 23",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 77",
+          "owner": ""
+        },
+        {
+          "address": "VIA FRANCESCO VERACINI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA PERGOLESI, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 163",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANTON FRANCESCO DONI, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA ARRIGO BOITO, 33",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL BALUARDO, 27",
+          "owner": ""
+        },
+        {
+          "address": "V DEI BASTIONI, 11",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO SERRISTORI, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 69R",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRANCESCO PETRARCA, 6A",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO TORRIGIANI, 55",
+          "owner": ""
+        },
+        {
+          "address": "VIA TOSCANELLA, 19",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEI GIUDICI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE COVERELLI, 25R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CASTELLANI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTO SPIRITO, 15",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO DEGLI ARCHIBUSIERI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI NERI, 67",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MACCI, 17",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASINE, 23N",
+          "owner": ""
+        },
+        {
+          "address": "VIA S CRISTOFANO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA TORTA, 9",
+          "owner": ""
+        },
+        {
+          "address": "BORGO ALLEGRI, 28",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 25R",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 58",
+          "owner": ""
+        },
+        {
+          "address": "BORGO ALLEGRI, 58",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 146",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA LORENZO GHIBERTI, 27R",
+          "owner": ""
+        },
+        {
+          "address": "VIA CALIMALA, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MARGHERITA, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ANSELMI, 12R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI FEDERIGHI, 37",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLO STUDIO, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL MORO, 77",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAURIZIO BUFALINI, 11",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 40C",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 29A",
+          "owner": ""
+        },
+        {
+          "address": "VIA RICASOLI, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA COLONNA, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE GINORI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CANTO DEI NELLI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA FAENZA, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA STUFA, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL GOMITOLO DELLORO, 28R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLE BELLE ARTI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA IL PRATO, 63",
+          "owner": ""
+        },
+        {
+          "address": "VIA TADDEA, 35R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL FOSSO MACINANTE, 88",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CARRA, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 4B",
+          "owner": ""
+        },
+        {
+          "address": "VIA AMILCARE PONCHIELLI, 52",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO TOSELLI, 147N",
+          "owner": ""
+        },
+        {
+          "address": "VIA ARRIGO BOITO, 27",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 71",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 149",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Petunia",
+      "addresses": [
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Physical Therapy Clinic",
+      "addresses": [
+        {
+          "address": "VIA ROMANA, 34",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 20",
+          "owner": ""
+        },
+        {
+          "address": "VIA AMILCARE PONCHIELLI, 54",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA VITTORIO GUI, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL FOSSO MACINANTE, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 2A",
+          "owner": ""
+        },
+        {
+          "address": "VIA GASPARE LUIGI SPONTINI, 97",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI TARGIONI TOZZETTI, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA FELICE FONTANA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 50",
+          "owner": ""
+        },
+        {
+          "address": "VIA CITTADELLA, 23",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 117",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 2B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 1A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL MORO, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI FEDERIGHI, 27",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA CARLO GOLDONI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLINFERNO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE TORNABUONI, 69",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL TREBBIO, 14",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SAN LORENZO, 35",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE PUCCI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MACCHERONI, 2",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLE PALLOTTOLE, 6R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLO STUDIO, 25R",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA ELISABETTA, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLO STUDIO, 19R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PANDOLFINI, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 121",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLANGUILLARA, 27R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEI PERUZZI, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RUSTICI, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI VAGELLAI, 4B",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL GRANO, 9B",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAMBERTESCA, 24",
+          "owner": ""
+        },
+        {
+          "address": "VIA POR SANTA MARIA, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE BARDI, 82R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CANNETO, 4A",
+          "owner": ""
+        },
+        {
+          "address": "COSTA DEI MAGNOLI, 8",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "COSTA S GIORGIO, 29",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DE MOZZI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 50A",
+          "owner": ""
+        },
+        {
+          "address": "LARGO PIERO BARGELLINI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 2R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 12",
+          "owner": ""
+        },
+        {
+          "address": "BORGO ALLEGRI, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MACCI, 24R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CONCE, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MACCI, 98",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRAPIANA, 48R",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI CARLO FARINI, 2A",
+          "owner": ""
+        },
+        {
+          "address": "BORGO PINTI, 39",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA PERGOLA, 36",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA GAETANO SALVEMINI, 14",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 72R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA MATTONAIA, 15",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA MATTONAIA, 24A",
+          "owner": ""
+        },
+        {
+          "address": "VIA ALESSANDRO MANZONI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MALCONTENTI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA TOSCANELLA, 39",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CAMPUCCIO, 30",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAFFIA, 58",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA PIATTELLINA, 12R",
+          "owner": ""
+        },
+        {
+          "address": "VIA LORENZO BARTOLINI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL BALUARDO, 35A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL BALUARDO, 20",
+          "owner": ""
+        },
+        {
+          "address": "VIA TADDEA, 6N",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA REPARATA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 68",
+          "owner": ""
+        },
+        {
+          "address": "VIA BONIFACIO LUPI, 2N",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 96N",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO METASTASIO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL LIMBO, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMANA, 104",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 120",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 190",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 174R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE BARDI, 23R",
+          "owner": ""
+        },
+        {
+          "address": "VIA TRIPOLI, 25B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DARDIGLIONE, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI GIROLAMI, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 19",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SANTA CROCE, 5B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL FICO, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 62N",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 95",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTONOFRIO, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MARGHERITA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CORSO, 69",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 42",
+          "owner": ""
+        },
+        {
+          "address": "BORGO OGNISSANTI, 16B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CANONICA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA NICCOLINI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA MATTONAIA, 44",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA CATERINA DA SIENA, 7",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLA STAZIONE, 46",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTANTONINO, 17B",
+          "owner": ""
+        },
+        {
+          "address": "V GIUSEPPE GIUSTI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA IL PRATO, 101",
+          "owner": ""
+        },
+        {
+          "address": "VIA NAZIONALE, 106",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 42",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 33",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 37",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE PORTE NUOVE, 23",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 77",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 149",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO TOSELLI, 75",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIAMBATTISTA LULLI, 62",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANTON FRANCESCO DONI, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA ARRIGO BOITO, 33",
+          "owner": ""
+        },
+        {
+          "address": "BORGO SAN IACOPO, 48",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEI CIOMPI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO METASTASIO, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MARIA, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 51R",
+          "owner": ""
+        },
+        {
+          "address": "VIALE DELLA GIOVINE ITALIA, 2B",
+          "owner": ""
+        },
+        {
+          "address": "VIALE GIOVANNI AMENDOLA, 7",
+          "owner": ""
+        },
+        {
+          "address": "BORGO TEGOLAIO, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE GUICCIARDINI, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 80",
+          "owner": ""
+        },
+        {
+          "address": "VIALE GIOVANNI AMENDOLA, 78A",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL CARMINE, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE BARBADORI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLO SPRONE, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CASTELLANI, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASINE, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA OSTERIA DEL GUANTO, 11",
+          "owner": ""
+        },
+        {
+          "address": "BORGO S FREDIANO, 95",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL DRAGO DORO, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PIAGGIONE, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PIAGGIONE, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PIAGGIONE, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PARIONE, 16",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 80B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CERCHI, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONALDA, 19A",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DE DONATI, 14R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELL ORIUOLO, 39",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 17A",
+          "owner": ""
+        },
+        {
+          "address": "BORGO PINTI, 15",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SAN GIOVANNI, 9A",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAURIZIO BUFALINI, 5",
+          "owner": ""
+        },
+        {
+          "address": "BORGO PINTI, 29",
+          "owner": ""
+        },
+        {
+          "address": "BORGO OGNISSANTI, 130",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI BIFFI, 1",
+          "owner": ""
+        },
+        {
+          "address": "PZA MASSIMO DAZEGLIO, 30",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ORTI ORICELLARI, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLALBERO, 23",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GARIBALDI, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA RICASOLI, 42",
+          "owner": ""
+        },
+        {
+          "address": "VIA IL PRATO, 57",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONTEBELLO, 86",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 24A",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 31N",
+          "owner": ""
+        },
+        {
+          "address": "VIA VENTISETTE APRILE, 30",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLE MOSSE, 159A",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA ALFREDO CATALANI, 8",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA LUIGI DALLAPICCOLA, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA PERGOLESI, 15",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "VIA ENRICO PETRELLA, 46",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANTON FRANCESCO DONI, 20C",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI BOCCHERINI, 38",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 58",
+          "owner": ""
+        },
+        {
+          "address": "VIA VITTORIO GUI, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIERLUIGI DA PALESTRINA, 7C",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIERLUIGI DA PALESTRINA, 9",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 15",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 43",
+          "owner": ""
+        },
+        {
+          "address": "VIA BERNARDO RUCELLAI, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 1A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL MORO, 31",
+          "owner": ""
+        },
+        {
+          "address": "PZA DI SANTA MARIA NOVELLA, 13",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEGLI ANTINORI, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RONDINELLI, 16R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLALLORO, 20R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA ZANNONI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 66R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLOCHE, 17",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MEDICI, 8",
+          "owner": ""
+        },
+        {
+          "address": "PZA DELLA SIGNORIA, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI NERI, 68",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PANDOLFINI, 32",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DELLORO, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE TERME, 35R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ANSELMI, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL LIMBO, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE COVERELLI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE BARDI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RENAI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL GIARDINO SERRISTORI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA TRIPOLI, 25B",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 19",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 43",
+          "owner": ""
+        },
+        {
+          "address": "BORGO PINTI, 58",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO METASTASIO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA UGO FOSCOLO, 73",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA STUFA, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL FICO, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE MARTELLI, 44",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA CATERINA DA SIENA, 7",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLA STAZIONE, 46",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 33",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 37",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAZZETTA, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 55",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI VELLUTI, 19B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI VELLUTINI, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 42",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 75",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO SODERINI, 29",
+          "owner": ""
+        },
+        {
+          "address": "BORGO OGNISSANTI, 125",
+          "owner": ""
+        },
+        {
+          "address": "BORGO OGNISSANTI, 138",
+          "owner": ""
+        },
+        {
+          "address": "VIA RICASOLI, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA NAZIONALE, 149R",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 62",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 68",
+          "owner": ""
+        },
+        {
+          "address": "VIA CAVOUR, 72",
+          "owner": ""
+        },
+        {
+          "address": "VIA DUCA DAOSTA, 1N",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "VIA MATTEO PALMIERI, 28",
+          "owner": ""
+        },
+        {
+          "address": "PZA DELLA LIBERTA, 3R",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "VIA DE BARDI, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 44R",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 67",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 33",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERVI, 103R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SANTO STEFANO, 1",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple Tulip",
+      "addresses": [
+        {
+          "address": "PIAZZALE DELLA PORTA AL PRATO, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 172",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RONDINELLI, 16R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI GIROLAMI, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLORTO, 39R",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRANCESCO PETRARCA, 62",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO TOSELLI, 75",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 130",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CIMATORI, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 66",
+          "owner": ""
+        },
+        {
+          "address": "CORSO ITALIA, 24",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple-White Calla Lily",
+      "addresses": [
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTAGOSTINO, 44R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 19",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VLE FILIPPO STROZZI, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA AMILCARE PONCHIELLI, 54",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL FOSSO MACINANTE, 13",
+          "owner": ""
+        },
+        {
+          "address": "CORSO ITALIA, 31N",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 50",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 59",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEGLI OTTAVIANI, 4R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 61",
+          "owner": ""
+        },
+        {
+          "address": "BORGO OGNISSANTI, 16B",
+          "owner": ""
+        },
+        {
+          "address": "BORGO S FREDIANO, 103",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S FRANCESCO DI PAOLA, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMANA, 30R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE COVERELLI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VICOLO DELLORO, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI GEORGOFILI, 1R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RUSTICI, 4",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SANTA CROCE, 5B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE SEGGIOLE, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELL ORIUOLO, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA PERGOLA, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CANONICA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CORSO, 69",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SAN GIOVANNI, 26R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA STUFA, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA REPARATA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA VENTISETTE APRILE, 12R",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 68",
+          "owner": ""
+        },
+        {
+          "address": "VIA BONIFACIO LUPI, 2N",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 149",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 199",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA ZANNONI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA FAENZA, 49N",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 28",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA CESARE BECCARIA, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI RENAI, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA MADONNA DELLA PACE, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA UGO FOSCOLO, 73",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO METASTASIO, 17",
+          "owner": ""
+        },
+        {
+          "address": "VIA UGO FOSCOLO, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA UGO FOSCOLO, 49",
+          "owner": ""
+        },
+        {
+          "address": "VIA RICASOLI, 119",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO DELLE GRAZIE, 6C",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELL ORIUOLO, 32",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SANTA MARIA MAGGIORE, 1N",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 112A",
+          "owner": ""
+        },
+        {
+          "address": "BORGO PINTI, 85",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 21R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLE MOSSE, 16B",
+          "owner": ""
+        },
+        {
+          "address": "VIA ANTON FRANCESCO DONI, 67",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Tulip",
+      "addresses": [
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA FRANCESCO VERACINI, 33N",
+          "owner": ""
+        },
+        {
+          "address": "VIA AMILCARE PONCHIELLI, 54",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI TARGIONI TOZZETTI, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA IL PRATO, 96",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DELLA PORTA AL PRATO, 51",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 146-RED",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTONOFRIO, 14",
+          "owner": ""
+        },
+        {
+          "address": "VIA DARDIGLIONE, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTAGOSTINO, 44R",
+          "owner": ""
+        },
+        {
+          "address": "BORGO SAN IACOPO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 95",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL LIMBO, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTANTONINO, 17B",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLARIENTO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA NAZIONALE, 106",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 42",
+          "owner": ""
+        },
+        {
+          "address": "VIA BERNARDO CENNINI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ALFANI, 107",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAURA, 50",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 42",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA CESARE BECCARIA, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MALCONTENTI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 50A",
+          "owner": ""
+        },
+        {
+          "address": "COSTA S GIORGIO, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMANA, 104",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO METASTASIO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI AVELLI, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIALE MACHIAVELLI, 15C",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 59",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLO SPRONE, 1A",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 63B",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DE DONATI, 8R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA NICCOLINI, 3B",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO AMERIGO VESPUCCI, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA NUOVA DE CACCINI, 16N",
+          "owner": ""
+        },
+        {
+          "address": "LARGO FRATELLI ALINARI, 25",
+          "owner": ""
+        },
+        {
+          "address": "LARGO FRATELLI ALINARI, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRATELLI ROSSELLI, 46",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIERLUIGI DA PALESTRINA, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 86",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Regional Police Station",
+      "addresses": [
+        {
+          "address": "V GIUSEPPE GIUSTI, 29",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "VIA SANTAGOSTINO, 44R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PALCHETTI, 3B",
+          "owner": ""
+        },
+        {
+          "address": "PZA DI SANTA MARIA NOVELLA, 11C",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PECORI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIESOLANA, 29",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE VECCHIE CARCERI, 10",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "VIA IL PRATO, 54",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 2x2",
+      "addresses": [
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sparklet Refinery",
+      "addresses": [
+        {
+          "address": "VIALE DELLA GIOVINE ITALIA, 2A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sunflower",
+      "addresses": [
+        {
+          "address": "VIA DELLINFERNO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 174R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 190",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 120",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA MATTONAIA, 44",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLA MADONNA DELLA NEVE, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA MATTONAIA, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAGGIO, 19",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEI GRECI, 38",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI MEZZO, 49",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Taco Stand",
+      "addresses": [
+        {
+          "address": "PIAZZA DELLE PALLOTTOLE, 6R",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tattoo Studio",
+      "addresses": [
+        {
+          "address": "VIA DEL CASTELLACCIO, 12A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PESCIONI, 12N",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Atomic Oven Bakery",
+      "addresses": [
+        {
+          "address": "VIA POR SANTA MARIA, 8",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Escape",
+      "addresses": [
+        {
+          "address": "VIA SANTEGIDIO, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIA BENEDETTA, 11",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Golden Vault Bank",
+      "addresses": [
+        {
+          "address": "VIA DEI PECORI, 6",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Moonbeam Bookstore",
+      "addresses": [
+        {
+          "address": "VIA SANTA CATERINA DALESSANDRIA, 35",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "VIA DELLE VECCHIE CARCERI, 10",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Rocket Cup Cafe",
+      "addresses": [
+        {
+          "address": "VIALE BELFIORE, 57",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "VIA DELLA SCALA, 111",
+          "owner": ""
+        },
+        {
+          "address": "PZA DI SANTA MARIA NOVELLA, 11C",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI BONIZZI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAURIZIO BUFALINI, 40",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ALFANI, 39R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE VECCHIE CARCERI, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 130",
+          "owner": ""
+        },
+        {
+          "address": "VIA FERRUCCIO BUSONI, 18",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Upland Needle",
+      "addresses": [
+        {
+          "address": "VIALE DELLA GIOVINE ITALIA, 2A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Thee Olde Spaghetti Factory",
+      "addresses": [
+        {
+          "address": "VIA DEI PESCIONI, 1A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "PIAZZA OGNISSANTI, 5",
+          "owner": ""
+        },
+        {
+          "address": "BORGO OGNISSANTI, 167",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLANGUILLARA, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA FERRUCCIO BUSONI, 18",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "UPX Mint",
+      "addresses": [
+        {
+          "address": "VIALE DELLA GIOVINE ITALIA, 2A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "VIA DEI FOSSI, 9",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Violets",
+      "addresses": [
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CONDOTTA, 28",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "VIA PIETRO METASTASIO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA UGO FOSCOLO, 49",
+          "owner": ""
+        },
+        {
+          "address": "VIA UGO FOSCOLO, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO METASTASIO, 17",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRANCESCO PETRARCA, 60N",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S FRANCESCO DI PAOLA, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 64R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE COVERELLI, 1",
+          "owner": ""
+        },
+        {
+          "address": "BORGO SAN IACOPO, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE TERME, 35R",
+          "owner": ""
+        },
+        {
+          "address": "VIA PELLICCERIA, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ANSELMI, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE TORNABUONI, 48C",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE TORNABUONI, 69",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SPADA, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 62",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL MORO, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 1A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI AVELLI, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI BANCHI, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL GIGLIO, 51",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 107",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CALZAIUOLI, 75",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI MEDICI, 18",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEL DUOMO, 14A",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE PUCCI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA RICASOLI, 119",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA CATERINA DALESSANDRIA, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 199",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIESOLANA, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI MEZZO, 16",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEI CIOMPI, 2",
+          "owner": ""
+        },
+        {
+          "address": "V DELLAGNOLO, 46R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 48",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PEPI, 13R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DEI PERUZZI, 10",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZALE DEGLI UFFIZI, 42",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI CIMATORI, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CANNETO, 4A",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DE MOZZI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 82R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 115R",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DELLA MADONNA DELLA NEVE, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA MATTONAIA, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA PALAZZUOLO, 59",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 117",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRATELLI ROSSELLI, 43",
+          "owner": ""
+        },
+        {
+          "address": "VIA MARAGLIANO, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 67",
+          "owner": ""
+        },
+        {
+          "address": "VIA AMILCARE PONCHIELLI, 54",
+          "owner": ""
+        },
+        {
+          "address": "VIA FRANCESCO VERACINI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 163",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 196",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA PERGOLESI, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE SAVERIO MERCADANTE, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL FOSSO MACINANTE, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE VERDI, 5C",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 47",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SAN GIOVANNI, 9B",
+          "owner": ""
+        },
+        {
+          "address": "V GIUSEPPE GIUSTI, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRO METASTASIO, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S FRANCESCO DI PAOLA, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA MONALDA, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA MATTONAIA, 18R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI FOSSI, 29",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI FOSSI, 45R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI FOSSI, 60",
+          "owner": ""
+        },
+        {
+          "address": "VIA FOLCO PORTINARI, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI MELEGNANO, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE CERRETANI, 58",
+          "owner": ""
+        },
+        {
+          "address": "BORGO OGNISSANTI, 120",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA PERGOLA, 43R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CASTELLACCIO, 13R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 65",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA PERGOLA, 63",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ORTI ORICELLARI, 14B",
+          "owner": ""
+        },
+        {
+          "address": "VIA LUIGI ALAMANNI, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA SCALA, 66",
+          "owner": ""
+        },
+        {
+          "address": "VIA TADDEA, 17R",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA JACOPO DA DIACCETO, 32",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA REPARATA, 21",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 44",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVANNI MICHELUCCI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 65",
+          "owner": ""
+        },
+        {
+          "address": "VIA CASSIA, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA VINCENZO BELLINI, 2",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 33",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Welcome Point Travel Center",
+      "addresses": [
+        {
+          "address": "VIA VACCHERECCIA, 9R",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Rose",
+      "addresses": [
+        {
+          "address": "VICOLO DELLORO, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL MORO, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAFFIA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTAGOSTINO, 44R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CONCE, 8",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Tulip",
+      "addresses": [
+        {
+          "address": "VIA DELLE VECCHIE CARCERI, 4",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIESOLANA, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAURA, 50",
+          "owner": ""
+        },
+        {
+          "address": "VIA GUELFA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL GIGLIO, 51",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI PESCIONI, 1A",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 47",
+          "owner": ""
+        },
+        {
+          "address": "VIA PARIONCINO, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA VIGNA NUOVA, 69",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL MORO, 31",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PORCELLANA, 9",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTO SPIRITO, 17",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAFFIA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTAGOSTINO, 44R",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CALDAIE, 25",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MARIA, 12",
+          "owner": ""
+        },
+        {
+          "address": "VIA SANTA MARGHERITA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DI S NICCOLO, 50A",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 199",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 27",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI S JACOPINO, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA MARAGLIANO, 31A",
+          "owner": ""
+        },
+        {
+          "address": "VIA PORTA ROSSA, 55",
+          "owner": ""
+        },
+        {
+          "address": "PZA DI SANTA MARIA NOVELLA, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA BONIFACIO LUPI, 21",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Calla Lily",
+      "addresses": [
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA PERGOLA, 53",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "VIA UGO FOSCOLO, 73",
+          "owner": ""
+        },
+        {
+          "address": "VIALE FRANCESCO PETRARCA, 30",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA CHIESA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA DARDIGLIONE, 6",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEI SERRAGLI, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA MAFFIA, 2",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE COVERELLI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL LIMBO, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEGLI ANSELMI, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE VECCHIETTI, 17",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMA, 23",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SAN GIOVANNI, 9B",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SAN LORENZO, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA STUFA, 10",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA ZANNONI, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA FAENZA, 49N",
+          "owner": ""
+        },
+        {
+          "address": "VIA S ZANOBI, 28",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 41",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLA PERGOLA, 36",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIESOLANA, 19",
+          "owner": ""
+        },
+        {
+          "address": "VIA PIETRAPIANA, 48R",
+          "owner": ""
+        },
+        {
+          "address": "VIA GHIBELLINA, 62N",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CONCE, 26",
+          "owner": ""
+        },
+        {
+          "address": "VIA TRIPOLI, 16",
+          "owner": ""
+        },
+        {
+          "address": "BORGO SANTA CROCE, 13",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE VERDI, 5C",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE SEGGIOLE, 3",
+          "owner": ""
+        },
+        {
+          "address": "VIA POR SANTA MARIA, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE BARDI, 23R",
+          "owner": ""
+        },
+        {
+          "address": "COSTA SCARPUCCIA, 7",
+          "owner": ""
+        },
+        {
+          "address": "COSTA S GIORGIO, 11",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMANA, 32N",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLORTO, 39R",
+          "owner": ""
+        },
+        {
+          "address": "V GIUSEPPE GIUSTI, 7",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA CESARE BECCARIA, 16",
+          "owner": ""
+        },
+        {
+          "address": "VIA CITTADELLA, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIALE BELFIORE, 27",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL PONTE ALLASSE, 30",
+          "owner": ""
+        },
+        {
+          "address": "VIA MARAGLIANO, 31A",
+          "owner": ""
+        },
+        {
+          "address": "VIA FELICE FONTANA, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIAMBATTISTA LULLI, 37",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIAMBATTISTA LULLI, 62",
+          "owner": ""
+        },
+        {
+          "address": "VIA AMILCARE PONCHIELLI, 54",
+          "owner": ""
+        },
+        {
+          "address": "VIA ENRICO PETRELLA, 34",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE CASCINE, 18",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA FRANCESCA MORVILLO, 45",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIOVAN BATTISTA PERGOLESI, 1",
+          "owner": ""
+        },
+        {
+          "address": "VIA GIUSEPPE GALLIANO, 196",
+          "owner": ""
+        },
+        {
+          "address": "VIA ROMANA, 152",
+          "owner": ""
+        },
+        {
+          "address": "LUNGARNO DEGLI ARCHIBUSIERI, 16",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA DI SANTO STEFANO, 5",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAMBERTESCA, 17",
+          "owner": ""
+        },
+        {
+          "address": "VIA DELLE TERME, 24",
+          "owner": ""
+        },
+        {
+          "address": "VIA DEL CORSO, 64",
+          "owner": ""
+        },
+        {
+          "address": "BORGO DEGLI ALBIZI, 22",
+          "owner": ""
+        },
+        {
+          "address": "VIA DE CERRETANI, 39",
+          "owner": ""
+        },
+        {
+          "address": "VIALE ANTONIO GRAMSCI, 55A",
+          "owner": ""
+        },
+        {
+          "address": "VIA RICASOLI, 30",
+          "owner": ""
+        },
+        {
+          "address": "VIA LAURA, 15",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIUME, 8",
+          "owner": ""
+        },
+        {
+          "address": "VIA FIUME, 11",
+          "owner": ""
+        },
+        {
+          "address": "V GIUSEPPE GIUSTI, 50",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 51",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 53",
+          "owner": ""
+        },
+        {
+          "address": "VIA S GALLO, 71",
+          "owner": ""
+        },
+        {
+          "address": "VIA MARAGLIANO, 21",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA GIACOMO PUCCINI, 25A",
+          "owner": ""
+        },
+        {
+          "address": "PIAZZA GIACOMO PUCCINI, 25B",
+          "owner": ""
+        },
+        {
+          "address": "VLE FRANCESCO REDI, 115",
+          "owner": ""
+        }
+      ]
+    }
+  ]
+}
