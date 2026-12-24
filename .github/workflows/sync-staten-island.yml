@@ -1,0 +1,42 @@
+name: Sync Staten Island exact addresses
+
+on:
+  schedule:
+    # Every 6 hours, offset from the daily Steampunk workflow.
+    - cron: '20 4,10,16,22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trove-data-writers
+  cancel-in-progress: false
+
+jobs:
+  staten-island:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check Staten Island completions
+        run: python3 staten_island_sync.py
+      - name: Commit Staten Island state and addresses
+        run: |
+          git config user.name "trove-sync-bot"
+          git config user.email "trove-sync-bot@users.noreply.github.com"
+          git add data/staten-island
+          git diff --cached --quiet || git commit -m "chore: sync Staten Island exact addresses $(date -u +%F)"
+          pushed=0
+          for i in 1 2 3; do
+            if git push; then pushed=1; break; fi
+            git pull --rebase
+          done
+          test "$pushed" = 1
+      - name: Apply Staten Island to live site
+        run: python3 staten_island_sync.py --trigger-only
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
