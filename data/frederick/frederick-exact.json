@@ -1,0 +1,2286 @@
+{
+  "id": "frederick",
+  "name": "Frederick",
+  "buildings": [
+    {
+      "name": "Antique Store",
+      "addresses": [
+        {
+          "address": "302 E 4TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "8210 RIDGELEA CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "101 RECORD ST",
+          "owner": ""
+        },
+        {
+          "address": "1014 N MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "1111 N EAST ST",
+          "owner": ""
+        },
+        {
+          "address": "1240 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1435 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "1500 ROCK CREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "1837 MILLSTREAM DR",
+          "owner": ""
+        },
+        {
+          "address": "201 HARPERS WAY",
+          "owner": ""
+        },
+        {
+          "address": "445 CARROLLTON DR",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "533 GENESIS LN",
+          "owner": ""
+        },
+        {
+          "address": "534 EISENHOWER DR",
+          "owner": ""
+        },
+        {
+          "address": "701 ROSEMONT AVE",
+          "owner": ""
+        },
+        {
+          "address": "7218 W HUFF BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "1189 SCHAFFER DR",
+          "owner": ""
+        },
+        {
+          "address": "1926 TIMBER GROVE RD",
+          "owner": ""
+        },
+        {
+          "address": "2802 HOMEWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "788 WEMBLY DR",
+          "owner": ""
+        },
+        {
+          "address": "8 E 2ND ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "315 DELAWARE RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "101 CROSSING POINTE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Avocado Tree",
+      "addresses": [
+        {
+          "address": "6707 JORDAN VALLEY CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "1569 BEVERLY CT",
+          "owner": ""
+        },
+        {
+          "address": "1763 SHEETS PL",
+          "owner": ""
+        },
+        {
+          "address": "2576 BEAR DEN RD",
+          "owner": ""
+        },
+        {
+          "address": "788 WEMBLY DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1205 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "1434A PORTER ST",
+          "owner": ""
+        },
+        {
+          "address": "8213 GLEN HEATHER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "7419 HAYWARD RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "1211 BEECHWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "1828 LAWNVIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "1922 TIMBER GROVE RD",
+          "owner": ""
+        },
+        {
+          "address": "494 HILLCREST DR",
+          "owner": ""
+        },
+        {
+          "address": "808 LONDON CT",
+          "owner": ""
+        },
+        {
+          "address": "810 IVY WY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Begonia Rex",
+      "addresses": [
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Birch Tree",
+      "addresses": [
+        {
+          "address": "6707 JORDAN VALLEY CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bird Of Paradise",
+      "addresses": [
+        {
+          "address": "8330 JORDAN VALLEY WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "addresses": [
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "100 N COURT ST",
+          "owner": ""
+        },
+        {
+          "address": "102 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "114 N COURT ST",
+          "owner": ""
+        },
+        {
+          "address": "417 HOMEWOOD CIR",
+          "owner": ""
+        },
+        {
+          "address": "5A COLLEGE AVE",
+          "owner": ""
+        },
+        {
+          "address": "6902 TURNBERRY CT",
+          "owner": ""
+        },
+        {
+          "address": "7936 WORMANS MILL RD",
+          "owner": ""
+        },
+        {
+          "address": "858 WATERFORD DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "104 PINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "110 HOLLING DR",
+          "owner": ""
+        },
+        {
+          "address": "900 E PATRICK ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "1240 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2075 POMONA WAY",
+          "owner": ""
+        },
+        {
+          "address": "534 EISENHOWER DR",
+          "owner": ""
+        },
+        {
+          "address": "613 CHAPEL ALY",
+          "owner": ""
+        },
+        {
+          "address": "720 ACROPOLIS WY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "101 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "108 BYTE DR",
+          "owner": ""
+        },
+        {
+          "address": "1240 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "149 CROSSTIMBER WAY",
+          "owner": ""
+        },
+        {
+          "address": "1600 DOGWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "1664 MAGUNDY ST",
+          "owner": ""
+        },
+        {
+          "address": "169 MIDSUMMER DR",
+          "owner": ""
+        },
+        {
+          "address": "183 STONEGATE DR",
+          "owner": ""
+        },
+        {
+          "address": "1900 FIELDSTONE WAY",
+          "owner": ""
+        },
+        {
+          "address": "1901 SAWMILL CT",
+          "owner": ""
+        },
+        {
+          "address": "199 MIDSUMMER DR",
+          "owner": ""
+        },
+        {
+          "address": "202 WYNGATE DR",
+          "owner": ""
+        },
+        {
+          "address": "203 CATOCTIN AVE",
+          "owner": ""
+        },
+        {
+          "address": "212 MILL POND RD",
+          "owner": ""
+        },
+        {
+          "address": "27 E 9TH ST",
+          "owner": ""
+        },
+        {
+          "address": "3015 PALATINE DR",
+          "owner": ""
+        },
+        {
+          "address": "43 N MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "5037 FIRST FLIGHT CT",
+          "owner": ""
+        },
+        {
+          "address": "507 SAGE HEN WY",
+          "owner": ""
+        },
+        {
+          "address": "8426 OPOSSUMTOWN PIKE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "1901 SAWMILL CT",
+          "owner": ""
+        },
+        {
+          "address": "64 THOMAS JOHNSON DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Candy shop",
+      "addresses": [
+        {
+          "address": "1356 ROCK CREEK DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1210 PINEWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "1240 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "2000 TUSCARORA VALLEY CT",
+          "owner": ""
+        },
+        {
+          "address": "257 WYNGATE DR",
+          "owner": ""
+        },
+        {
+          "address": "309 E 16TH ST",
+          "owner": ""
+        },
+        {
+          "address": "788 WEMBLY DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "106 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "199 MIDSUMMER DR",
+          "owner": ""
+        },
+        {
+          "address": "20 E 5TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "17 N MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "302 E 4TH ST",
+          "owner": ""
+        },
+        {
+          "address": "309 E 16TH ST",
+          "owner": ""
+        },
+        {
+          "address": "51 S MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "788 WEMBLY DR",
+          "owner": ""
+        },
+        {
+          "address": "797 CROMWELL CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "102 ROSE GARDEN WAY",
+          "owner": ""
+        },
+        {
+          "address": "1322 BOUNDARY PEAK TER",
+          "owner": ""
+        },
+        {
+          "address": "213 WINDOM WAY",
+          "owner": ""
+        },
+        {
+          "address": "2371 BEAR DEN RD",
+          "owner": ""
+        },
+        {
+          "address": "2473 5 SHILLINGS RD",
+          "owner": ""
+        },
+        {
+          "address": "3011 MILL ISLAND PKWY",
+          "owner": ""
+        },
+        {
+          "address": "356 PROSPECT BLVD",
+          "owner": ""
+        },
+        {
+          "address": "600A TANEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "7936 WORMANS MILL RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "15 S COURT ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "129A WILLOWDALE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "110 ALESSANDRA CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "1700 DOGWOOD DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "13 N MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "2 E PATRICK ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "104 PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1900 FIELDSTONE WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique Edition",
+      "addresses": [
+        {
+          "address": "104 PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1592 ANDOVER LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy Edition",
+      "addresses": [
+        {
+          "address": "1900 FIELDSTONE WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "190 THOMAS JOHNSON DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "262 PHEBUS AVE",
+          "owner": ""
+        },
+        {
+          "address": "34 E 5TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1599 CAREY PL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "1035 DULANEY MILL DR",
+          "owner": ""
+        },
+        {
+          "address": "149 CROSSTIMBER WAY",
+          "owner": ""
+        },
+        {
+          "address": "1650B PORTER ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "199 MIDSUMMER DR",
+          "owner": ""
+        },
+        {
+          "address": "30 E 5TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fresh Pick Fruit Stand",
+      "addresses": [
+        {
+          "address": "139 E 6TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "2001 WILLIAM FRANKLIN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1924 TIMBER GROVE RD",
+          "owner": ""
+        },
+        {
+          "address": "3015 PALATINE DR",
+          "owner": ""
+        },
+        {
+          "address": "302 E 4TH ST",
+          "owner": ""
+        },
+        {
+          "address": "609 LEE PL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Hardware Store",
+      "addresses": [
+        {
+          "address": "270 INTERSTATE CIR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1512 N MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "19 N MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "20 E 5TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "819 APACHE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "801C E 8TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "199 MIDSUMMER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "210 BICTON COMMONS DR",
+          "owner": ""
+        },
+        {
+          "address": "810 IVY WY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "1470 DOCKSIDE CT",
+          "owner": ""
+        },
+        {
+          "address": "605 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "821 APACHE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1600 DOGWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2 E 13TH ST",
+          "owner": ""
+        },
+        {
+          "address": "2023 BURNSIDE DR",
+          "owner": ""
+        },
+        {
+          "address": "2802 HOMEWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "475 TILLER ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "117 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1189 SCHAFFER DR",
+          "owner": ""
+        },
+        {
+          "address": "1600 DOGWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2023 BURNSIDE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "101 E 7TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1600 DOGWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2023 BURNSIDE DR",
+          "owner": ""
+        },
+        {
+          "address": "3017A SANCTUARY LN",
+          "owner": ""
+        },
+        {
+          "address": "509 N EAST ST",
+          "owner": ""
+        },
+        {
+          "address": "8021 FIELDSTONE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "104 PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1600 DOGWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2023 BURNSIDE DR",
+          "owner": ""
+        },
+        {
+          "address": "800 SHAWNEE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "1208 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "900 E PATRICK ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "2802 HOMEWOOD DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "127 WILLOWDALE DR",
+          "owner": ""
+        },
+        {
+          "address": "407 DELAWARE RD",
+          "owner": ""
+        },
+        {
+          "address": "6753 DANBROOK CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "102 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "104 PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "167 MIDSUMMER DR",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "101 RECORD ST",
+          "owner": ""
+        },
+        {
+          "address": "104 PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1404 RICKETTS RD",
+          "owner": ""
+        },
+        {
+          "address": "1742 ALGONQUIN RD",
+          "owner": ""
+        },
+        {
+          "address": "1845 LAWNVIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "1908 GLADSTONE ST",
+          "owner": ""
+        },
+        {
+          "address": "1913 GLADSTONE ST",
+          "owner": ""
+        },
+        {
+          "address": "2021 TUSCARORA VALLEY CT",
+          "owner": ""
+        },
+        {
+          "address": "2057 POMONA WAY",
+          "owner": ""
+        },
+        {
+          "address": "2075 POMONA WAY",
+          "owner": ""
+        },
+        {
+          "address": "2109 BATTERY LN",
+          "owner": ""
+        },
+        {
+          "address": "211 SHOREBIRD ST",
+          "owner": ""
+        },
+        {
+          "address": "2116 CAISSON RD",
+          "owner": ""
+        },
+        {
+          "address": "221 SHOREBIRD ST",
+          "owner": ""
+        },
+        {
+          "address": "2371 BEAR DEN RD",
+          "owner": ""
+        },
+        {
+          "address": "2500 OSPREY WAY",
+          "owner": ""
+        },
+        {
+          "address": "2505 OSPREY WAY",
+          "owner": ""
+        },
+        {
+          "address": "2576 BEAR DEN RD",
+          "owner": ""
+        },
+        {
+          "address": "259 SCHAFFER DR",
+          "owner": ""
+        },
+        {
+          "address": "2603 CARRINGTON WAY",
+          "owner": ""
+        },
+        {
+          "address": "2952 MILL ISLAND PKWY",
+          "owner": ""
+        },
+        {
+          "address": "314 UPPER COLLEGE TER",
+          "owner": ""
+        },
+        {
+          "address": "319 E 3RD ST",
+          "owner": ""
+        },
+        {
+          "address": "402 DELAWARE RD",
+          "owner": ""
+        },
+        {
+          "address": "402 SHERMAN AVE",
+          "owner": ""
+        },
+        {
+          "address": "415 LOGAN ST",
+          "owner": ""
+        },
+        {
+          "address": "447 CARROLLTON DR",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "534 EISENHOWER DR",
+          "owner": ""
+        },
+        {
+          "address": "576 BINFORD CT",
+          "owner": ""
+        },
+        {
+          "address": "6703 MT PHILLIP RD",
+          "owner": ""
+        },
+        {
+          "address": "803 GERONIMO DR",
+          "owner": ""
+        },
+        {
+          "address": "804 GERONIMO DR",
+          "owner": ""
+        },
+        {
+          "address": "809 GERONIMO DR",
+          "owner": ""
+        },
+        {
+          "address": "811 GERONIMO DR",
+          "owner": ""
+        },
+        {
+          "address": "815 GERONIMO DR",
+          "owner": ""
+        },
+        {
+          "address": "8330 JORDAN VALLEY WAY",
+          "owner": ""
+        },
+        {
+          "address": "842 CHADWICK CIR",
+          "owner": ""
+        },
+        {
+          "address": "858 AMITY ST",
+          "owner": ""
+        },
+        {
+          "address": "903 RED CEDAR CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "650 RESEARCH DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "801B E 8TH ST",
+          "owner": ""
+        },
+        {
+          "address": "841 SULTAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "1240 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "191 THOMAS JOHNSON DR",
+          "owner": ""
+        },
+        {
+          "address": "1920 TIMBER GROVE RD",
+          "owner": ""
+        },
+        {
+          "address": "2022 TUSCARORA VALLEY CT",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "534 EISENHOWER DR",
+          "owner": ""
+        },
+        {
+          "address": "576 BINFORD CT",
+          "owner": ""
+        },
+        {
+          "address": "6437 JEFFERSON PIKE",
+          "owner": ""
+        },
+        {
+          "address": "6707 JORDAN VALLEY CT",
+          "owner": ""
+        },
+        {
+          "address": "8000 SUNNYBROOK CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "2 E PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "806 MCLENDON DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition",
+      "addresses": [
+        {
+          "address": "309 CHAPEL ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition",
+      "addresses": [
+        {
+          "address": "1477 EDEN DR",
+          "owner": ""
+        },
+        {
+          "address": "1479 EDEN DR",
+          "owner": ""
+        },
+        {
+          "address": "1485 EDEN DR",
+          "owner": ""
+        },
+        {
+          "address": "1900 FIELDSTONE WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "102 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "104 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "1240 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "1320 BOUNDARY PEAK TER",
+          "owner": ""
+        },
+        {
+          "address": "1340 TANEY AVE",
+          "owner": ""
+        },
+        {
+          "address": "1504 TILCO DR",
+          "owner": ""
+        },
+        {
+          "address": "16 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1800 WHEYFIELD DR",
+          "owner": ""
+        },
+        {
+          "address": "1900 FIELDSTONE WAY",
+          "owner": ""
+        },
+        {
+          "address": "1900 SAWMILL CT",
+          "owner": ""
+        },
+        {
+          "address": "1903 FIELDSTONE WAY",
+          "owner": ""
+        },
+        {
+          "address": "1936 FIELDSTONE WAY",
+          "owner": ""
+        },
+        {
+          "address": "199 FAIRFIELD DR",
+          "owner": ""
+        },
+        {
+          "address": "2000 SUMNER DR",
+          "owner": ""
+        },
+        {
+          "address": "2007 COHASSET CT",
+          "owner": ""
+        },
+        {
+          "address": "248 TIMBER VIEW CT",
+          "owner": ""
+        },
+        {
+          "address": "291A BUCHEIMER RD",
+          "owner": ""
+        },
+        {
+          "address": "319 HEATHER RIDGE DR",
+          "owner": ""
+        },
+        {
+          "address": "401 GENESIS LN",
+          "owner": ""
+        },
+        {
+          "address": "401 MCCLELLAN DR",
+          "owner": ""
+        },
+        {
+          "address": "41 E ALL SAINTS ST",
+          "owner": ""
+        },
+        {
+          "address": "424 GENESIS LN",
+          "owner": ""
+        },
+        {
+          "address": "511 GENESIS LN",
+          "owner": ""
+        },
+        {
+          "address": "520 N MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "534 EISENHOWER DR",
+          "owner": ""
+        },
+        {
+          "address": "605 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "606 N MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "611 WINTERSPICE DR",
+          "owner": ""
+        },
+        {
+          "address": "6707 JORDAN VALLEY CT",
+          "owner": ""
+        },
+        {
+          "address": "754 DOGWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "858 AMITY ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "141 PENNSYLVANIA AVE",
+          "owner": ""
+        },
+        {
+          "address": "439 DELAWARE RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "111 HOLLING DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "1003B W 7TH ST",
+          "owner": ""
+        },
+        {
+          "address": "135 CARROLL CREEK WY",
+          "owner": ""
+        },
+        {
+          "address": "1660 BOWMANS FARM RD",
+          "owner": ""
+        },
+        {
+          "address": "2404 COBBLESTONE WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "1142 HOLDEN RD",
+          "owner": ""
+        },
+        {
+          "address": "1207 WILSON PL",
+          "owner": ""
+        },
+        {
+          "address": "27 E 9TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Market",
+      "addresses": [
+        {
+          "address": "201 N MARKET ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "7423 HAYWARD RD",
+          "owner": ""
+        },
+        {
+          "address": "810 IVY WY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "104 PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1922 FAUNA DR",
+          "owner": ""
+        },
+        {
+          "address": "2425 DUNMORE CT",
+          "owner": ""
+        },
+        {
+          "address": "255 ARMENIAN OAK DR",
+          "owner": ""
+        },
+        {
+          "address": "2712 SHEARWATER LN",
+          "owner": ""
+        },
+        {
+          "address": "278 DILL AVE",
+          "owner": ""
+        },
+        {
+          "address": "371 W THORNHILL PL",
+          "owner": ""
+        },
+        {
+          "address": "613 CHAPEL ALY",
+          "owner": ""
+        },
+        {
+          "address": "820 JUBAL WAY",
+          "owner": ""
+        },
+        {
+          "address": "8296 WATERSIDE CT",
+          "owner": ""
+        },
+        {
+          "address": "911 HALLECK DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "399 PINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "841 SULTAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "100 TUSCANNY DR",
+          "owner": ""
+        },
+        {
+          "address": "1460 DOCKSIDE CT",
+          "owner": ""
+        },
+        {
+          "address": "2045 BURNSIDE DR",
+          "owner": ""
+        },
+        {
+          "address": "506 SAGE HEN WY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Old Asylum",
+      "addresses": [
+        {
+          "address": "2001 WILLIAM FRANKLIN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Calla Lily",
+      "addresses": [
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Daisy",
+      "addresses": [
+        {
+          "address": "104 PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "1240 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "150 CROSSTIMBER WAY",
+          "owner": ""
+        },
+        {
+          "address": "150 HARPERS WAY",
+          "owner": ""
+        },
+        {
+          "address": "1922 FAUNA DR",
+          "owner": ""
+        },
+        {
+          "address": "199 FAIRFIELD DR",
+          "owner": ""
+        },
+        {
+          "address": "2 E PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "2069 SPRING RUN CIR",
+          "owner": ""
+        },
+        {
+          "address": "321 E 3RD ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "199 MIDSUMMER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Petunia",
+      "addresses": [
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "20 N COURT ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "102 FIELDPOINTE BLVD",
+          "owner": ""
+        },
+        {
+          "address": "106 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "1240 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "1312 BUTTERFLY LN",
+          "owner": ""
+        },
+        {
+          "address": "534 EISENHOWER DR",
+          "owner": ""
+        },
+        {
+          "address": "8000 SUNNYBROOK CT",
+          "owner": ""
+        },
+        {
+          "address": "841 SULTAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "102 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "104 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "18 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "245 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "5A COLLEGE AVE",
+          "owner": ""
+        },
+        {
+          "address": "605 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "409 BRADDOCK AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "405 DELAWARE RD",
+          "owner": ""
+        },
+        {
+          "address": "820 MOTTER AVE",
+          "owner": ""
+        },
+        {
+          "address": "8426 OPOSSUMTOWN PIKE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "3025 STONERS FORD WAY",
+          "owner": ""
+        },
+        {
+          "address": "830 E 16TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Public Pool",
+      "addresses": [
+        {
+          "address": "1000 CARROLL PKWY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pure Pose Yoga",
+      "addresses": [
+        {
+          "address": "1170 W PATRICK ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple Tulip",
+      "addresses": [
+        {
+          "address": "150 CROSSTIMBER WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple-White Calla Lily",
+      "addresses": [
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "534 EISENHOWER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "1790 AMBER CT",
+          "owner": ""
+        },
+        {
+          "address": "1906 CULEBRA CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "10 E 3RD ST",
+          "owner": ""
+        },
+        {
+          "address": "1020 BUTTERFLY LN",
+          "owner": ""
+        },
+        {
+          "address": "1103 SPRING RUN CT",
+          "owner": ""
+        },
+        {
+          "address": "1460 DOCKSIDE CT",
+          "owner": ""
+        },
+        {
+          "address": "1702 EVANSBERRY DR",
+          "owner": ""
+        },
+        {
+          "address": "1900 SAWMILL CT",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "583 PRIMUS CT",
+          "owner": ""
+        },
+        {
+          "address": "604 EISENHOWER DR",
+          "owner": ""
+        },
+        {
+          "address": "800 BOND ST",
+          "owner": ""
+        },
+        {
+          "address": "8338 JORDAN VALLEY WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Tulip",
+      "addresses": [
+        {
+          "address": "150 CROSSTIMBER WAY",
+          "owner": ""
+        },
+        {
+          "address": "1900 FIELDSTONE WAY",
+          "owner": ""
+        },
+        {
+          "address": "2000 ROSECRANS CT",
+          "owner": ""
+        },
+        {
+          "address": "201 HARPERS WAY",
+          "owner": ""
+        },
+        {
+          "address": "204 ABRECHT PL",
+          "owner": ""
+        },
+        {
+          "address": "291A BUCHEIMER RD",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "1470 DOCKSIDE CT",
+          "owner": ""
+        },
+        {
+          "address": "199 MIDSUMMER DR",
+          "owner": ""
+        },
+        {
+          "address": "21 N COURT ST",
+          "owner": ""
+        },
+        {
+          "address": "210 BICTON COMMONS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "6753 DANBROOK CT",
+          "owner": ""
+        },
+        {
+          "address": "6803 AMELANO DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "104 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "1904 MIDDLEFIELD CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "1211 OAKWOOD DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "509 HOLLYBERRY WY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 4x4",
+      "addresses": [
+        {
+          "address": "443 CARROLLTON DR",
+          "owner": ""
+        },
+        {
+          "address": "447 CARROLLTON DR",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sparklet Refinery",
+      "addresses": [
+        {
+          "address": "6706 JORDAN VALLEY CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sports Courts",
+      "addresses": [
+        {
+          "address": "605 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sunflower",
+      "addresses": [
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "1011 GREYSTONE DR",
+          "owner": ""
+        },
+        {
+          "address": "108 BYTE DR",
+          "owner": ""
+        },
+        {
+          "address": "1299 CROPS WAY",
+          "owner": ""
+        },
+        {
+          "address": "414 PINE AVE",
+          "owner": ""
+        },
+        {
+          "address": "5913 BUTTERFLY LN",
+          "owner": ""
+        },
+        {
+          "address": "811 STRATFORD WAY",
+          "owner": ""
+        },
+        {
+          "address": "901 N EAST ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "50 MCCAIN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Swiggly Soda Shop",
+      "addresses": [
+        {
+          "address": "110 PINE AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Crooked Cod",
+      "addresses": [
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Golden Vault Bank",
+      "addresses": [
+        {
+          "address": "217 ROCKWELL TER",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "199 MIDSUMMER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "199 MIDSUMMER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "102 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "1240 W PATRICK ST",
+          "owner": ""
+        },
+        {
+          "address": "8330 JORDAN VALLEY WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "1920 TIMBER GROVE RD",
+          "owner": ""
+        },
+        {
+          "address": "2009 COHASSET CT",
+          "owner": ""
+        },
+        {
+          "address": "201 HARPERS WAY",
+          "owner": ""
+        },
+        {
+          "address": "204 ABRECHT PL",
+          "owner": ""
+        },
+        {
+          "address": "255 ARMENIAN OAK DR",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "6707 JORDAN VALLEY CT",
+          "owner": ""
+        },
+        {
+          "address": "8 HORIZON DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Rose",
+      "addresses": [
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "1900 SAWMILL CT",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Tulip",
+      "addresses": [
+        {
+          "address": "150 CROSSTIMBER WAY",
+          "owner": ""
+        },
+        {
+          "address": "1900 FIELDSTONE WAY",
+          "owner": ""
+        },
+        {
+          "address": "2022 TUSCARORA VALLEY CT",
+          "owner": ""
+        },
+        {
+          "address": "291A BUCHEIMER RD",
+          "owner": ""
+        },
+        {
+          "address": "534 EISENHOWER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Calla Lily",
+      "addresses": [
+        {
+          "address": "104 PIPE MEADOW WAY",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "101 RECORD ST",
+          "owner": ""
+        },
+        {
+          "address": "1312 BUTTERFLY LN",
+          "owner": ""
+        },
+        {
+          "address": "137 E 6TH ST",
+          "owner": ""
+        },
+        {
+          "address": "150 CROSSTIMBER WAY",
+          "owner": ""
+        },
+        {
+          "address": "1923 FIELDSTONE WAY",
+          "owner": ""
+        },
+        {
+          "address": "201 HARPERS WAY",
+          "owner": ""
+        },
+        {
+          "address": "2022 TUSCARORA VALLEY CT",
+          "owner": ""
+        },
+        {
+          "address": "2069 SPRING RUN CIR",
+          "owner": ""
+        },
+        {
+          "address": "211 NORVA AVE",
+          "owner": ""
+        },
+        {
+          "address": "339 E 3RD ST",
+          "owner": ""
+        },
+        {
+          "address": "507 E CHURCH ST",
+          "owner": ""
+        },
+        {
+          "address": "520 N MARKET ST",
+          "owner": ""
+        },
+        {
+          "address": "6811 FALSTONE DR",
+          "owner": ""
+        }
+      ]
+    }
+  ]
+}

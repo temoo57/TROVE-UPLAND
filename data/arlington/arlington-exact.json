@@ -1,0 +1,4620 @@
+{
+  "id": "arlington",
+  "name": "Arlington",
+  "buildings": [
+    {
+      "name": "Antique Store",
+      "addresses": [
+        {
+          "address": "2606 WESTRIDGE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "101 HIDALGO LN",
+          "owner": ""
+        },
+        {
+          "address": "2328 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "951 W INTERSTATE 20 STE 101",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "109 PARKVIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "111 W LAVENDER LN",
+          "owner": ""
+        },
+        {
+          "address": "1400 WYNN TER",
+          "owner": ""
+        },
+        {
+          "address": "1510 MILLBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "1700 E PIONEER PKWY STE 186",
+          "owner": ""
+        },
+        {
+          "address": "1900 GLENHAVEN ST",
+          "owner": ""
+        },
+        {
+          "address": "2009 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "2011 ROCKCREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "2012 WOODS DR",
+          "owner": ""
+        },
+        {
+          "address": "2111 MONACO DR",
+          "owner": ""
+        },
+        {
+          "address": "2112 SOUTHRIDGE DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2402 CATALO LN",
+          "owner": ""
+        },
+        {
+          "address": "2448 LIMESTONE DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "2503 CARRIAGE PL",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "401 DURHAM DR",
+          "owner": ""
+        },
+        {
+          "address": "514 N GREAT SOUTHWEST PKWY",
+          "owner": ""
+        },
+        {
+          "address": "980 MEADOW OAKS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "1404 KELLY TER",
+          "owner": ""
+        },
+        {
+          "address": "1832 KENT DR",
+          "owner": ""
+        },
+        {
+          "address": "2012 MELISSA ST",
+          "owner": ""
+        },
+        {
+          "address": "2014 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "2109 S CENTER ST",
+          "owner": ""
+        },
+        {
+          "address": "2146 KNOLL CREST DR",
+          "owner": ""
+        },
+        {
+          "address": "2206 E MITCHELL ST",
+          "owner": ""
+        },
+        {
+          "address": "2314 LANDSHIRE DR",
+          "owner": ""
+        },
+        {
+          "address": "300 HUMMINGBIRD LN",
+          "owner": ""
+        },
+        {
+          "address": "3416 MAYFLOWER CT",
+          "owner": ""
+        },
+        {
+          "address": "512 LYNDA LN",
+          "owner": ""
+        },
+        {
+          "address": "6207 AMICABLE DR",
+          "owner": ""
+        },
+        {
+          "address": "715 N HUNTERS GLEN CIR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "1834 RUTH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Avocado Tree",
+      "addresses": [
+        {
+          "address": "2011 ROCKCREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2328 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3709 GEORGETOWN ST",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "801 HIGHLANDER BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "1203 WAKEFIELD DR",
+          "owner": ""
+        },
+        {
+          "address": "1411 KITTY HAWK DR",
+          "owner": ""
+        },
+        {
+          "address": "1509 ROSEWOOD LN",
+          "owner": ""
+        },
+        {
+          "address": "1521 LACKLAND ST",
+          "owner": ""
+        },
+        {
+          "address": "2006 E DIVISION ST",
+          "owner": ""
+        },
+        {
+          "address": "2223 WESTYORK DR",
+          "owner": ""
+        },
+        {
+          "address": "3211 GREENBROOK DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1010 CARLA CT",
+          "owner": ""
+        },
+        {
+          "address": "1103 COKE DR",
+          "owner": ""
+        },
+        {
+          "address": "1120 W ARBROOK BLVD",
+          "owner": ""
+        },
+        {
+          "address": "2006 E DIVISION ST",
+          "owner": ""
+        },
+        {
+          "address": "2020 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "1311 COKE DR",
+          "owner": ""
+        },
+        {
+          "address": "1536 CONNALLY TER",
+          "owner": ""
+        },
+        {
+          "address": "1711 HOMEMAKER HILLS DR",
+          "owner": ""
+        },
+        {
+          "address": "1831 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "1902 GALAHAD LN",
+          "owner": ""
+        },
+        {
+          "address": "2001 GUINEVERE ST",
+          "owner": ""
+        },
+        {
+          "address": "2009 MONACO CT",
+          "owner": ""
+        },
+        {
+          "address": "2338 SUNFLOWER DR",
+          "owner": ""
+        },
+        {
+          "address": "4001 SCOTS LEGACY DR",
+          "owner": ""
+        },
+        {
+          "address": "910 BELVEDERE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Barn & Nobles",
+      "addresses": [
+        {
+          "address": "5601 GLACIER LAKE DR",
+          "owner": ""
+        },
+        {
+          "address": "605 PINE MEADOW CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Basketball court",
+      "addresses": [
+        {
+          "address": "920 113TH ST STE A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Begonia Rex",
+      "addresses": [
+        {
+          "address": "1110 E MITCHELL ST",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Big Fish Balls",
+      "addresses": [
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Birch Tree",
+      "addresses": [
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bird Of Paradise",
+      "addresses": [
+        {
+          "address": "3709 GEORGETOWN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Black Cat Curiosities Shop",
+      "addresses": [
+        {
+          "address": "2800 AVENUE E E",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Block & Beans Coffee",
+      "addresses": [
+        {
+          "address": "2800 AVENUE E E",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2330 IDLEWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "1309 RAMBLER RD",
+          "owner": ""
+        },
+        {
+          "address": "205 S COLLINS ST",
+          "owner": ""
+        },
+        {
+          "address": "3800 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "737 N GREAT SOUTHWEST PKWY",
+          "owner": ""
+        },
+        {
+          "address": "820 E MAYFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "820 STATION DR STE 126122",
+          "owner": ""
+        },
+        {
+          "address": "912 FORRESTAL DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "1612 DANIEL DR",
+          "owner": ""
+        },
+        {
+          "address": "2327 BUSCH DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "3501 LLANO TRL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bougainvillea",
+      "addresses": [
+        {
+          "address": "2330 IDLEWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "841 HEINZ WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "1524 ARBOR LN",
+          "owner": ""
+        },
+        {
+          "address": "1600 E PIONEER PKWY STE 500",
+          "owner": ""
+        },
+        {
+          "address": "2012 WOODS DR",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2319 SPRINGRIDGE DR",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3709 GEORGETOWN ST",
+          "owner": ""
+        },
+        {
+          "address": "714 BORDER PL",
+          "owner": ""
+        },
+        {
+          "address": "980 MEADOW OAKS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Burger Pavilion",
+      "addresses": [
+        {
+          "address": "1097 AVENUE R",
+          "owner": ""
+        },
+        {
+          "address": "924 111TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "1001 BELEMEADE ST",
+          "owner": ""
+        },
+        {
+          "address": "1230 FLORIDA DR",
+          "owner": ""
+        },
+        {
+          "address": "1307 CLOUDCROFT DR",
+          "owner": ""
+        },
+        {
+          "address": "1401 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "1508 PAISLEY DR",
+          "owner": ""
+        },
+        {
+          "address": "1728 FLORENCE ST",
+          "owner": ""
+        },
+        {
+          "address": "1801 E ARKANSAS LN",
+          "owner": ""
+        },
+        {
+          "address": "1804 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "1807 NEW YORK AVE",
+          "owner": ""
+        },
+        {
+          "address": "1820 BROOKVIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "1831 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "1832 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "1914 KIMBERLY DR",
+          "owner": ""
+        },
+        {
+          "address": "2001 GUINEVERE ST",
+          "owner": ""
+        },
+        {
+          "address": "2006 E DIVISION ST",
+          "owner": ""
+        },
+        {
+          "address": "2012 WOODS DR",
+          "owner": ""
+        },
+        {
+          "address": "2025 MELISSA ST",
+          "owner": ""
+        },
+        {
+          "address": "2046 SHEPHERDS GLEN LN",
+          "owner": ""
+        },
+        {
+          "address": "210 WOODED GLEN CT",
+          "owner": ""
+        },
+        {
+          "address": "2101 BRADFORD DR",
+          "owner": ""
+        },
+        {
+          "address": "211 MILL CREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "2121 KIMBERLY DR",
+          "owner": ""
+        },
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "2206 E MITCHELL ST",
+          "owner": ""
+        },
+        {
+          "address": "2309 SKYLARK DR",
+          "owner": ""
+        },
+        {
+          "address": "2311 NEWBURY DR",
+          "owner": ""
+        },
+        {
+          "address": "2318 CHAPEL HILL LN",
+          "owner": ""
+        },
+        {
+          "address": "2319 SPRINGRIDGE DR",
+          "owner": ""
+        },
+        {
+          "address": "2327 BUSCH DR",
+          "owner": ""
+        },
+        {
+          "address": "2393 S COLLINS ST",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "2530 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "3000 DANIEL DR",
+          "owner": ""
+        },
+        {
+          "address": "3001 S COOPER ST # A",
+          "owner": ""
+        },
+        {
+          "address": "3006 PLEASANT VALLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "306 ARNOLD AVE",
+          "owner": ""
+        },
+        {
+          "address": "3132 SAN FRANDO DR",
+          "owner": ""
+        },
+        {
+          "address": "3306 ANDREA DR",
+          "owner": ""
+        },
+        {
+          "address": "3400 PLEASANT VALLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "3420 RALL CT",
+          "owner": ""
+        },
+        {
+          "address": "3800 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "4005 CEDAR CREEK CT",
+          "owner": ""
+        },
+        {
+          "address": "401 W ARBROOK BLVD",
+          "owner": ""
+        },
+        {
+          "address": "617 111TH ST",
+          "owner": ""
+        },
+        {
+          "address": "714 BORDER PL",
+          "owner": ""
+        },
+        {
+          "address": "806 ALETA ST",
+          "owner": ""
+        },
+        {
+          "address": "809 BOWIE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "1016 E MITCHELL ST",
+          "owner": ""
+        },
+        {
+          "address": "2422 S PLEASANT CIR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Candy shop",
+      "addresses": [
+        {
+          "address": "3623 CHAMBERLAND DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Car Rental",
+      "addresses": [
+        {
+          "address": "1901 E MITCHELL ST",
+          "owner": ""
+        },
+        {
+          "address": "3005 S COOPER ST",
+          "owner": ""
+        },
+        {
+          "address": "6902 CADILLAC BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "101 HIDALGO LN",
+          "owner": ""
+        },
+        {
+          "address": "123 KINGS ROW ST",
+          "owner": ""
+        },
+        {
+          "address": "1307 WILDWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2117 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2121 KIMBERLY DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "2511 REEVER ST",
+          "owner": ""
+        },
+        {
+          "address": "2801 SEQUOIA LN",
+          "owner": ""
+        },
+        {
+          "address": "2808 BILLY B AVE",
+          "owner": ""
+        },
+        {
+          "address": "4001 SCOTS LEGACY DR",
+          "owner": ""
+        },
+        {
+          "address": "430 STONECREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "515 OVERHILL DR",
+          "owner": ""
+        },
+        {
+          "address": "703 CONNALLY TER",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "1508 E TIMBERVIEW LN",
+          "owner": ""
+        },
+        {
+          "address": "1806 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "2006 E DIVISION ST",
+          "owner": ""
+        },
+        {
+          "address": "218 VOLUNTEER DR",
+          "owner": ""
+        },
+        {
+          "address": "2441 E TIMBERVIEW LN",
+          "owner": ""
+        },
+        {
+          "address": "3000 DANIEL DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Circus",
+      "addresses": [
+        {
+          "address": "700 E ARKANSAS LN",
+          "owner": ""
+        },
+        {
+          "address": "920 113TH ST STE A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "820 E MAYFIELD RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Clinic",
+      "addresses": [
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "3401 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "1312 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "1906 GREEN APPLE LN",
+          "owner": ""
+        },
+        {
+          "address": "1906 JUBILEE TRL",
+          "owner": ""
+        },
+        {
+          "address": "1908 LEACREST ST",
+          "owner": ""
+        },
+        {
+          "address": "1923 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "3605 DANIEL DR",
+          "owner": ""
+        },
+        {
+          "address": "4001 SCOTS LEGACY DR",
+          "owner": ""
+        },
+        {
+          "address": "403 COLGATE CT",
+          "owner": ""
+        },
+        {
+          "address": "415 CURTIS MATHES WAY",
+          "owner": ""
+        },
+        {
+          "address": "603 CAVENDISH DR",
+          "owner": ""
+        },
+        {
+          "address": "631 106TH ST",
+          "owner": ""
+        },
+        {
+          "address": "710 IRISH GLEN DR",
+          "owner": ""
+        },
+        {
+          "address": "712 N BOWEN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1018 DAWNVIEW ST",
+          "owner": ""
+        },
+        {
+          "address": "1321 MARKUM GATE WAY STE 200",
+          "owner": ""
+        },
+        {
+          "address": "1402 HEREFORD DR",
+          "owner": ""
+        },
+        {
+          "address": "1426 MOORE TER",
+          "owner": ""
+        },
+        {
+          "address": "1912 GLENCREST CIR",
+          "owner": ""
+        },
+        {
+          "address": "2012 WOODS DR",
+          "owner": ""
+        },
+        {
+          "address": "2100 REEVER ST",
+          "owner": ""
+        },
+        {
+          "address": "2103 GLENHAVEN ST",
+          "owner": ""
+        },
+        {
+          "address": "2126 GLENHAVEN ST",
+          "owner": ""
+        },
+        {
+          "address": "2309 SKYLARK DR",
+          "owner": ""
+        },
+        {
+          "address": "2700 LEIGH ANN LN",
+          "owner": ""
+        },
+        {
+          "address": "2703 CARTER DR",
+          "owner": ""
+        },
+        {
+          "address": "2800 OZARK DR",
+          "owner": ""
+        },
+        {
+          "address": "2816 BLACKWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "413 LYNDA LN",
+          "owner": ""
+        },
+        {
+          "address": "820 STATION DR STE 126122",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Community Center",
+      "addresses": [
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Cornerstone Barbershop",
+      "addresses": [
+        {
+          "address": "3801 LAKE POWELL DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "401 W ARBROOK BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "3001 GREEN VALLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "3661 HUNTERS GLEN CIR",
+          "owner": ""
+        },
+        {
+          "address": "3709 GEORGETOWN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "DMV",
+      "addresses": [
+        {
+          "address": "1801 E ARKANSAS LN",
+          "owner": ""
+        },
+        {
+          "address": "3641 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "1201 E LOVERS LN",
+          "owner": ""
+        },
+        {
+          "address": "1802 EDNA ST",
+          "owner": ""
+        },
+        {
+          "address": "1933 MELROSE ST",
+          "owner": ""
+        },
+        {
+          "address": "2006 E DIVISION ST",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "2514 JO LYN LN",
+          "owner": ""
+        },
+        {
+          "address": "2621 S CENTER ST",
+          "owner": ""
+        },
+        {
+          "address": "4125 CORY LEE CT",
+          "owner": ""
+        },
+        {
+          "address": "804 PIN OAK LN",
+          "owner": ""
+        },
+        {
+          "address": "820 E MAYFIELD RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Delicatessen shop",
+      "addresses": [
+        {
+          "address": "3505 LAKE PONTCHARTRAIN DR",
+          "owner": ""
+        },
+        {
+          "address": "711 THOMAS CHAPEL DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "3300 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Department store",
+      "addresses": [
+        {
+          "address": "2001 DESIGN RD",
+          "owner": ""
+        },
+        {
+          "address": "401 W ARBROOK BLVD",
+          "owner": ""
+        },
+        {
+          "address": "920 113TH ST STE A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dollar Store",
+      "addresses": [
+        {
+          "address": "120 PARKWOOD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2001 MONACO DR",
+          "owner": ""
+        },
+        {
+          "address": "2335 SUNFLOWER DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dry Cleaner",
+      "addresses": [
+        {
+          "address": "1728 FLORENCE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "1101 E ARBROOK BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1306 E TUCKER BLVD",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "3211 GREENBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "714 BORDER PL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop Edition",
+      "addresses": [
+        {
+          "address": "2328 E PARK ROW DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant Edition",
+      "addresses": [
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "3603 LAKE POWELL DR",
+          "owner": ""
+        },
+        {
+          "address": "3800 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "605 PINE MEADOW CT",
+          "owner": ""
+        },
+        {
+          "address": "611 PORTOFINO DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique Edition",
+      "addresses": [
+        {
+          "address": "1413 CREEKFORD DR",
+          "owner": ""
+        },
+        {
+          "address": "1504 E LOVERS LN",
+          "owner": ""
+        },
+        {
+          "address": "1821 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "1825 S FIELDER RD",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "5801 WATERVIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "605 PINE MEADOW CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store Edition",
+      "addresses": [
+        {
+          "address": "2223 WESTYORK DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "605 PINE MEADOW CT",
+          "owner": ""
+        },
+        {
+          "address": "611 PORTOFINO DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Money Exchange",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon Edition",
+      "addresses": [
+        {
+          "address": "3603 LAKE POWELL DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy Edition",
+      "addresses": [
+        {
+          "address": "2121 E MITCHELL ST",
+          "owner": ""
+        },
+        {
+          "address": "2223 WESTYORK DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "951 W INTERSTATE 20 STE 101",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "3603 LAKE POWELL DR",
+          "owner": ""
+        },
+        {
+          "address": "4410 MURWICK DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Yeehaw Outfitters Edition",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Electronic Store",
+      "addresses": [
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "2530 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "790 AT&T WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "204 VOLUNTEER DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3800 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Euro Hot Dog Kiosk",
+      "addresses": [
+        {
+          "address": "3320 E RANDOL MILL RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Farmers Market",
+      "addresses": [
+        {
+          "address": "951 W INTERSTATE 20 STE 101",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "124 MILL CREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "1527 TWIN POST DR",
+          "owner": ""
+        },
+        {
+          "address": "1700 E PIONEER PKWY STE 186",
+          "owner": ""
+        },
+        {
+          "address": "2003 SKYLARK DR",
+          "owner": ""
+        },
+        {
+          "address": "208 W RANDOL MILL RD",
+          "owner": ""
+        },
+        {
+          "address": "2107 VISTA RIDGE CT",
+          "owner": ""
+        },
+        {
+          "address": "2301 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "401 W ARBROOK BLVD",
+          "owner": ""
+        },
+        {
+          "address": "501 HILLCREST DR",
+          "owner": ""
+        },
+        {
+          "address": "6210 MILLWOOD CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station Headquarters",
+      "addresses": [
+        {
+          "address": "304 HIGHRIDGE DR",
+          "owner": ""
+        },
+        {
+          "address": "401 W ARBROOK BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "1801 E ARKANSAS LN",
+          "owner": ""
+        },
+        {
+          "address": "2309 OVERLAND LN",
+          "owner": ""
+        },
+        {
+          "address": "2319 SPRINGRIDGE DR",
+          "owner": ""
+        },
+        {
+          "address": "700 HILLCREST DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "1109 HICKORY HILL DR",
+          "owner": ""
+        },
+        {
+          "address": "5207 FIREWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "6009 HONEYTREE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gingerbread Bakery",
+      "addresses": [
+        {
+          "address": "514 N GREAT SOUTHWEST PKWY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "1008 WILDWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "1205 ANDREWS ST",
+          "owner": ""
+        },
+        {
+          "address": "1219 MOORE TER",
+          "owner": ""
+        },
+        {
+          "address": "2001 FOXCROFT LN",
+          "owner": ""
+        },
+        {
+          "address": "2310 PENNINGTON DR",
+          "owner": ""
+        },
+        {
+          "address": "2400 OZARK DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "High School",
+      "addresses": [
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "501 JACKSON SQUARE DR",
+          "owner": ""
+        },
+        {
+          "address": "701 106TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "2019 COOPER CORNER CIR",
+          "owner": ""
+        },
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "501 JACKSON SQUARE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "1401 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "1817 MEADOW LN",
+          "owner": ""
+        },
+        {
+          "address": "2006 E DIVISION ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "1307 CLOUDCROFT DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3000 CAMBRIDGE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "401 W ARBROOK BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Junior College",
+      "addresses": [
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "1112 ANDREWS ST",
+          "owner": ""
+        },
+        {
+          "address": "1307 CLOUDCROFT DR",
+          "owner": ""
+        },
+        {
+          "address": "206 HANCOCK ST",
+          "owner": ""
+        },
+        {
+          "address": "211 MILL CREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "1602 SKYLARK DR",
+          "owner": ""
+        },
+        {
+          "address": "1820 BEVER BLVD",
+          "owner": ""
+        },
+        {
+          "address": "2327 BUSCH DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "1727 BIGGS TER",
+          "owner": ""
+        },
+        {
+          "address": "2101 BRADFORD DR",
+          "owner": ""
+        },
+        {
+          "address": "2311 NEWBURY DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "3211 GREENBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "424 DARLENE LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "1307 CLOUDCROFT DR",
+          "owner": ""
+        },
+        {
+          "address": "1801 E ARKANSAS LN",
+          "owner": ""
+        },
+        {
+          "address": "235 W TIMBERVIEW LN",
+          "owner": ""
+        },
+        {
+          "address": "3211 GREENBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "3800 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "621 CIRCLE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "1206 GLYNN OAKS DR",
+          "owner": ""
+        },
+        {
+          "address": "1503 GLYNN OAKS DR",
+          "owner": ""
+        },
+        {
+          "address": "1602 SKYLARK DR",
+          "owner": ""
+        },
+        {
+          "address": "1801 E ARKANSAS LN",
+          "owner": ""
+        },
+        {
+          "address": "1829 JOCYLE ST",
+          "owner": ""
+        },
+        {
+          "address": "1907 S COOPER ST",
+          "owner": ""
+        },
+        {
+          "address": "2104 GREEN APPLE LN",
+          "owner": ""
+        },
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "2319 SPRINGRIDGE DR",
+          "owner": ""
+        },
+        {
+          "address": "2412 OZARK DR",
+          "owner": ""
+        },
+        {
+          "address": "2709 BARRINGTON PL",
+          "owner": ""
+        },
+        {
+          "address": "2726 SHERRY ST",
+          "owner": ""
+        },
+        {
+          "address": "3402 WINTERGREEN CT",
+          "owner": ""
+        },
+        {
+          "address": "3800 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "424 DARLENE LN",
+          "owner": ""
+        },
+        {
+          "address": "507 KELLY TER",
+          "owner": ""
+        },
+        {
+          "address": "841 HEINZ WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "1816 WICKERSHAM DR",
+          "owner": ""
+        },
+        {
+          "address": "2118 GREENWAY ST",
+          "owner": ""
+        },
+        {
+          "address": "2223 WESTYORK DR",
+          "owner": ""
+        },
+        {
+          "address": "2311 NEWBURY DR",
+          "owner": ""
+        },
+        {
+          "address": "2319 SPRINGRIDGE DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 ASHBURY DR",
+          "owner": ""
+        },
+        {
+          "address": "3001 GREEN VALLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "3211 GREENBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "3315 JAKES DR",
+          "owner": ""
+        },
+        {
+          "address": "3800 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "1602 SKYLARK DR",
+          "owner": ""
+        },
+        {
+          "address": "2206 E MITCHELL ST",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "1229 ALISA LN",
+          "owner": ""
+        },
+        {
+          "address": "1602 SKYLARK DR",
+          "owner": ""
+        },
+        {
+          "address": "1906 GREEN APPLE LN",
+          "owner": ""
+        },
+        {
+          "address": "2206 E MITCHELL ST",
+          "owner": ""
+        },
+        {
+          "address": "2609 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "3800 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "603 CAVENDISH DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Court house",
+      "addresses": [
+        {
+          "address": "501 JACKSON SQUARE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Electronic store",
+      "addresses": [
+        {
+          "address": "2001 DESIGN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "1700 E PIONEER PKWY STE 186",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "1312 COKE DR",
+          "owner": ""
+        },
+        {
+          "address": "2019 COOPER CORNER CIR",
+          "owner": ""
+        },
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "3514 GREEN HILL DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "1104 BURGESS CT",
+          "owner": ""
+        },
+        {
+          "address": "1524 ARBOR LN",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2413 STONEGATE ST",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "2909 E ARKANSAS LN",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "919 CEDAR SPRINGS TER",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "101 HIDALGO LN",
+          "owner": ""
+        },
+        {
+          "address": "1010 CARLA CT",
+          "owner": ""
+        },
+        {
+          "address": "1051 W INTERSTATE 20",
+          "owner": ""
+        },
+        {
+          "address": "109 KAREN CT",
+          "owner": ""
+        },
+        {
+          "address": "109 PARKVIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "1206 E INWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "1209 COKE DR",
+          "owner": ""
+        },
+        {
+          "address": "1303 E ABRAM ST",
+          "owner": ""
+        },
+        {
+          "address": "1509 E LOVERS LN",
+          "owner": ""
+        },
+        {
+          "address": "1524 ARBOR LN",
+          "owner": ""
+        },
+        {
+          "address": "1600 E TUCKER BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1900 GLENHAVEN ST",
+          "owner": ""
+        },
+        {
+          "address": "2008 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "2009 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "2103 JEANNETTE CT",
+          "owner": ""
+        },
+        {
+          "address": "2226 SHARPSHIRE LN",
+          "owner": ""
+        },
+        {
+          "address": "227 SPRINGPARK DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2408 REEVER ST",
+          "owner": ""
+        },
+        {
+          "address": "2703 WESTWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2705 MARTSY CT",
+          "owner": ""
+        },
+        {
+          "address": "2744 SAINT GEORGE PL",
+          "owner": ""
+        },
+        {
+          "address": "2816 MARQUIS CIR W",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "2908 WESTLAKE CT",
+          "owner": ""
+        },
+        {
+          "address": "301 S COLLINS ST",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3404 KIPLING CT",
+          "owner": ""
+        },
+        {
+          "address": "3406 MAYHILL CT",
+          "owner": ""
+        },
+        {
+          "address": "3408 AVENUE F",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "3709 GEORGETOWN ST",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "416 E LAVENDER LN",
+          "owner": ""
+        },
+        {
+          "address": "501 SALEM DR",
+          "owner": ""
+        },
+        {
+          "address": "509 HIGHLAND DR",
+          "owner": ""
+        },
+        {
+          "address": "700 E SOUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "800 LYNNFIELD DR",
+          "owner": ""
+        },
+        {
+          "address": "900 FORRESTAL DR",
+          "owner": ""
+        },
+        {
+          "address": "912 NEWTON ST",
+          "owner": ""
+        },
+        {
+          "address": "919 CEDAR SPRINGS TER",
+          "owner": ""
+        },
+        {
+          "address": "920 113TH ST STE A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lemon Tree",
+      "addresses": [
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2328 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "4007 ORCHARD HILL DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lilac",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Local Brewery",
+      "addresses": [
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "820 E MAYFIELD RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2905 GALLERIA DR STE 108",
+          "owner": ""
+        },
+        {
+          "address": "3320 E RANDOL MILL RD",
+          "owner": ""
+        },
+        {
+          "address": "3900 NEW YORK AVE",
+          "owner": ""
+        },
+        {
+          "address": "711 HIGHLANDER BLVD",
+          "owner": ""
+        },
+        {
+          "address": "790 AT&T WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Zenith Terminal",
+      "addresses": [
+        {
+          "address": "2071 E DIVISION ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "2311 SPRINGRIDGE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "1012 ROSS TRL",
+          "owner": ""
+        },
+        {
+          "address": "109 PARKVIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "1247 ALISA LN",
+          "owner": ""
+        },
+        {
+          "address": "1600 E PIONEER PKWY STE 500",
+          "owner": ""
+        },
+        {
+          "address": "1700 E PIONEER PKWY STE 186",
+          "owner": ""
+        },
+        {
+          "address": "1908 LEACREST ST",
+          "owner": ""
+        },
+        {
+          "address": "1914 BRIAR MEADOW DR",
+          "owner": ""
+        },
+        {
+          "address": "2012 WOODS DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2319 SPRINGRIDGE DR",
+          "owner": ""
+        },
+        {
+          "address": "2705 MARTSY CT",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3404 KIPLING CT",
+          "owner": ""
+        },
+        {
+          "address": "3408 PLEASANT VALLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "416 CIRCLE DR",
+          "owner": ""
+        },
+        {
+          "address": "626 106TH ST",
+          "owner": ""
+        },
+        {
+          "address": "712 N BOWEN RD",
+          "owner": ""
+        },
+        {
+          "address": "841 MIRABELL CT",
+          "owner": ""
+        },
+        {
+          "address": "919 CEDAR SPRINGS TER",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "3320 E RANDOL MILL RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pier Pressure Fish Market Edition",
+      "addresses": [
+        {
+          "address": "2908 WESTLAKE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "1507 HANOVER DR",
+          "owner": ""
+        },
+        {
+          "address": "611 PORTOFINO DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Shoe Store Edition",
+      "addresses": [
+        {
+          "address": "1514 HILLCREST DR",
+          "owner": ""
+        },
+        {
+          "address": "2310 NEWBURY DR",
+          "owner": ""
+        },
+        {
+          "address": "951 W INTERSTATE 20 STE 101",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "1604 GERALDINE LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "1820 BEVER BLVD",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "611 PORTOFINO DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "1001 BELEMEADE ST",
+          "owner": ""
+        },
+        {
+          "address": "1005 PEGASUS DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "605 PINE MEADOW CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition",
+      "addresses": [
+        {
+          "address": "2019 REEVER ST",
+          "owner": ""
+        },
+        {
+          "address": "2212 REEVER ST",
+          "owner": ""
+        },
+        {
+          "address": "605 PINE MEADOW CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique Edition",
+      "addresses": [
+        {
+          "address": "951 W INTERSTATE 20 STE 101",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Farmer Supply Edition",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2328 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "5906 DEREK ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pawn Shop Edition",
+      "addresses": [
+        {
+          "address": "2328 E PARK ROW DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition",
+      "addresses": [
+        {
+          "address": "1001 BELEMEADE ST",
+          "owner": ""
+        },
+        {
+          "address": "1521 VANDERBILT DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "3211 GREENBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "3424 RAMEY DR",
+          "owner": ""
+        },
+        {
+          "address": "951 W INTERSTATE 20 STE 101",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mall of Upland",
+      "addresses": [
+        {
+          "address": "2019 COOPER CORNER CIR",
+          "owner": ""
+        },
+        {
+          "address": "2800 AVENUE E E",
+          "owner": ""
+        },
+        {
+          "address": "514 N GREAT SOUTHWEST PKWY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "1021 HARRISON AVE",
+          "owner": ""
+        },
+        {
+          "address": "1312 E MITCHELL ST",
+          "owner": ""
+        },
+        {
+          "address": "1524 ARBOR LN",
+          "owner": ""
+        },
+        {
+          "address": "1531 TWIN POST DR",
+          "owner": ""
+        },
+        {
+          "address": "1600 E PIONEER PKWY STE 500",
+          "owner": ""
+        },
+        {
+          "address": "1613 EDEN LN",
+          "owner": ""
+        },
+        {
+          "address": "1622 LACKLAND ST",
+          "owner": ""
+        },
+        {
+          "address": "1700 E PIONEER PKWY STE 186",
+          "owner": ""
+        },
+        {
+          "address": "1710 COTTONWOOD ST",
+          "owner": ""
+        },
+        {
+          "address": "1711 REEVER ST",
+          "owner": ""
+        },
+        {
+          "address": "1808 S CENTER ST",
+          "owner": ""
+        },
+        {
+          "address": "1903 DAYTONA DR",
+          "owner": ""
+        },
+        {
+          "address": "2019 MONACO DR",
+          "owner": ""
+        },
+        {
+          "address": "2115 SKYLARK DR",
+          "owner": ""
+        },
+        {
+          "address": "2158 KNOLL CREST DR",
+          "owner": ""
+        },
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2514 FALLCREEK ST",
+          "owner": ""
+        },
+        {
+          "address": "2912 ASHBURY DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "310 BROADMOOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "3406 MAYHILL CT",
+          "owner": ""
+        },
+        {
+          "address": "3419 DURANGO LN",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "3709 GEORGETOWN ST",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "412 HILLCREST DR",
+          "owner": ""
+        },
+        {
+          "address": "4145 S COOPER ST",
+          "owner": ""
+        },
+        {
+          "address": "416 CIRCLE DR",
+          "owner": ""
+        },
+        {
+          "address": "507 KELLY TER",
+          "owner": ""
+        },
+        {
+          "address": "5710 CHERRYWOOD LN",
+          "owner": ""
+        },
+        {
+          "address": "626 106TH ST",
+          "owner": ""
+        },
+        {
+          "address": "712 N BOWEN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "3211 GREENBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "3302 ANDREA DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Monstera",
+      "addresses": [
+        {
+          "address": "1012 ROSS TRL",
+          "owner": ""
+        },
+        {
+          "address": "1600 E PIONEER PKWY STE 500",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "1505 RAMBLER RD",
+          "owner": ""
+        },
+        {
+          "address": "1925 E ABRAM ST",
+          "owner": ""
+        },
+        {
+          "address": "2100 BARTON DR",
+          "owner": ""
+        },
+        {
+          "address": "2302 W GREEN OAKS BLVD",
+          "owner": ""
+        },
+        {
+          "address": "2513 GILBERT CIR",
+          "owner": ""
+        },
+        {
+          "address": "3209 AVENUE E E",
+          "owner": ""
+        },
+        {
+          "address": "4001 SCOTS LEGACY DR",
+          "owner": ""
+        },
+        {
+          "address": "611 PORTOFINO DR",
+          "owner": ""
+        },
+        {
+          "address": "706 N WATSON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "1109 E INWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "211 MILL CREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "304 HIGHRIDGE DR",
+          "owner": ""
+        },
+        {
+          "address": "401 W ARBROOK BLVD",
+          "owner": ""
+        },
+        {
+          "address": "820 E MAYFIELD RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Headquarters",
+      "addresses": [
+        {
+          "address": "820 E MAYFIELD RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "1433 NATCHES DR",
+          "owner": ""
+        },
+        {
+          "address": "1816 WICKERSHAM DR",
+          "owner": ""
+        },
+        {
+          "address": "218 OVERHILL DR",
+          "owner": ""
+        },
+        {
+          "address": "220 VOLUNTEER DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2307 CATALO LN",
+          "owner": ""
+        },
+        {
+          "address": "2400 LONG RIDGE LN",
+          "owner": ""
+        },
+        {
+          "address": "2709 BARRINGTON PL",
+          "owner": ""
+        },
+        {
+          "address": "3008 PRAIRIE HILL LN",
+          "owner": ""
+        },
+        {
+          "address": "806 ALETA ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nomi Sushi Bar",
+      "addresses": [
+        {
+          "address": "605 PINE MEADOW CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Office Complex",
+      "addresses": [
+        {
+          "address": "3800 E RANDOL MILL RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Change center",
+      "addresses": [
+        {
+          "address": "1801 E ARKANSAS LN",
+          "owner": ""
+        },
+        {
+          "address": "2904 WESTLAKE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "1012 ROSS TRL",
+          "owner": ""
+        },
+        {
+          "address": "1104 BURGESS CT",
+          "owner": ""
+        },
+        {
+          "address": "1120 W ARBROOK BLVD",
+          "owner": ""
+        },
+        {
+          "address": "1210 WOODBROOK ST",
+          "owner": ""
+        },
+        {
+          "address": "1403 SWISS ST",
+          "owner": ""
+        },
+        {
+          "address": "1512 CONNALLY TER",
+          "owner": ""
+        },
+        {
+          "address": "1516 HILLCREST DR",
+          "owner": ""
+        },
+        {
+          "address": "1912 SIDNEY ST",
+          "owner": ""
+        },
+        {
+          "address": "1914 BRIAR MEADOW DR",
+          "owner": ""
+        },
+        {
+          "address": "2003 CLOVERDALE ST",
+          "owner": ""
+        },
+        {
+          "address": "2012 MONACO DR",
+          "owner": ""
+        },
+        {
+          "address": "2104 NORFOLK DR",
+          "owner": ""
+        },
+        {
+          "address": "2120 STONEGATE ST",
+          "owner": ""
+        },
+        {
+          "address": "2168 KNOLL CREST DR",
+          "owner": ""
+        },
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2403 AVONHILL DR",
+          "owner": ""
+        },
+        {
+          "address": "2521 ASHBURY DR",
+          "owner": ""
+        },
+        {
+          "address": "2627 S COOPER ST # C",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3400 QUAIL CREST CT",
+          "owner": ""
+        },
+        {
+          "address": "3402 QUAIL CREST CT",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "5910 SHADY HILL LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Old Asylum",
+      "addresses": [
+        {
+          "address": "1103 HICKORY HILL DR",
+          "owner": ""
+        },
+        {
+          "address": "2604 HIGHGATE DR",
+          "owner": ""
+        },
+        {
+          "address": "804 RED OAK LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Olde Wonder Toys",
+      "addresses": [
+        {
+          "address": "1230 FLORIDA DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Optometrist",
+      "addresses": [
+        {
+          "address": "2006 E DIVISION ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Calla Lily",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2703 WESTWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Daisy",
+      "addresses": [
+        {
+          "address": "1509 E LOVERS LN",
+          "owner": ""
+        },
+        {
+          "address": "1600 E PIONEER PKWY STE 500",
+          "owner": ""
+        },
+        {
+          "address": "1900 GLENHAVEN ST",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3404 KIPLING CT",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "717 CREEK WALK PL",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "1308 COKE DR",
+          "owner": ""
+        },
+        {
+          "address": "1410 CARLA AVE",
+          "owner": ""
+        },
+        {
+          "address": "1724 GRACE ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "1307 CLOUDCROFT DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Petunia",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pickle Ball Courts",
+      "addresses": [
+        {
+          "address": "2800 AVENUE E E",
+          "owner": ""
+        },
+        {
+          "address": "920 113TH ST STE A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "1012 ROSS TRL",
+          "owner": ""
+        },
+        {
+          "address": "109 KAREN CT",
+          "owner": ""
+        },
+        {
+          "address": "1097 AVENUE R",
+          "owner": ""
+        },
+        {
+          "address": "1110 E MITCHELL ST",
+          "owner": ""
+        },
+        {
+          "address": "1420 E MAYFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "1422 TREVINO DR",
+          "owner": ""
+        },
+        {
+          "address": "1524 ARBOR LN",
+          "owner": ""
+        },
+        {
+          "address": "1801 E ARKANSAS LN",
+          "owner": ""
+        },
+        {
+          "address": "1900 GLENHAVEN ST",
+          "owner": ""
+        },
+        {
+          "address": "235 W TIMBERVIEW LN",
+          "owner": ""
+        },
+        {
+          "address": "2415 BROOKDALE DR",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "3709 GEORGETOWN ST",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "4604 MICHELLE DR",
+          "owner": ""
+        },
+        {
+          "address": "514 N GREAT SOUTHWEST PKWY",
+          "owner": ""
+        },
+        {
+          "address": "626 106TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "1926 E TIMBERVIEW LN",
+          "owner": ""
+        },
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2703 WESTWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3900 NEW YORK AVE",
+          "owner": ""
+        },
+        {
+          "address": "901 E INTERSTATE 20",
+          "owner": ""
+        },
+        {
+          "address": "919 CEDAR SPRINGS TER",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "1804 REEVER ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "407 CIRCLE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Planetarium",
+      "addresses": [
+        {
+          "address": "2001 DESIGN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Police Detention center",
+      "addresses": [
+        {
+          "address": "1700 E PIONEER PKWY STE 186",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "1103 E LOVERS LN",
+          "owner": ""
+        },
+        {
+          "address": "1203 HICKORY HILL DR",
+          "owner": ""
+        },
+        {
+          "address": "1304 W LAVENDER LN",
+          "owner": ""
+        },
+        {
+          "address": "2006 E DIVISION ST",
+          "owner": ""
+        },
+        {
+          "address": "2201 SPLENDOR CT",
+          "owner": ""
+        },
+        {
+          "address": "3503 CORINTHIAN CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Private Swim Club",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "1020 GLENWICK LN",
+          "owner": ""
+        },
+        {
+          "address": "1901 S CENTER ST",
+          "owner": ""
+        },
+        {
+          "address": "207 BROADMOOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "3800 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "603 CAVENDISH DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Public Pool",
+      "addresses": [
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "3401 MATLOCK RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pure Pose Yoga",
+      "addresses": [
+        {
+          "address": "1109 VALLEY VIEW DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple Tulip",
+      "addresses": [
+        {
+          "address": "1420 E MAYFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "1700 ARBOR LN",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "919 CEDAR SPRINGS TER",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple-White Calla Lily",
+      "addresses": [
+        {
+          "address": "2009 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "401 W ARBROOK BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ramen Restaurant",
+      "addresses": [
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Recycling center",
+      "addresses": [
+        {
+          "address": "3900 NEW YORK AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Hot Poker",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "1524 ARBOR LN",
+          "owner": ""
+        },
+        {
+          "address": "1910 LACHELLE LN",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "4145 S COOPER ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Tulip",
+      "addresses": [
+        {
+          "address": "2199 OVERBROOK DR",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2510 BUENA VISTA DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "4211 S COOPER ST STE 127",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Royal Nutcracker Shop",
+      "addresses": [
+        {
+          "address": "924 111TH ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "1902 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "1905 WICKERSHAM DR",
+          "owner": ""
+        },
+        {
+          "address": "2006 E DIVISION ST",
+          "owner": ""
+        },
+        {
+          "address": "2107 BRADFORD DR",
+          "owner": ""
+        },
+        {
+          "address": "3800 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "809 SUSAN DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Science Museum",
+      "addresses": [
+        {
+          "address": "2001 DESIGN RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "1230 FLORIDA DR",
+          "owner": ""
+        },
+        {
+          "address": "1900 GLENHAVEN ST",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "1206 E INWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2307 CRIPPLE CREEK DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 FALLCREEK ST",
+          "owner": ""
+        },
+        {
+          "address": "3100 DANIEL DR",
+          "owner": ""
+        },
+        {
+          "address": "3206 MONTIES LN",
+          "owner": ""
+        },
+        {
+          "address": "505 N EAST ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "1506 EDEN LN",
+          "owner": ""
+        },
+        {
+          "address": "1727 CASTLE RD",
+          "owner": ""
+        },
+        {
+          "address": "1900 FORD ST",
+          "owner": ""
+        },
+        {
+          "address": "1904 FORD ST",
+          "owner": ""
+        },
+        {
+          "address": "2805 PLAZA ST",
+          "owner": ""
+        },
+        {
+          "address": "3300 PLEASANT VALLEY LN",
+          "owner": ""
+        },
+        {
+          "address": "3310 ANDREA DR",
+          "owner": ""
+        },
+        {
+          "address": "3624 SPRING MEADOWS DR",
+          "owner": ""
+        },
+        {
+          "address": "3804 BRIDLE PATH LN",
+          "owner": ""
+        },
+        {
+          "address": "408 CENTRAL PARK DR",
+          "owner": ""
+        },
+        {
+          "address": "714 BORDER PL",
+          "owner": ""
+        },
+        {
+          "address": "951 W INTERSTATE 20 STE 101",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "2012 HUNTINGTON DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Soccer Field",
+      "addresses": [
+        {
+          "address": "3201 DALWORTH ST",
+          "owner": ""
+        },
+        {
+          "address": "525 DUNCAN PERRY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 2x2",
+      "addresses": [
+        {
+          "address": "1303 E ABRAM ST",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sod Grass 4x4",
+      "addresses": [
+        {
+          "address": "1303 E ABRAM ST",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "920 113TH ST STE A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Southside Boxing Club",
+      "addresses": [
+        {
+          "address": "1302 COKE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sparklet Refinery",
+      "addresses": [
+        {
+          "address": "817 TIMBERLAKE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sports Courts",
+      "addresses": [
+        {
+          "address": "1915 MERIDIAN ST",
+          "owner": ""
+        },
+        {
+          "address": "2101 DESIGN RD",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "920 113TH ST STE A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Steakhouse",
+      "addresses": [
+        {
+          "address": "3785 S COOPER ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sunflower",
+      "addresses": [
+        {
+          "address": "2005 GLEN CREEK CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "SuperKarts Mini Raceway",
+      "addresses": [
+        {
+          "address": "2900 AVENUE E E",
+          "owner": ""
+        },
+        {
+          "address": "909 DUNCAN PERRY RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "1201 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "121 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "1701 WOODS DR",
+          "owner": ""
+        },
+        {
+          "address": "1731 WOODS DR",
+          "owner": ""
+        },
+        {
+          "address": "2712 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "2825 GALLERIA DR",
+          "owner": ""
+        },
+        {
+          "address": "3400 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "4001 SCOTS LEGACY DR",
+          "owner": ""
+        },
+        {
+          "address": "451 E INTERSTATE 20",
+          "owner": ""
+        },
+        {
+          "address": "501 110TH ST",
+          "owner": ""
+        },
+        {
+          "address": "790 AT&T WAY",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "1321 MARKUM GATE WAY STE 200",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2500 S WATSON RD",
+          "owner": ""
+        },
+        {
+          "address": "3909 S COOPER ST",
+          "owner": ""
+        },
+        {
+          "address": "401 W ARBROOK BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Taco Stand",
+      "addresses": [
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "2703 WESTWOOD DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tennis court",
+      "addresses": [
+        {
+          "address": "920 113TH ST STE A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Escape",
+      "addresses": [
+        {
+          "address": "1230 FLORIDA DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Empanada Kiosk",
+      "addresses": [
+        {
+          "address": "3118 SAN FRANDO DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Curious Cauldron",
+      "addresses": [
+        {
+          "address": "2908 WESTLAKE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Golden Vault Bank",
+      "addresses": [
+        {
+          "address": "2810 AVENUE E E",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "2118 KIMBERLY DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Rocket Cup Cafe",
+      "addresses": [
+        {
+          "address": "3405 WOODFORD DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Sugar Ring Donut Kiosk",
+      "addresses": [
+        {
+          "address": "1230 FLORIDA DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Tipsy Tiki Bar",
+      "addresses": [
+        {
+          "address": "2908 WESTLAKE CT",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Totally Official Cup Flag Stand",
+      "addresses": [
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3320 E RANDOL MILL RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Twisted Pretzel",
+      "addresses": [
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Upland Needle",
+      "addresses": [
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Upland Rodeo",
+      "addresses": [
+        {
+          "address": "1420 E MAYFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "2500 CENTENNIAL DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Upland Y Rec Center",
+      "addresses": [
+        {
+          "address": "2900 AVENUE E E",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "1836 RUTH ST",
+          "owner": ""
+        },
+        {
+          "address": "2817 MARQUIS CIR W",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "1024 LYNDA LN",
+          "owner": ""
+        },
+        {
+          "address": "120 PARKWOOD AVE",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3320 E RANDOL MILL RD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Toy store",
+      "addresses": [
+        {
+          "address": "1320 NORMAN CIR",
+          "owner": ""
+        },
+        {
+          "address": "806 ALETA ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Track & Field Complex",
+      "addresses": [
+        {
+          "address": "2900 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "3800 E ARBROOK BLVD",
+          "owner": ""
+        },
+        {
+          "address": "920 113TH ST STE A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "UPX Mint",
+      "addresses": [
+        {
+          "address": "817 TIMBERLAKE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "University",
+      "addresses": [
+        {
+          "address": "2101 DESIGN RD",
+          "owner": ""
+        },
+        {
+          "address": "501 JACKSON SQUARE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Upland Axes",
+      "addresses": [
+        {
+          "address": "1230 FLORIDA DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Upland Junior High",
+      "addresses": [
+        {
+          "address": "2810 AVENUE E E",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Urgent care center",
+      "addresses": [
+        {
+          "address": "401 W ARBROOK BLVD",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Violets",
+      "addresses": [
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "509 HIGHLAND DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Waffle Home Diner",
+      "addresses": [
+        {
+          "address": "2618 PIN OAK LN",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "109 PARKVIEW DR",
+          "owner": ""
+        },
+        {
+          "address": "1206 E INWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2328 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3404 KIPLING CT",
+          "owner": ""
+        },
+        {
+          "address": "509 HIGHLAND DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "1005 COKE DR",
+          "owner": ""
+        },
+        {
+          "address": "2005 IDA ST",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2627 S COOPER ST # C",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        },
+        {
+          "address": "3709 GEORGETOWN ST",
+          "owner": ""
+        },
+        {
+          "address": "3808 AUTUMN GLEN CT",
+          "owner": ""
+        },
+        {
+          "address": "4000 MATLOCK RD",
+          "owner": ""
+        },
+        {
+          "address": "509 HIGHLAND DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Rose",
+      "addresses": [
+        {
+          "address": "1524 ARBOR LN",
+          "owner": ""
+        },
+        {
+          "address": "2300 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        },
+        {
+          "address": "3408 AVENUE F",
+          "owner": ""
+        },
+        {
+          "address": "3508 HASTINGS DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Tulip",
+      "addresses": [
+        {
+          "address": "1403 SWISS ST",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2510 BUENA VISTA DR",
+          "owner": ""
+        },
+        {
+          "address": "2703 WESTWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "304 FLEETWOOD CT",
+          "owner": ""
+        },
+        {
+          "address": "3406 MAYHILL CT",
+          "owner": ""
+        },
+        {
+          "address": "3709 GEORGETOWN ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Calla Lily",
+      "addresses": [
+        {
+          "address": "1420 E MAYFIELD RD",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2703 WESTWOOD DR",
+          "owner": ""
+        },
+        {
+          "address": "2818 LAKESHORE DR",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "1400 WYNN TER",
+          "owner": ""
+        },
+        {
+          "address": "2101 DESIGN RD",
+          "owner": ""
+        },
+        {
+          "address": "2275 E IH 20",
+          "owner": ""
+        },
+        {
+          "address": "2405 E PARK ROW DR",
+          "owner": ""
+        },
+        {
+          "address": "2416 STONEGATE ST",
+          "owner": ""
+        },
+        {
+          "address": "2514 FALLCREEK ST",
+          "owner": ""
+        },
+        {
+          "address": "310 BROADMOOR AVE",
+          "owner": ""
+        },
+        {
+          "address": "3703 MAXWELL CT",
+          "owner": ""
+        }
+      ]
+    }
+  ]
+}

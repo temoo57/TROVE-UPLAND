@@ -1,0 +1,3099 @@
+{
+  "id": "brooklyn",
+  "name": "Brooklyn",
+  "buildings": [
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Aquarium",
+      "addresses": [
+        {
+          "address": "2832 W 23RD ST",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "1409 BEDFORD AVENUE",
+          "owner": "roxoft"
+        },
+        {
+          "address": "2726 E 19TH ST",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "457 AVENUE T",
+          "owner": "pettro"
+        },
+        {
+          "address": "702 COURT STREET",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Art Gallery",
+      "addresses": [
+        {
+          "address": "100 IMLAY ST",
+          "owner": "nadadigital"
+        },
+        {
+          "address": "224 JAVA STREET",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "2832 W 23RD ST",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Art Museum",
+      "addresses": [
+        {
+          "address": "2832 W 23RD ST",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "3000 EMMONS AVE",
+          "owner": "kaik7"
+        }
+      ]
+    },
+    {
+      "name": "Assisted Living Center",
+      "addresses": [
+        {
+          "address": "501 6TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "97 9 STREET",
+          "owner": "alpham"
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "425 CONEY ISLAND AVE",
+          "owner": "aleks2486"
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "100 FERRIS STREET",
+          "owner": "wootmclake"
+        },
+        {
+          "address": "2230 E 66TH ST",
+          "owner": "eliosultan"
+        },
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "617 PACIFIC STREET",
+          "owner": "recourier"
+        },
+        {
+          "address": "68 JAY ST",
+          "owner": "maig"
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "1003 LIBERTY AVENUE",
+          "owner": "szachmat71"
+        },
+        {
+          "address": "2234 ROYCE ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "50 JAY ST",
+          "owner": "maig"
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "130 LIVINGSTON ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "175 EASTERN PKWY",
+          "owner": "indigodcl"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "117 BARLOW DR S",
+          "owner": "joe528"
+        },
+        {
+          "address": "1919 E 5TH ST",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "201 HAMPTON AVE",
+          "owner": "squirrelykid"
+        },
+        {
+          "address": "26 DELEVAN ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "421 UNION AVENUE",
+          "owner": "vamoquevamo"
+        }
+      ]
+    },
+    {
+      "name": "Barn & Nobles",
+      "addresses": [
+        {
+          "address": "263 7TH AVE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Bike Shop",
+      "addresses": [
+        {
+          "address": "20 BEARD STREET",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "10 GRAHAM AVE",
+          "owner": "disorot"
+        },
+        {
+          "address": "1002 JAMAICA AVE",
+          "owner": "centigrade"
+        },
+        {
+          "address": "115 HENRY ST",
+          "owner": "bl0x"
+        },
+        {
+          "address": "160 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "161 LEFFERTS PL",
+          "owner": "jojojoost"
+        },
+        {
+          "address": "177 NEW YORK AVE",
+          "owner": "luke1"
+        },
+        {
+          "address": "227 BAY 10 STREET",
+          "owner": "weezypain"
+        },
+        {
+          "address": "3 PLACE",
+          "owner": "champkingj"
+        },
+        {
+          "address": "375 PARK AVE",
+          "owner": "smith2vr"
+        },
+        {
+          "address": "40 HALL STREET",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "457 AVENUE T",
+          "owner": "pettro"
+        },
+        {
+          "address": "5917 BEVERLEY ROAD",
+          "owner": "jazzroach"
+        },
+        {
+          "address": "64 NEPTUNE AVE",
+          "owner": "amarok77"
+        },
+        {
+          "address": "68 JAY ST",
+          "owner": "maig"
+        },
+        {
+          "address": "73 PROVOST ST",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "8102 3RD AVE",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "875 MANHATTAN AVE",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "2604 AVENUE J",
+          "owner": "piercus1986"
+        },
+        {
+          "address": "617 PACIFIC STREET",
+          "owner": "recourier"
+        },
+        {
+          "address": "68 PATCHEN AVE",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "254 E 56TH ST",
+          "owner": "memtanxio5"
+        },
+        {
+          "address": "5810 AVENUE T",
+          "owner": "marsutah"
+        }
+      ]
+    },
+    {
+      "name": "Brewery",
+      "addresses": [
+        {
+          "address": "141 CONOVER STREET",
+          "owner": "nociphe"
+        },
+        {
+          "address": "420 12TH ST",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "121 8TH AVE",
+          "owner": "jay_storm"
+        },
+        {
+          "address": "1222 MYRTLE AVE",
+          "owner": "intm"
+        },
+        {
+          "address": "132 COFFEY ST",
+          "owner": "cito638"
+        },
+        {
+          "address": "134 MELROSE STREET",
+          "owner": "jamieson"
+        },
+        {
+          "address": "1560 43RD ST",
+          "owner": "aerokossa101"
+        },
+        {
+          "address": "157 BAY STREET",
+          "owner": "uvanator"
+        },
+        {
+          "address": "158 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "1640 E 48TH ST",
+          "owner": "cw01"
+        },
+        {
+          "address": "1819 E 21ST ST",
+          "owner": "adamantium7"
+        },
+        {
+          "address": "182 FLATBUSH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "2082 E 58TH ST",
+          "owner": "marsutah"
+        },
+        {
+          "address": "2271 E 4TH ST",
+          "owner": "pettro"
+        },
+        {
+          "address": "24 CYRUS AVE",
+          "owner": "jonstown"
+        },
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "259 GREEN ST",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "263 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "273 GREEN ST",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "273 GREEN ST",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "281 VAN BRUNT ST",
+          "owner": "cito638"
+        },
+        {
+          "address": "294 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "312 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "378 COLUMBIA ST",
+          "owner": "shadowcoins"
+        },
+        {
+          "address": "39 N HENRY ST",
+          "owner": "jamieson"
+        },
+        {
+          "address": "424 6 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "435 SCHENCK AVE",
+          "owner": "jbigbuzz"
+        },
+        {
+          "address": "44 FERRIS STREET",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "5 DELEVAN ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "519 8TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "525 10TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "5381 KINGS HWY",
+          "owner": "scientist"
+        },
+        {
+          "address": "66 PIERREPONT STREET",
+          "owner": "majicman"
+        },
+        {
+          "address": "68 JAY ST",
+          "owner": "maig"
+        },
+        {
+          "address": "797 BROADWAY",
+          "owner": "telmimore"
+        },
+        {
+          "address": "84 FERRIS ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "965 BAY RIDGE AVE",
+          "owner": "serob"
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "263 9 STREET",
+          "owner": "jay_storm"
+        },
+        {
+          "address": "617 PACIFIC STREET",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Candy shop",
+      "addresses": [
+        {
+          "address": "528 4TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Car Rental",
+      "addresses": [
+        {
+          "address": "1839 CROPSEY AVENUE",
+          "owner": "billmgr1"
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "1041 FLATBUSH AVENUE",
+          "owner": "mickis"
+        },
+        {
+          "address": "35 BROADWAY",
+          "owner": "nemo612tcd"
+        },
+        {
+          "address": "364 AVENUE U",
+          "owner": "pettro"
+        },
+        {
+          "address": "421 UNION AVENUE",
+          "owner": "vamoquevamo"
+        },
+        {
+          "address": "4832 BAY PKWY",
+          "owner": "robertdeniro"
+        },
+        {
+          "address": "571 WASHINGTON AVE",
+          "owner": "dadicedada"
+        },
+        {
+          "address": "68 JAY ST",
+          "owner": "maig"
+        },
+        {
+          "address": "950 WILLOUGHBY AVENUE",
+          "owner": "shaggus"
+        }
+      ]
+    },
+    {
+      "name": "Cinnaboom",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Cinnamon Bun Stand",
+      "addresses": [
+        {
+          "address": "243 INDIA ST",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "3019 AVENUE U",
+          "owner": "hanyszaszek"
+        },
+        {
+          "address": "350 MORGAN AVE",
+          "owner": "urasquid"
+        }
+      ]
+    },
+    {
+      "name": "Circus",
+      "addresses": [
+        {
+          "address": "7101 AVENUE T",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "2327 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Clinic",
+      "addresses": [
+        {
+          "address": "1820 CROPSEY AVE",
+          "owner": "teeem"
+        },
+        {
+          "address": "45 FALMOUTH ST",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Club Mirage Night Club",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "1316 NOSTRAND AVENUE",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "1343 50TH ST",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "1349 54TH ST",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "1352 47 STREET",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "1361 53RD ST",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "1453 50TH ST",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "162 FLATBUSH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "219 SACKMAN ST",
+          "owner": "viccoin1"
+        },
+        {
+          "address": "327 HAMILTON AVE",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "37 COMMERCE ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "373 AVENUE W",
+          "owner": "pettro"
+        },
+        {
+          "address": "419 VAN BRUNT STREET",
+          "owner": "uvanator"
+        },
+        {
+          "address": "421 UNION AVENUE",
+          "owner": "vamoquevamo"
+        },
+        {
+          "address": "4730 BAY PKWY",
+          "owner": "robertdeniro"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "1505 HART PLACE",
+          "owner": "metsrus"
+        },
+        {
+          "address": "21 DAKOTA PL",
+          "owner": "marsutah"
+        },
+        {
+          "address": "2141 BENSON AVE",
+          "owner": "indigodcl"
+        },
+        {
+          "address": "2327 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "234 COLUMBIA ST",
+          "owner": "empireman"
+        },
+        {
+          "address": "2410 GLENWOOD RD",
+          "owner": "uhubu"
+        },
+        {
+          "address": "270 MC GUINNESS BLVD",
+          "owner": "grzesiek272"
+        },
+        {
+          "address": "280 FRANKLIN STREET",
+          "owner": "uplanddood"
+        },
+        {
+          "address": "379 COLUMBIA ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "3805 LYME AVE",
+          "owner": "bigworm"
+        },
+        {
+          "address": "3817 8 AVENUE",
+          "owner": "artimars"
+        },
+        {
+          "address": "45 EATON COURT",
+          "owner": "jenks348"
+        },
+        {
+          "address": "5407 KINGS HWY",
+          "owner": "kingbraeden"
+        },
+        {
+          "address": "614 SHORE BLVD",
+          "owner": "luke1"
+        },
+        {
+          "address": "68 JAY ST",
+          "owner": "maig"
+        },
+        {
+          "address": "73 PROVOST ST",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "875 MANHATTAN AVE",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "40 LINCOLN PLACE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Community Center",
+      "addresses": [
+        {
+          "address": "42 FERRIS STREET",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Coney Island Franks",
+      "addresses": [
+        {
+          "address": "1027 BOARDWALK W",
+          "owner": "rondior"
+        },
+        {
+          "address": "1501 BOARDWALK WEST",
+          "owner": "johndoe"
+        },
+        {
+          "address": "315 6TH AVE",
+          "owner": "wolfwarner"
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "1275 36TH ST",
+          "owner": "kornphlake"
+        },
+        {
+          "address": "173 MYRTLE AVENUE",
+          "owner": "wilks11"
+        },
+        {
+          "address": "319 65 STREET",
+          "owner": "majicman"
+        },
+        {
+          "address": "5407 KINGS HWY",
+          "owner": "kingbraeden"
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "1035 UNION ST",
+          "owner": "brentpix"
+        },
+        {
+          "address": "15 4 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "183 KING ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "1973 81ST ST",
+          "owner": "indigodcl"
+        },
+        {
+          "address": "2650 CROPSEY AVENUE",
+          "owner": "howard100"
+        },
+        {
+          "address": "275 9TH ST",
+          "owner": "hromzo"
+        },
+        {
+          "address": "357 9TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "530 2ND ST",
+          "owner": "soojiggy"
+        },
+        {
+          "address": "710 SHORE BLVD",
+          "owner": "luke1"
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "393 DEAN ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "5613 FLATLANDS AVENUE",
+          "owner": "martinwagner"
+        }
+      ]
+    },
+    {
+      "name": "Department store",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "DMV",
+      "addresses": [
+        {
+          "address": "219 SULLIVAN ST",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Dunder Office Supplies",
+      "addresses": [
+        {
+          "address": "255 JAVA STREET",
+          "owner": "billmgr1"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bakery Edition",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "5 DELEVAN ST",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Bank Edition",
+      "addresses": [
+        {
+          "address": "263 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "402 MARINE AVE",
+          "owner": "vsilly"
+        },
+        {
+          "address": "574 7TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Barber Shop",
+      "addresses": [
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "48 BAY 20 STREET",
+          "owner": "teeem"
+        },
+        {
+          "address": "743 ROGERS AVE",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Fast Food Restaurant",
+      "addresses": [
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "50 JAY ST",
+          "owner": "maig"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Intimate Apparel Boutique",
+      "addresses": [
+        {
+          "address": "109 DIKEMAN ST",
+          "owner": "nociphe"
+        },
+        {
+          "address": "1741 SHEEPSHEAD BAY RD",
+          "owner": "cito638"
+        },
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "263 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "5 DELEVAN ST",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Little Havana Grill Edition",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Mobile Phone Store",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "468 E 46TH ST",
+          "owner": "texasedge"
+        },
+        {
+          "address": "5 DELEVAN ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "743 ROGERS AVE",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Money Exchange Edition",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Nail Salon",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Pharmacy",
+      "addresses": [
+        {
+          "address": "109 DIKEMAN ST",
+          "owner": "nociphe"
+        },
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "402 MARINE AVE",
+          "owner": "vsilly"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Sandlot Sporting Goods",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Tattoo studio Edition",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular Apartments: Yeehaw Outfitters Edition",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "East Coast Modular: Liquor Store Edition",
+      "addresses": [
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "422 FULTON ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "5 DELEVAN ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "557 CORTELYOU ROAD",
+          "owner": "mrhooper"
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "132 COFFEY ST",
+          "owner": "cito638"
+        },
+        {
+          "address": "193 BAY 28 STREET",
+          "owner": "teeem"
+        },
+        {
+          "address": "5407 KINGS HWY",
+          "owner": "kingbraeden"
+        }
+      ]
+    },
+    {
+      "name": "Farmers Market",
+      "addresses": [
+        {
+          "address": "2327 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Fast Food Joint",
+      "addresses": [
+        {
+          "address": "1027 BOARDWALK W",
+          "owner": "rondior"
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "155 15TH ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "2327 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "15 4 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2327 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "628 SMITH STREET",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "570 SMITH ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "6301 4 AVENUE",
+          "owner": "szachmat71"
+        }
+      ]
+    },
+    {
+      "name": "Fish Market",
+      "addresses": [
+        {
+          "address": "263 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "684 CLINTON STREET",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Fresh Pick Fruit Stand",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Funeral Home",
+      "addresses": [
+        {
+          "address": "40 GRAVESEND NECK ROAD",
+          "owner": "freddyfox"
+        }
+      ]
+    },
+    {
+      "name": "Glazed & Confused Donuts",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "562 COURT ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "68 JAY ST",
+          "owner": "maig"
+        }
+      ]
+    },
+    {
+      "name": "High School",
+      "addresses": [
+        {
+          "address": "1420 EAST 67 STREET",
+          "owner": "teeem"
+        },
+        {
+          "address": "5602 AVENUE U",
+          "owner": "marsutah"
+        },
+        {
+          "address": "825 HENRY STREET",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "44 FERRIS STREET",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "2140 MILL AVENUE",
+          "owner": "adrock"
+        }
+      ]
+    },
+    {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "5810 AVENUE T",
+          "owner": "marsutah"
+        },
+        {
+          "address": "715 SAINT MARKS AVE",
+          "owner": "lumber007"
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "2082 E 58TH ST",
+          "owner": "marsutah"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "582 COURT STREET",
+          "owner": "johnfitzwell"
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "2832 W 23RD ST",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "429 KENT AVENUE",
+          "owner": "skills"
+        }
+      ]
+    },
+    {
+      "name": "Kentucky Fried Kiosk",
+      "addresses": [
+        {
+          "address": "297 7TH AVE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "289 ATKINS AVE",
+          "owner": "arajpoot"
+        },
+        {
+          "address": "86 RICHARDS STREET",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "24 CYRUS AVE",
+          "owner": "jonstown"
+        },
+        {
+          "address": "43 BUFFALO AVE",
+          "owner": "sumatrakhan"
+        },
+        {
+          "address": "5814 CLARENDON RD",
+          "owner": "jbeli8686"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "132 COFFEY ST",
+          "owner": "cito638"
+        },
+        {
+          "address": "21 DAKOTA PL",
+          "owner": "marsutah"
+        },
+        {
+          "address": "219 SACKMAN ST",
+          "owner": "viccoin1"
+        },
+        {
+          "address": "3301 SURF AVENUE",
+          "owner": "cm202"
+        },
+        {
+          "address": "SOUTH 3 STREET",
+          "owner": "uplanddood"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "1362 52 STREET",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "1427 52ND ST",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "1429 51ST ST",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "1452 50TH ST",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "1559 DEKALB AVE",
+          "owner": "jorslz"
+        },
+        {
+          "address": "2271 E 4TH ST",
+          "owner": "pettro"
+        },
+        {
+          "address": "2537 W 17TH ST",
+          "owner": "egdan"
+        },
+        {
+          "address": "35 4TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "403 MARCY AVE",
+          "owner": "bernardoo"
+        },
+        {
+          "address": "517 FLATBUSH AVENUE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "5620 CLARENDON RD",
+          "owner": "jbeli8686"
+        },
+        {
+          "address": "5810 AVENUE T",
+          "owner": "marsutah"
+        },
+        {
+          "address": "5815 15TH AVE",
+          "owner": "grimm0763"
+        },
+        {
+          "address": "84 FERRIS ST",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "105 BAY 26 STREET",
+          "owner": "sunstar"
+        },
+        {
+          "address": "1125 LORIMER ST",
+          "owner": "adam201311"
+        },
+        {
+          "address": "1632 49TH ST",
+          "owner": "adam201311"
+        },
+        {
+          "address": "171 CALYER ST",
+          "owner": "adam201311"
+        },
+        {
+          "address": "174 HIGHLAND BLVD",
+          "owner": "adam201311"
+        },
+        {
+          "address": "1909 W 8TH ST",
+          "owner": "johnhall144"
+        },
+        {
+          "address": "2082 E 58TH ST",
+          "owner": "marsutah"
+        },
+        {
+          "address": "213 TAAFFE PL",
+          "owner": "havi"
+        },
+        {
+          "address": "219 SACKMAN ST",
+          "owner": "viccoin1"
+        },
+        {
+          "address": "35 4TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "421 UNION AVENUE",
+          "owner": "vamoquevamo"
+        },
+        {
+          "address": "634 E 38TH ST",
+          "owner": "adam201311"
+        },
+        {
+          "address": "68 JAY ST",
+          "owner": "maig"
+        },
+        {
+          "address": "71 WHITE ST",
+          "owner": "adam201311"
+        },
+        {
+          "address": "77 CLINTON AVE",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "7720 NARROWS AVE",
+          "owner": "vsilly"
+        },
+        {
+          "address": "84 FERRIS ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "8624 23RD AVE",
+          "owner": "adam201311"
+        },
+        {
+          "address": "886 BROADWAY",
+          "owner": "vexl"
+        },
+        {
+          "address": "89 ASTER CT",
+          "owner": "broksctba"
+        },
+        {
+          "address": "955 E 37TH ST",
+          "owner": "laidlaw14"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "175 EXETER ST",
+          "owner": "rondior"
+        },
+        {
+          "address": "1815 67TH ST",
+          "owner": "ndachi"
+        },
+        {
+          "address": "1905 W 8TH ST",
+          "owner": "johnhall144"
+        },
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "243 INDIA ST",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "30 VILLAGE CT",
+          "owner": "breadbakerma"
+        },
+        {
+          "address": "345 SUTTER AVENUE",
+          "owner": "intm"
+        },
+        {
+          "address": "35 4TH AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "151 SANDFORD STREET",
+          "owner": "giljack"
+        },
+        {
+          "address": "186 CONOVER STREET",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "570 SMITH ST",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "2082 E 58TH ST",
+          "owner": "marsutah"
+        },
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "28 CANTON CT",
+          "owner": "broksctba"
+        },
+        {
+          "address": "5 PAERDEGAT 7 STREET",
+          "owner": "vaporjoes"
+        },
+        {
+          "address": "5613 FLATLANDS AVENUE",
+          "owner": "martinwagner"
+        },
+        {
+          "address": "578 E 28TH ST",
+          "owner": "victorian"
+        },
+        {
+          "address": "68 JAY ST",
+          "owner": "maig"
+        },
+        {
+          "address": "84 FERRIS ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "9 DWIGHT ST",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Large Day care",
+      "addresses": [
+        {
+          "address": "305 8TH AVE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "243 INDIA ST",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "2650 CROPSEY AVENUE",
+          "owner": "howard100"
+        }
+      ]
+    },
+    {
+      "name": "Large Sports Bar",
+      "addresses": [
+        {
+          "address": "420 12TH ST",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "68 JAY ST",
+          "owner": "maig"
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "261 VAN BRUNT STREET",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "51 4TH AVE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Live Theater",
+      "addresses": [
+        {
+          "address": "422 FULTON ST",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Local Brewery",
+      "addresses": [
+        {
+          "address": "2124 MILL AVE",
+          "owner": "adrock"
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "51 FURMAN STREET",
+          "owner": "skip720"
+        },
+        {
+          "address": "560 WINTHROP ST",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "789 E 91ST ST",
+          "owner": "bostic"
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Zenith Terminal",
+      "addresses": [
+        {
+          "address": "2183 RALPH AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Luxury Fashion Boutique",
+      "addresses": [
+        {
+          "address": "1325 HERKIMER ST",
+          "owner": "jt8210"
+        },
+        {
+          "address": "2744 E 23RD ST",
+          "owner": "alexwitch13"
+        },
+        {
+          "address": "2832 W 23RD ST",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "432 DE WITT AVENUE",
+          "owner": "cortomaltes"
+        }
+      ]
+    },
+    {
+      "name": "Luxury Restaurant",
+      "addresses": [
+        {
+          "address": "2102 MILL AVE",
+          "owner": "adrock"
+        },
+        {
+          "address": "263 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "2832 W 23RD ST",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Main Squeeze Lemonade",
+      "addresses": [
+        {
+          "address": "1134 E 8TH ST",
+          "owner": "mhmdv"
+        },
+        {
+          "address": "235 ROCKAWAY AVE",
+          "owner": "doge2themoon"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Fashion Boutique Store Edition",
+      "addresses": [
+        {
+          "address": "121 8TH AVE",
+          "owner": "jay_storm"
+        },
+        {
+          "address": "239 INDIA ST",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "855 E 19TH ST",
+          "owner": "illusionell"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pier Pressure Fish Market",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "357 9TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "48 BAY 20 STREET",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Pizzeria Edition",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "308 14TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Shoe Store Edition",
+      "addresses": [
+        {
+          "address": "105 E 86TH ST",
+          "owner": "jazzroach"
+        },
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "48 BAY 20 STREET",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular Apartments: Uppany & Co. Edition",
+      "addresses": [
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "743 ROGERS AVE",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Main Street Modular: Pacific Northwest Trading Post Edition",
+      "addresses": [
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Arcade Edition",
+      "addresses": [
+        {
+          "address": "121 8TH AVE",
+          "owner": "jay_storm"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "357 9TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "357 9TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "5 DELEVAN ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "566 7TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "743 ROGERS AVE",
+          "owner": "dizzydski"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Bookstore Edition",
+      "addresses": [
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "5 DELEVAN ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "5 DELEVAN ST",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Cafe Edition building",
+      "addresses": [
+        {
+          "address": "1131 E 37TH ST",
+          "owner": "hilfe"
+        },
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2243 ROYCE ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "4167 OCEAN AVE",
+          "owner": "johnhall144"
+        },
+        {
+          "address": "85 RICHARDS STREET",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Clothing Boutique",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2243 ROYCE ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "2314 E 18TH ST",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "2965 BRIGHTON 7 STREET",
+          "owner": "mjpaw"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Farmer Supply Editions",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Laundromat Edition",
+      "addresses": [
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "2250 E 74TH ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pawn Shop Edition",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pub Edition building",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        },
+        {
+          "address": "2243 ROYCE ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "4167 OCEAN AVE",
+          "owner": "johnhall144"
+        },
+        {
+          "address": "855 E 19TH ST",
+          "owner": "illusionell"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Uppie Outfitters Edition",
+      "addresses": [
+        {
+          "address": "2001 PEARSON STREET",
+          "owner": "marsutah"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Zoomies Skate Shop Edition",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Mall of Upland",
+      "addresses": [
+        {
+          "address": "98 LORRAINE STREET",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "1032 GATES AVE",
+          "owner": "auxarc"
+        },
+        {
+          "address": "550 HENDRIX ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "604 PACIFIC ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "7520 AVENUE V",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "5810 AVENUE T",
+          "owner": "marsutah"
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "339 JOHNSON AVENUE",
+          "owner": "wolfwarner"
+        },
+        {
+          "address": "84 FERRIS ST",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Motel",
+      "addresses": [
+        {
+          "address": "2115 BENSON AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "17 EASTERN PKWY",
+          "owner": "prospectgold"
+        },
+        {
+          "address": "21 DELAVAN STREET",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "2650 CROPSEY AVENUE",
+          "owner": "howard100"
+        },
+        {
+          "address": "5810 AVENUE T",
+          "owner": "marsutah"
+        },
+        {
+          "address": "71 LINCOLN PL",
+          "owner": "recourier"
+        },
+        {
+          "address": "78 TROUTMAN ST",
+          "owner": "shaggus"
+        },
+        {
+          "address": "855 E 19TH ST",
+          "owner": "illusionell"
+        }
+      ]
+    },
+    {
+      "name": "Musical Instrument Store",
+      "addresses": [
+        {
+          "address": "2832 W 23RD ST",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Nathan''s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "131 BAY 37 STREET",
+          "owner": "djohn"
+        },
+        {
+          "address": "1920 E 35TH ST",
+          "owner": "crazysun"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "423 LINDEN BLVD",
+          "owner": "jfabian"
+        },
+        {
+          "address": "478 7TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "93 CHESTER ST",
+          "owner": "sci7"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Market",
+      "addresses": [
+        {
+          "address": "330 LINDEN ST",
+          "owner": "1turtle"
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "319 65 STREET",
+          "owner": "majicman"
+        },
+        {
+          "address": "35 4TH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "471 UTICA AVE",
+          "owner": "jahreshaud"
+        },
+        {
+          "address": "540 OCEAN AVE",
+          "owner": "soojiggy"
+        },
+        {
+          "address": "86 RICHARDS STREET",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "9720 FOSTER AVE",
+          "owner": "vthokie2008"
+        }
+      ]
+    },
+    {
+      "name": "Neon Glide Roller Rink",
+      "addresses": [
+        {
+          "address": "2124 MILL AVE",
+          "owner": "adrock"
+        },
+        {
+          "address": "601 8 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Headquarters",
+      "addresses": [
+        {
+          "address": "601 8 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "1008 E 59TH ST",
+          "owner": "cbab68"
+        },
+        {
+          "address": "162 FLATBUSH AVE",
+          "owner": "recourier"
+        },
+        {
+          "address": "327 HAMILTON AVE",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "517 FLATBUSH AVENUE",
+          "owner": "uplandinger"
+        },
+        {
+          "address": "52 UNION STREET",
+          "owner": "peys"
+        },
+        {
+          "address": "584 COURT ST",
+          "owner": "johnfitzwell"
+        },
+        {
+          "address": "635 E 42ND ST",
+          "owner": "jahreshaud"
+        },
+        {
+          "address": "635 E 42ND ST",
+          "owner": "jahreshaud"
+        },
+        {
+          "address": "66 VAN BUREN ST",
+          "owner": "daddingus"
+        },
+        {
+          "address": "8618 3RD AVE",
+          "owner": "99bottles"
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "5810 AVENUE T",
+          "owner": "marsutah"
+        }
+      ]
+    },
+    {
+      "name": "Nomi Sushi Bar",
+      "addresses": [
+        {
+          "address": "263 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "68 JAY ST",
+          "owner": "maig"
+        }
+      ]
+    },
+    {
+      "name": "Office Complex",
+      "addresses": [
+        {
+          "address": "2183 RALPH AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Oil Change center",
+      "addresses": [
+        {
+          "address": "333 4TH ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "601 8 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Optometrist",
+      "addresses": [
+        {
+          "address": "1264 44TH ST",
+          "owner": "uplandtara"
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "315 LEONARD ST",
+          "owner": "99bottles"
+        }
+      ]
+    },
+    {
+      "name": "Performing Arts Center",
+      "addresses": [
+        {
+          "address": "2832 W 23RD ST",
+          "owner": "wakeupland"
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "65 ECKFORD ST",
+          "owner": "mentalhealst"
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "263 7TH AVE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Physical Therapy Clinic",
+      "addresses": [
+        {
+          "address": "263 7TH AVE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Pickle Ball Courts",
+      "addresses": [
+        {
+          "address": "648 COURT STREET",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Pulse Arcade",
+      "addresses": [
+        {
+          "address": "183 KING ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "4404 13 AVENUE",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "702 COURT STREET",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Pizzeria",
+      "addresses": [
+        {
+          "address": "2102 MILL AVE",
+          "owner": "adrock"
+        },
+        {
+          "address": "220 BAY 22 STREET",
+          "owner": "billmgr1"
+        },
+        {
+          "address": "420 12TH ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "808 8TH AVE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Police Detention center",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "778 UNION STREET",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "445 BROADWAY",
+          "owner": "vthokie2008"
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "420 12TH ST",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "66 PIERREPONT STREET",
+          "owner": "majicman"
+        }
+      ]
+    },
+    {
+      "name": "Post Office Distribution Center",
+      "addresses": [
+        {
+          "address": "825 HENRY STREET",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "12 COMMERCE ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "2400 E 4TH ST",
+          "owner": "pettro"
+        },
+        {
+          "address": "26 DELEVAN ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "2620 FORD ST",
+          "owner": "jereky"
+        },
+        {
+          "address": "592 PACIFIC ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "617 PACIFIC STREET",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Public Pool",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2124 MILL AVE",
+          "owner": "adrock"
+        }
+      ]
+    },
+    {
+      "name": "QuickRinse Self-Serve Carwash",
+      "addresses": [
+        {
+          "address": "8763 20TH AVE",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Regional Hospital",
+      "addresses": [
+        {
+          "address": "157 BAY STREET",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "31 E 31ST ST",
+          "owner": "armdrenegade"
+        },
+        {
+          "address": "3301 SURF AVENUE",
+          "owner": "cm202"
+        },
+        {
+          "address": "375 PARK AVE",
+          "owner": "smith2vr"
+        },
+        {
+          "address": "628 E 32ND ST",
+          "owner": "ebaybrad"
+        }
+      ]
+    },
+    {
+      "name": "Shawarma Street Co.",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "320 MALCOLM X BLVD",
+          "owner": "malb"
+        },
+        {
+          "address": "455 8TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "482 7TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "1833 E 21ST ST",
+          "owner": "adamantium7"
+        },
+        {
+          "address": "265 FRONT ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "601 8 AVENUE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "1131 E 37TH ST",
+          "owner": "hilfe"
+        },
+        {
+          "address": "1195 NEW YORK AVE",
+          "owner": "jahreshaud"
+        },
+        {
+          "address": "191 VAN BRUNT ST",
+          "owner": "sorpha"
+        },
+        {
+          "address": "215 BAY STREET",
+          "owner": "teeem"
+        },
+        {
+          "address": "2239 E 65TH ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "35 BOWNE ST",
+          "owner": "reb8t"
+        },
+        {
+          "address": "468 E 54TH ST",
+          "owner": "wibenji"
+        },
+        {
+          "address": "588 COURT ST",
+          "owner": "paulm71"
+        },
+        {
+          "address": "604 PACIFIC ST",
+          "owner": "recourier"
+        },
+        {
+          "address": "81 COFFEY STREET",
+          "owner": "kveinvest_"
+        },
+        {
+          "address": "878 E 52ND ST",
+          "owner": "swarley129"
+        },
+        {
+          "address": "961 WASHINGTON AVE",
+          "owner": "reb8t"
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "5810 AVENUE T",
+          "owner": "marsutah"
+        }
+      ]
+    },
+    {
+      "name": "Soccer Field",
+      "addresses": [
+        {
+          "address": "648 COURT STREET",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Southside Boxing Club",
+      "addresses": [
+        {
+          "address": "2404 ROYCE ST",
+          "owner": "teeem"
+        }
+      ]
+    },
+    {
+      "name": "Sports Courts",
+      "addresses": [
+        {
+          "address": "2124 MILL AVE",
+          "owner": "adrock"
+        },
+        {
+          "address": "98 LORRAINE STREET",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Steakhouse",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "40 LINCOLN PLACE",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "100 FERRIS STREET",
+          "owner": "wootmclake"
+        },
+        {
+          "address": "105 EVERGREEN AVE",
+          "owner": "shaggus"
+        },
+        {
+          "address": "1535 BEDFORD AVE",
+          "owner": "uplandtara"
+        },
+        {
+          "address": "254 BAY RIDGE AVE",
+          "owner": "goflow"
+        },
+        {
+          "address": "339 JOHNSON AVENUE",
+          "owner": "wolfwarner"
+        },
+        {
+          "address": "35 DELAVAN STREET",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "617 PACIFIC STREET",
+          "owner": "recourier"
+        }
+      ]
+    },
+    {
+      "name": "Supermarket Super Store",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "2359 BEDFORD AVE",
+          "owner": "dizzydski"
+        },
+        {
+          "address": "2423 NEPTUNE AVENUE",
+          "owner": "wakeupland"
+        },
+        {
+          "address": "422 FULTON ST",
+          "owner": "teeem"
+        },
+        {
+          "address": "6602 AVENUE U",
+          "owner": "adrock"
+        }
+      ]
+    },
+    {
+      "name": "SynthTag Laser Tag",
+      "addresses": [
+        {
+          "address": "5810 AVENUE T",
+          "owner": "marsutah"
+        }
+      ]
+    },
+    {
+      "name": "Taco Stand",
+      "addresses": [
+        {
+          "address": "621 8TH AVE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Taxi Depot",
+      "addresses": [
+        {
+          "address": "170 JORALEMON ST",
+          "owner": "nemo612tcd"
+        },
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "219 SULLIVAN ST",
+          "owner": "bmanfu"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "684 CLINTON STREET",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "The Crepe Escape",
+      "addresses": [
+        {
+          "address": "167 ARLINGTON AVE",
+          "owner": "damnman"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "474 6TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "476 7TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "The Crispy Empanada Kiosk",
+      "addresses": [
+        {
+          "address": "174 7 AVENUE",
+          "owner": "recourier"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "431 8TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "496 7TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "The Grimwood Hotel",
+      "addresses": [
+        {
+          "address": "865 KENT AVENUE",
+          "owner": "indigodcl"
+        }
+      ]
+    },
+    {
+      "name": "The Lobster Shack",
+      "addresses": [
+        {
+          "address": "528 4TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "The Patty Shack",
+      "addresses": [
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "459 8TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "600 6TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "296 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "499 8TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "619 8TH AVE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "158 MILLER AVE",
+          "owner": "warlord"
+        },
+        {
+          "address": "163 RUTLEDGE ST",
+          "owner": "jokoguedon"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "453 8TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "491 8TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "857 MONTGOMERY ST",
+          "owner": "mrnegotiator"
+        }
+      ]
+    },
+    {
+      "name": "The Totally Official Cup Flag Stand",
+      "addresses": [
+        {
+          "address": "291 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "370 91ST ST",
+          "owner": "ra_gold"
+        }
+      ]
+    },
+    {
+      "name": "Tire shop",
+      "addresses": [
+        {
+          "address": "425 CONEY ISLAND AVE",
+          "owner": "aleks2486"
+        },
+        {
+          "address": "626 JAMAICA AVE",
+          "owner": "bmanfu"
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "1519 E NEW YORK AVE",
+          "owner": "damnman"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "288 E 2ND ST",
+          "owner": "baconhouse"
+        },
+        {
+          "address": "429A 8TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "598 5TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "617 8TH AVE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Toy Store",
+      "addresses": [
+        {
+          "address": "491 E 17TH ST",
+          "owner": "adam201311"
+        }
+      ]
+    },
+    {
+      "name": "Try Harder Gym",
+      "addresses": [
+        {
+          "address": "357 9TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Urgent care center",
+      "addresses": [
+        {
+          "address": "202 VAN DYKE STREET",
+          "owner": "nadadigital"
+        },
+        {
+          "address": "263 7TH AVE",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "Welcome Point Travel Center",
+      "addresses": [
+        {
+          "address": "162 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "269 7 AVENUE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "308 14TH ST",
+          "owner": "uvanator"
+        },
+        {
+          "address": "315 7TH AVE",
+          "owner": "uvanator"
+        },
+        {
+          "address": "541 8TH ST",
+          "owner": "uvanator"
+        }
+      ]
+    },
+    {
+      "name": "ÜPKEA",
+      "addresses": [
+        {
+          "address": "2781 SHELL RD",
+          "owner": "renurd"
+        }
+      ]
+    }
+  ]
+}

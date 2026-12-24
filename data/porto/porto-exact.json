@@ -1,0 +1,2783 @@
+{
+  "id": "porto",
+  "name": "Porto",
+  "buildings": [
+    {
+      "name": "🎄 Pine Tree (phase 5)",
+      "addresses": [
+        {
+          "address": "RUA DIOGO MACEDO 78",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Animal Shelter",
+      "addresses": [
+        {
+          "address": "TRAVESSA DO CARVALHIDO 42",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA RESTAURAÇÃO 311",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Antique Store",
+      "addresses": [
+        {
+          "address": "RUA DO CRASTO 652",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Apple Tree",
+      "addresses": [
+        {
+          "address": "RUA SEARA 61",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "RUA GASPAR CORREIA, 299",
+          "owner": ""
+        },
+        {
+          "address": "RUA ADRIANO CORREIA DE OLIVEIRA 10",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE JOAO DE DEUS 386",
+          "owner": ""
+        },
+        {
+          "address": "RUA CIDADE DAS NEVES 73",
+          "owner": ""
+        },
+        {
+          "address": "RUA PARTICULAR CASTELO DO QUEIJO 60A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arborvitae",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "RUA SEARA 61",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 1354",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA DA EXTREMA 21B",
+          "owner": ""
+        },
+        {
+          "address": "PRACA DA REPUBLICA 108",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA BARROCAS 31A",
+          "owner": ""
+        },
+        {
+          "address": "RUA PARQUE DA REPUBLICA 81",
+          "owner": ""
+        },
+        {
+          "address": "RUA DAS ANDRESAS 428",
+          "owner": ""
+        },
+        {
+          "address": "VEREDA 14 DA RUA NOSSA SENHORA DA HORA 24B",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 384",
+          "owner": ""
+        },
+        {
+          "address": "RUA JOAQUIM OLIVEIRA CASTIAJO 134",
+          "owner": ""
+        },
+        {
+          "address": "PRACETA ESPERANCA 46",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO CHOUPELO 300",
+          "owner": ""
+        },
+        {
+          "address": "RUA JOAO RAMALHO 156",
+          "owner": ""
+        },
+        {
+          "address": "RUA VASCO LOBEIRA 138H",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE OLIVEIRA MONTEIRO 1072",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO ENCONTRO 137A",
+          "owner": ""
+        },
+        {
+          "address": "RUA MARTIM DE FREITAS 158",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "addresses": [
+        {
+          "address": "RUA DO MAL. SALDANHA 896",
+          "owner": ""
+        },
+        {
+          "address": "RUA PINTOR VELOSO SALGADO 28",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOS CARREGAIS 20B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Art Gallery",
+      "addresses": [
+        {
+          "address": "AVENIDA DA BOAVISTA 4974",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Art Museum",
+      "addresses": [
+        {
+          "address": "AVENIDA DA BOAVISTA 4599",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Carwash",
+      "addresses": [
+        {
+          "address": "RUA DR. SOUSA ROSA 330",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOUTOR SOUSA ROSA 14",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA PASSOS 83A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Auto Repair",
+      "addresses": [
+        {
+          "address": "RUA DE SAGRES 191",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MOLHE 403",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Avocado Tree",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE FEZ 920",
+          "owner": ""
+        },
+        {
+          "address": "RUA ADRIANO CORREIA DE OLIVEIRA 10",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE COSTA CABRAL 386",
+          "owner": ""
+        },
+        {
+          "address": "RUA PARTICULAR CASTELO DO QUEIJO 2",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "addresses": [
+        {
+          "address": "RUA DO MAL. SALDANHA 1354",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 781",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA VILARINHA 669",
+          "owner": ""
+        },
+        {
+          "address": "RUA PINTOR ANTONIO CRUZ, 253A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA CORDOARIA VELHA DE LORDELO, 168",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOS VANZELERES 326",
+          "owner": ""
+        },
+        {
+          "address": "RUA TRISTAO VAZ 94",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOM DINIS 265",
+          "owner": ""
+        },
+        {
+          "address": "RUA SOUTO PINHEIRO 203",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA PROFESSOR EGAS MONIZ 67",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "addresses": [
+        {
+          "address": "ESTRADA DA CIRCUNVALACAO 7698",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bank Headquarters",
+      "addresses": [
+        {
+          "address": "RUA CHAOS VERMELHOS 350A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Barbershop",
+      "addresses": [
+        {
+          "address": "RUA DO CLUBE DESPORTIVO DO MARCO 106",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DO MARECHAL GOMES DA COSTA, 167",
+          "owner": ""
+        },
+        {
+          "address": "URBANIZACAO DA VILARINHA 5",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO CRASTO 485",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA SENHORA DA LUZ 114",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Begonia Rex",
+      "addresses": [
+        {
+          "address": "RUA ADRIANO CORREIA DE OLIVEIRA 10",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bike Shop",
+      "addresses": [
+        {
+          "address": "AVENIDA DA FRANCA 532A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Block & Beans Coffee",
+      "addresses": [
+        {
+          "address": "RUA DO CAMPO ALEGRE, 1510",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "addresses": [
+        {
+          "address": "RUA DE FEZ 920",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodega",
+      "addresses": [
+        {
+          "address": "LARGO DO PADRE BALTASAR GUEDES 75B",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA DA CHINA 141A",
+          "owner": ""
+        },
+        {
+          "address": "RUA MOREIRA 13",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GONCALO CRISTOVAO 6A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE JOSE FALCAO 81",
+          "owner": ""
+        },
+        {
+          "address": "RUA ALEXANDRE BRAGA 40",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE SOARES DOS REIS 338",
+          "owner": ""
+        },
+        {
+          "address": "RUA MANUEL BRAGA 15",
+          "owner": ""
+        },
+        {
+          "address": "N108 293",
+          "owner": ""
+        },
+        {
+          "address": "RUA MARIA ADELAIDE FREITAS GONCALVES 13",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE DOM JOAO COUTINHO 16",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE MOCAMBIQUE 384",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE FEZ 122",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO CRASTO 315",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOM JOAO DE CASTRO, 89",
+          "owner": ""
+        },
+        {
+          "address": "RUA NICOLAU COELHO, 10",
+          "owner": ""
+        },
+        {
+          "address": "RUA MONTE DA COSTA 141B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bookstore",
+      "addresses": [
+        {
+          "address": "RUA DO CRASTO 652",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bowling",
+      "addresses": [
+        {
+          "address": "RUA DE GONDAREM 1448",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Boxwood",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 558",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "RUA GONCALO PIRES BANDEIRA 38",
+          "owner": ""
+        },
+        {
+          "address": "RUA CONSIGLIERI PEDROSO 781",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 1142",
+          "owner": ""
+        },
+        {
+          "address": "RUA 2 2E",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE DOM JOAO IV 549",
+          "owner": ""
+        },
+        {
+          "address": "ALAMEDA ARQUITECTO CARLOS RAMOS 183",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DA BOAVISTA 3630A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE MALACA 31A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Bus Stop",
+      "addresses": [
+        {
+          "address": "RUA PARTICULAR CASTELO DO QUEIJO 111A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 558",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 896",
+          "owner": ""
+        },
+        {
+          "address": "LARGO DE NEVOGILDE 170A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO CRASTO 453",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 303",
+          "owner": ""
+        },
+        {
+          "address": "ESTRADA DA CIRCUNVALACAO 15471",
+          "owner": ""
+        },
+        {
+          "address": "RUA CAVACO 1",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE ADOLFO CASAIS MONTEIRO 26",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO ALMADA 568C",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE OLIVEIRA MONTEIRO 214",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA INFANTA DONA MARIA 135",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE LUZ SORIANO 137",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO DR. CARLOS PASSOS 59-27",
+          "owner": ""
+        },
+        {
+          "address": "RUA JOSE TEIXEIRA BARRETO 9A",
+          "owner": ""
+        },
+        {
+          "address": "LARGO ACTOR DIAS 71",
+          "owner": ""
+        },
+        {
+          "address": "RUA MOUZINHO DE ALBUQUERQUE 264",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA AFRICA 290B",
+          "owner": ""
+        },
+        {
+          "address": "RUA FERNAO MENDES PINTO 155",
+          "owner": ""
+        },
+        {
+          "address": "RUA CONCEICAO FERNANDES 26",
+          "owner": ""
+        },
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "RUA SEARA 61",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA JOAO DEUS 33A",
+          "owner": ""
+        },
+        {
+          "address": "LARGO FONTE PEDRINHA 1330",
+          "owner": ""
+        },
+        {
+          "address": "RUA CENTRAL DE ERMENTAO 396",
+          "owner": ""
+        },
+        {
+          "address": "RUA ZORRA 145",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA PROFESSOR EGAS MONIZ 67",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Butcher Shop",
+      "addresses": [
+        {
+          "address": "RUA DAMAO 37",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Casual Dining Restaurant",
+      "addresses": [
+        {
+          "address": "RUA DE GONDAREM 950",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GONDAREM 629",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GONDAREM 613",
+          "owner": ""
+        },
+        {
+          "address": "RUA VALONGO 159",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE MOCAMBIQUE 402",
+          "owner": ""
+        },
+        {
+          "address": "PRACETA DA CIDADE DA PRAIA 234",
+          "owner": ""
+        },
+        {
+          "address": "RUA MARIA ADELAIDE FREITAS GONCALVES 13",
+          "owner": ""
+        },
+        {
+          "address": "RUA LIVIO ROCHA 63",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Classic Hotel",
+      "addresses": [
+        {
+          "address": "AVENIDA DA BOAVISTA 4974",
+          "owner": ""
+        },
+        {
+          "address": "RUA CASTRO PORTUGAL 497",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Clinic",
+      "addresses": [
+        {
+          "address": "ESTRADA DA CIRCUNVALACAO 15471",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Shop",
+      "addresses": [
+        {
+          "address": "TRAVESSA PROFESSOR EGAS MONIZ 67",
+          "owner": ""
+        },
+        {
+          "address": "RUA ZORRA 145",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DA REPUBLICA 1869",
+          "owner": ""
+        },
+        {
+          "address": "RUA ANTONIO FERREIRA BRAGA JUNIOR 424",
+          "owner": ""
+        },
+        {
+          "address": "RUA ARCA DE NOE 982",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO CRASTO 9",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GONDAREM 867",
+          "owner": ""
+        },
+        {
+          "address": "LARGO DE NEVOGILDE 112",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE FEZ, 1284",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE ANTONIO PATRICIO 107",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Coffee Stand",
+      "addresses": [
+        {
+          "address": "RUA PINHO LEAL 569",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE SAGRES 191",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA VILARINHA 304",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO FUNCHAL 41",
+          "owner": ""
+        },
+        {
+          "address": "RUA DAS GALES 290B",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE CEDOFEITA 28",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO DR. CARLOS PASSOS 216",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE LUIS DE AGUIAR 145",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOS POLACOS 92",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOM SANCHO I 97",
+          "owner": ""
+        },
+        {
+          "address": "RUA JOSE MARQUES PINTO 285C",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Comedy Club",
+      "addresses": [
+        {
+          "address": "RUA DE TIMOR 46",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Court House",
+      "addresses": [
+        {
+          "address": "RUA DE CABO VERDE 45",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Crêpe Stand",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 558",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Day Care Center",
+      "addresses": [
+        {
+          "address": "RUA DE FEZ 230",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DA BOAVISTA 4595",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE NEVOGILDE 103",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO PADRAO 198",
+          "owner": ""
+        },
+        {
+          "address": "RUA AFONSO DE ALBUQUERQUE, 20",
+          "owner": ""
+        },
+        {
+          "address": "RUA MARTIM DE FREITAS 152A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dentistry",
+      "addresses": [
+        {
+          "address": "ESTRADA DA CIRCUNVALACAO 15471",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DA BOAVISTA 5091",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 1176",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO CAMPO ALEGRE, 1542",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Dry Cleaner",
+      "addresses": [
+        {
+          "address": "RUA DO CRASTO 452",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOM JOAO DE CASTRO, 75",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Electronic Store",
+      "addresses": [
+        {
+          "address": "RUA DO CRASTO 452",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Elementary School",
+      "addresses": [
+        {
+          "address": "RUA DE NEVOGILDE 103",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Empanada Stand",
+      "addresses": [
+        {
+          "address": "RUA DO CRASTO 453",
+          "owner": ""
+        },
+        {
+          "address": "RUA ZEFERINO COSTA 26",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Cocoa Kiosk",
+      "addresses": [
+        {
+          "address": "RUA DO CAMPO ALEGRE, 1510",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Galerie d’Art Edition",
+      "addresses": [
+        {
+          "address": "RUA DE DOM JOAO COUTINHO 9",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Ice cream Shop",
+      "addresses": [
+        {
+          "address": "RUA BULHAO PATO 820B",
+          "owner": ""
+        },
+        {
+          "address": "RUA FONTE DA RIJA 232",
+          "owner": ""
+        },
+        {
+          "address": "RUA SOUTO PINHEIRO 203",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Restaurant Edition",
+      "addresses": [
+        {
+          "address": "RUA BULHAO PATO 820B",
+          "owner": ""
+        },
+        {
+          "address": "RUA FERREIRA DE CASTRO 14",
+          "owner": ""
+        },
+        {
+          "address": "RUA ALTO DA ARRABIDA, 204",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOUTOR ALFREDO FARIA DE MAGALHAES 254",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "European Modular Apartments: Sports Bar",
+      "addresses": [
+        {
+          "address": "AVENIDA DE RAMOS PINTO 360",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOUTOR EUGENIO DA CUNHA E FREITAS 70",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fine Dining Restaurant",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. 13",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fire Station",
+      "addresses": [
+        {
+          "address": "RUA DO MOLHE 525",
+          "owner": ""
+        },
+        {
+          "address": "RUA DR. SOUSA ROSA 337",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE MEINEDO 19",
+          "owner": ""
+        },
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Ball Stand",
+      "addresses": [
+        {
+          "address": "RUA PEREIRA REIS 158",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Fish Deli",
+      "addresses": [
+        {
+          "address": "TRAVESSA DO CARMO 28",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Forsythia",
+      "addresses": [
+        {
+          "address": "RUA DE FEZ 920",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Gym",
+      "addresses": [
+        {
+          "address": "RUA BALTAZAR FALCAO 1B",
+          "owner": ""
+        },
+        {
+          "address": "RUA SOEIRO PEREIRA GOMES 11",
+          "owner": ""
+        },
+        {
+          "address": "ALAMEDA PROFESSOR RUY LUIS GOMES 111",
+          "owner": ""
+        },
+        {
+          "address": "ESTRADA DA CIRCUNVALACAO 15471",
+          "owner": ""
+        },
+        {
+          "address": "PRACETA DO MTE. AVIS 149",
+          "owner": ""
+        },
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Hospital",
+      "addresses": [
+        {
+          "address": "RUA DE CORTE REAL 1231B",
+          "owner": ""
+        },
+        {
+          "address": "RUA MARIA LAMAS 16A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ice cream Parlor",
+      "addresses": [
+        {
+          "address": "LARGO DE NEVOGILDE 112",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MOLHE 426",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GONDAREM 540",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA VILARINHA 553A",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA PROFESSOR EGAS MONIZ 67",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Information Kiosk",
+      "addresses": [
+        {
+          "address": "RUA DO ZAMBEZE 85B",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE 9 DE JULHO 112B",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DA BOAVISTA 5041A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Jewelry",
+      "addresses": [
+        {
+          "address": "RUA DO CRASTO 407",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Donuts",
+      "addresses": [
+        {
+          "address": "RUA 1 DE MAIO 72",
+          "owner": ""
+        },
+        {
+          "address": "RUA SENHOR DE MATOSINHOS 214",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA BOA VIAGEM 2",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA CONSTITUICAO 1447",
+          "owner": ""
+        },
+        {
+          "address": "RUA SOUSA PINTO 274",
+          "owner": ""
+        },
+        {
+          "address": "RUA ALCAIDE DE FARIA 257",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MOLHE 142",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Fried Chicken",
+      "addresses": [
+        {
+          "address": "RUA DE TIMOR 46",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Gelato",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "RAMPA CAMINHO VELHO 301",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE S. VICTOR 190",
+          "owner": ""
+        },
+        {
+          "address": "ESTRADA GRANJA 114",
+          "owner": ""
+        },
+        {
+          "address": "RUA DAS ANDRESAS 381",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOM CRISTOVAO DA GAMA 151",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 40",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hamburger",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 50",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA VILARINHA 811",
+          "owner": ""
+        },
+        {
+          "address": "RUA SAO JOAO BOSCO 15B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Hot Dog",
+      "addresses": [
+        {
+          "address": "LARGO FONTE PEDRINHA 1330",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA PROFESSORA GEORGINA NUNES NEVES DUARTE 11",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE JUSTINO TEIXEIRA 863",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE FERNAO DE MAGALHAES 2306",
+          "owner": ""
+        },
+        {
+          "address": "RUA MONTE DE SAO JOAO 58B",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO PICO 63",
+          "owner": ""
+        },
+        {
+          "address": "RUA MARTIM DE FREITAS 118A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE FEZ 885",
+          "owner": ""
+        },
+        {
+          "address": "LARGO DE NEVOGILDE 198",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Pizza",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 50",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE FERNAO DE MAGALHAES 2333",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Sushi",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 40",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE FEZ 891",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO BONJARDIM 1115",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE SOARES DOS REIS 314",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Kiosk - Taco",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 50",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MONTE DO TADEU 47",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Large Office",
+      "addresses": [
+        {
+          "address": "RUA DE ANGOLA 123",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Laundromat",
+      "addresses": [
+        {
+          "address": "RUA DO CRASTO 452",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lavender",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "BECO PANICEIRO 121A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE JOAO DE DEUS 386",
+          "owner": ""
+        },
+        {
+          "address": "RUA NATARIA 124",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lawn Grass",
+      "addresses": [
+        {
+          "address": "RUA SEARA 61",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE FERNAO DE MAGALHAES 2306",
+          "owner": ""
+        },
+        {
+          "address": "RUA DAS ANDRESAS 381",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        },
+        {
+          "address": "RUA GASPAR CORREIA, 299",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA DA EXTREMA 21B",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA BARROCAS 31A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE DOM JOAO COUTINHO 16",
+          "owner": ""
+        },
+        {
+          "address": "RUA ANTONIO FERREIRA BRAGA JUNIOR 424",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE MONTEMAR 638",
+          "owner": ""
+        },
+        {
+          "address": "RUA GONCALO PIRES BANDEIRA 38",
+          "owner": ""
+        },
+        {
+          "address": "RUA CONSIGLIERI PEDROSO 781",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE FERREIRA CARDOSO 189",
+          "owner": ""
+        },
+        {
+          "address": "RUA C 37",
+          "owner": ""
+        },
+        {
+          "address": "RUA BERNARDIM RIBEIRO 146",
+          "owner": ""
+        },
+        {
+          "address": "RUA ZAMBUEIRAS 270A",
+          "owner": ""
+        },
+        {
+          "address": "RUA BOUCAS 149",
+          "owner": ""
+        },
+        {
+          "address": "RUA LUIS BRANDAO 29C",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA BELGICA 1143",
+          "owner": ""
+        },
+        {
+          "address": "RUA GREMIO DA PROSPERIDADE 78B",
+          "owner": ""
+        },
+        {
+          "address": "RUA FONTE VALE 264B",
+          "owner": ""
+        },
+        {
+          "address": "RUA FONTE VALE 264A",
+          "owner": ""
+        },
+        {
+          "address": "RUA FONTE VALE 201",
+          "owner": ""
+        },
+        {
+          "address": "RUA SANTO ELOI 10",
+          "owner": ""
+        },
+        {
+          "address": "RUA JOAO DEUS 524A",
+          "owner": ""
+        },
+        {
+          "address": "RUA NOVAIS CUNHA 753",
+          "owner": ""
+        },
+        {
+          "address": "RUA ZECA AFONSO 102",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA FORMIGA 38B",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA DA LOMBA 10",
+          "owner": ""
+        },
+        {
+          "address": "RUA FERREIRA CARDOSO 23B",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE SANTA CATARINA 526",
+          "owner": ""
+        },
+        {
+          "address": "RUA FONTE DA LUZ 55",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO DOUTOR ANTONIO RAMOS DE ALMEIDA 14",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE LATINO COELHO 37",
+          "owner": ""
+        },
+        {
+          "address": "URBANIZACAO DA VILARINHA 19",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA DE SAO DINIS 94C",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE LUIS DE AGUIAR 72",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE DIOGO CAO 1427",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE LUIS WOODHOUSE 38",
+          "owner": ""
+        },
+        {
+          "address": "RUA MONTE DE SAO JOAO 44",
+          "owner": ""
+        },
+        {
+          "address": "RUA MARQUES DE OLIVEIRA 14A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO CONDE DE CAMPO BELLO 183",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Lemon Tree",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 558",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 1354",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "RUA TREVO 64",
+          "owner": ""
+        },
+        {
+          "address": "RUA CAETANO DE MELO 376",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Library",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 558",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Live Theater",
+      "addresses": [
+        {
+          "address": "RUA DO DR. CARLOS PASSOS 186",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DA BOAVISTA 5041B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Local Brewery",
+      "addresses": [
+        {
+          "address": "RUA DO CRASTO 652",
+          "owner": ""
+        },
+        {
+          "address": "RUA PARTICULAR CASTELO DO QUEIJO 111A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Logistics center: Nexus Point",
+      "addresses": [
+        {
+          "address": "RUA BULHAO PATO 820B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Luxury Fashion Boutique",
+      "addresses": [
+        {
+          "address": "RUA ARCA DE NOE 36A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Magnolia Tree",
+      "addresses": [
+        {
+          "address": "RUA SEARA 61",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. 13",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "RUA GONCALO PIRES BANDEIRA 38",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE FERREIRA CARDOSO 189",
+          "owner": ""
+        },
+        {
+          "address": "VEREDA 14 DA RUA NOSSA SENHORA DA HORA 24B",
+          "owner": ""
+        },
+        {
+          "address": "RUA TREVO 64",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA DE CAMPOS 1",
+          "owner": ""
+        },
+        {
+          "address": "VIELA DE SANTANA 2",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE MALACA 62",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Maple Tree",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE RAMOS PINTO 360",
+          "owner": ""
+        },
+        {
+          "address": "BECO PANICEIRO 121A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. 13",
+          "owner": ""
+        },
+        {
+          "address": "RUA TRANQUEIRA 469",
+          "owner": ""
+        },
+        {
+          "address": "RUA VISCONDE DAS DEVESAS 684A",
+          "owner": ""
+        },
+        {
+          "address": "RUA PARTICULAR AS ARVORES 149",
+          "owner": ""
+        },
+        {
+          "address": "RUA 14 OUTUBRO 581",
+          "owner": ""
+        },
+        {
+          "address": "RUA GREMIO DA PROSPERIDADE 104",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE DOM JOAO IV 239",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA PIEDADE 77",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOM AGOSTINHO DE JESUS E SOUSA 59",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA DE SALGUEIROS 196",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO PEGO NEGRO 843",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO FALCAO 911A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE ANTERO DE QUENTAL 677A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE HONORIO DE LIMA 267A",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA PARTICULAR DA ALTA MIRA 79",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Massage Parlor",
+      "addresses": [
+        {
+          "address": "ESTRADA DA CIRCUNVALACAO 15471",
+          "owner": ""
+        },
+        {
+          "address": "RUA EXTREMA 146",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Mini Golf",
+      "addresses": [
+        {
+          "address": "RUA DE PERO DE ALENQUER 123",
+          "owner": ""
+        },
+        {
+          "address": "RUA PACO DE SOUSA 53",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Modern Hotel",
+      "addresses": [
+        {
+          "address": "RUA PARTICULAR CASTELO DO QUEIJO 7A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Movie Theatre",
+      "addresses": [
+        {
+          "address": "RUA DO MAL. SALDANHA 566",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE FEZ 272",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA VILARINHA 706A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO LIDADOR 539",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Musical Instrument Store",
+      "addresses": [
+        {
+          "address": "RUA DA INDIA 244",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE MONTEMAR 638",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Nathan’s Infamous Hot Dog Stand",
+      "addresses": [
+        {
+          "address": "RUA DE SAGRES 191",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE SERRALVES, 494",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GONDAREM 867",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO ALMADA 320B",
+          "owner": ""
+        },
+        {
+          "address": "RUA SPORTING CLUBE COIMBROES 13A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Neighborhood Police Station",
+      "addresses": [
+        {
+          "address": "RUA PARTICULAR CASTELO DO QUEIJO 111B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Newspaper Stand",
+      "addresses": [
+        {
+          "address": "BECO CARREIRAS 67",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA VILARINHA 819",
+          "owner": ""
+        },
+        {
+          "address": "RUA PINHO LEAL 569",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DA BOAVISTA 5041A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE SOARES DOS REIS 387",
+          "owner": ""
+        },
+        {
+          "address": "RUA BOLHAO 294",
+          "owner": ""
+        },
+        {
+          "address": "RUA NUNO ALVARES 309",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Night Club",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 696",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE PAULO DA GAMA, 470A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Office Tower",
+      "addresses": [
+        {
+          "address": "RUA DO MAL. SALDANHA 337",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Oil Palm Tree",
+      "addresses": [
+        {
+          "address": "RUA PARTICULAR CASTELO DO QUEIJO 111A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 696",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 558",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO FUNCHAL 142",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GONDAREM 867",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 50",
+          "owner": ""
+        },
+        {
+          "address": "BECO PANICEIRO 121A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE RAMOS PINTO 360",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "RUA GASPAR CORREIA, 299",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA DA EXTREMA 21B",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DA REPUBLICA 2024",
+          "owner": ""
+        },
+        {
+          "address": "RUA VITERBO DE CAMPOS 365B",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA BOAVISTA 452A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 384",
+          "owner": ""
+        },
+        {
+          "address": "RUA ZAMBUEIRAS 218A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 34",
+          "owner": ""
+        },
+        {
+          "address": "RUA ALFAGEME DE SANTAREM 152",
+          "owner": ""
+        },
+        {
+          "address": "RUA ALFAGEME DE SANTAREM 176",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 340",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 342A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 504",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE PERO DA COVILHA 345",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 644",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 728",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 760",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 784",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 818",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 806",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Olive Tree",
+      "addresses": [
+        {
+          "address": "RUA SEARA 61",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Calla Lily",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Orange Daisy",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "BECO PANICEIRO 121A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE FEZ 920",
+          "owner": ""
+        },
+        {
+          "address": "PRACA DA REPUBLICA 108",
+          "owner": ""
+        },
+        {
+          "address": "RUA DAS ANDRESAS 428",
+          "owner": ""
+        },
+        {
+          "address": "RUA MARTIM DE FREITAS 134",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pawn shop",
+      "addresses": [
+        {
+          "address": "RUA DE CABO SIMAO 438",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE PAULA VICENTE 37A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pet Shop",
+      "addresses": [
+        {
+          "address": "TRAVESSA DA IGREJA DE NEVOGILDE 101A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GAMA BARROS 138",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Petunia",
+      "addresses": [
+        {
+          "address": "RUA GASPAR CORREIA, 299",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE FEZ 920",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pharmacy",
+      "addresses": [
+        {
+          "address": "RUA BULHAO PATO 820B",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 1012",
+          "owner": ""
+        },
+        {
+          "address": "ESTRADA DA CIRCUNVALACAO 15471",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO CAMPO ALEGRE, 1510",
+          "owner": ""
+        },
+        {
+          "address": "RUA CHAQUEDAS 28",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Physical Therapy Clinic",
+      "addresses": [
+        {
+          "address": "ESTRADA DA CIRCUNVALACAO 15471",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pine Tree",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE RAMOS PINTO 360",
+          "owner": ""
+        },
+        {
+          "address": "BECO PANICEIRO 121A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 1354",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE JOAO DE DEUS 386",
+          "owner": ""
+        },
+        {
+          "address": "RUA DIOGO MACEDO 78",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO FOJO 30",
+          "owner": ""
+        },
+        {
+          "address": "RUA ESTAMPARIA DE LAVADORES 525",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE NOEDA 139",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOS BRAGAS 250D",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DA BOAVISTA 3641",
+          "owner": ""
+        },
+        {
+          "address": "RUA CARVALHO ARAUJO 72",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA IGREJA DE PARANHOS 135",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pink Rose",
+      "addresses": [
+        {
+          "address": "RUA TRANQUEIRA 469",
+          "owner": ""
+        },
+        {
+          "address": "RUA VITERBO DE CAMPOS 365B",
+          "owner": ""
+        },
+        {
+          "address": "RUA VISTA ALEGRE 471A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA TORRINHA 52",
+          "owner": ""
+        },
+        {
+          "address": "RUA DIAMANTINA 22A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Police Headquarters",
+      "addresses": [
+        {
+          "address": "RUA DO MAL. SALDANHA 303",
+          "owner": ""
+        },
+        {
+          "address": "RUA GUSTAVO DE SOUSA 161",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO CARMO 13",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pool Hall",
+      "addresses": [
+        {
+          "address": "RUA DO MAL. SALDANHA 807",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Post Office",
+      "addresses": [
+        {
+          "address": "RUA DE GONDAREM 540",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Pub",
+      "addresses": [
+        {
+          "address": "RUA DE VILA NOVA 5B",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE MARTIM MONIZ 589",
+          "owner": ""
+        },
+        {
+          "address": "RUA PINTOR ARPAD SZENES, 175A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GONDAREM 950",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DOS ALIADOS 78",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA GIL VICENTE 635",
+          "owner": ""
+        },
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Public Pool",
+      "addresses": [
+        {
+          "address": "RUA DE CORTE REAL 1231A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple Tulip",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Purple-White Calla Lily",
+      "addresses": [
+        {
+          "address": "RUA CIDADE DAS NEVES 73",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Radio Station",
+      "addresses": [
+        {
+          "address": "RUA JULIO DANTAS 454",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Ramen Restaurant",
+      "addresses": [
+        {
+          "address": "RUA DO ESPINHEIRO 114",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Rose",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "RUA SEARA 61",
+          "owner": ""
+        },
+        {
+          "address": "BECO PANICEIRO 121A",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA DA EXTREMA 21B",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA BELO MONTE 23",
+          "owner": ""
+        },
+        {
+          "address": "RUA BALAMAUS 2",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA BELGICA 1813A",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA FORMIGOSA 61A",
+          "owner": ""
+        },
+        {
+          "address": "RUA CAPELA LAGOA 664A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA CONSTITUICAO 900",
+          "owner": ""
+        },
+        {
+          "address": "PRACA PEDRA VERDE 208",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Red Tulip",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sausage Stand",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 40",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE SANTA CATARINA 278",
+          "owner": ""
+        },
+        {
+          "address": "RUA DOM JOAO DE FRANCA 1039",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Science Museum",
+      "addresses": [
+        {
+          "address": "RUA PEVIDAL 883B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Farmers Market",
+      "addresses": [
+        {
+          "address": "BECO PANICEIRO 121A",
+          "owner": ""
+        },
+        {
+          "address": "RUA DR. JACINTO NUNES 24",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE JOSE FONTANA 75B",
+          "owner": ""
+        },
+        {
+          "address": "RUA EXTREMA 152",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Small Office",
+      "addresses": [
+        {
+          "address": "RUA DO MTE. AFONSO DOMINGUES 10",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE CORTE REAL 462",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 205",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GONDAREM 1131",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO FUNCHAL 142",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE GONDAREM 1318",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sneaker Store",
+      "addresses": [
+        {
+          "address": "RUA DAS GALES 290B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sparklet Refinery",
+      "addresses": [
+        {
+          "address": "RUA PINTOR ANTONIO CRUZ, 253B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Sunflower",
+      "addresses": [
+        {
+          "address": "PRACA DA REPUBLICA 108",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Supermarket",
+      "addresses": [
+        {
+          "address": "RUA DOM DOMINGOS PINHO BRANDAO 75B",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO CRASTO 521",
+          "owner": ""
+        },
+        {
+          "address": "RUA AZEVEDO COUTINHO 364",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA SIDONIO PAIS 153",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA VASCO DA GAMA 1959",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Cinnamon Swirl Kiosk",
+      "addresses": [
+        {
+          "address": "TRAVESSA DO CAMPO DO ROU 20B",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Salty Twist Pretzel Stand",
+      "addresses": [
+        {
+          "address": "CALCADA AREINHO 114A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Slice Station",
+      "addresses": [
+        {
+          "address": "RUA DE SERRALVES, 494",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA PONTE NOVA 7A",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "The Twisted Pretzel",
+      "addresses": [
+        {
+          "address": "RUA DE SERRALVES, 494",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Totally Official Cup Merch Kiosk",
+      "addresses": [
+        {
+          "address": "RUA DO DUQUE DA TERCEIRA 242",
+          "owner": ""
+        },
+        {
+          "address": "RUA CENTRAL DA CORUJEIRA 37",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Toy store",
+      "addresses": [
+        {
+          "address": "RUA FLOWER 259",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "University",
+      "addresses": [
+        {
+          "address": "RUA SEARA 61",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "UPhone Store",
+      "addresses": [
+        {
+          "address": "RUA DE SAGRES 191",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Veterinary Clinic",
+      "addresses": [
+        {
+          "address": "TRAVESSA DA IGREJA DE NEVOGILDE 167",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Violets",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        },
+        {
+          "address": "RUA NATARIA 124",
+          "owner": ""
+        },
+        {
+          "address": "RUA CENTRAL DE FRANCOS 288",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Walnut Tree",
+      "addresses": [
+        {
+          "address": "RUA PARTICULAR CASTELO DO QUEIJO 7A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 558",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "RUA GASPAR CORREIA, 299",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO FUNCHAL 41",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Weeping Willow Tree",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        },
+        {
+          "address": "RUA DE JOAO DE DEUS 386",
+          "owner": ""
+        },
+        {
+          "address": "RUA NATARIA 124",
+          "owner": ""
+        },
+        {
+          "address": "RUA CIDADE DAS NEVES 73",
+          "owner": ""
+        },
+        {
+          "address": "RUA MOUZINHO DE ALBUQUERQUE 264",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 1142",
+          "owner": ""
+        },
+        {
+          "address": "RUA OLIVEIRA E SILVA 64",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA FRANCISCO XAVIER ESTEVES 5",
+          "owner": ""
+        },
+        {
+          "address": "RUA DO MAL. SALDANHA 1156",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "White Rose",
+      "addresses": [
+        {
+          "address": "RUA ADRIANO CORREIA DE OLIVEIRA 10",
+          "owner": ""
+        },
+        {
+          "address": "RUA PROFESSOR CARLOS LIMA 38",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Calla Lily",
+      "addresses": [
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "addresses": [
+        {
+          "address": "RUA CONSORTES 108",
+          "owner": ""
+        },
+        {
+          "address": "BECO PANICEIRO 121A",
+          "owner": ""
+        },
+        {
+          "address": "RUA ARCA DE NOE 36A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 312",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DE MONTEVIDEU 516",
+          "owner": ""
+        },
+        {
+          "address": "TRAVESSA BARROCAS 31A",
+          "owner": ""
+        },
+        {
+          "address": "AVENIDA DA REPUBLICA 2024",
+          "owner": ""
+        },
+        {
+          "address": "RUA PARQUE DA REPUBLICA 81",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA BOAVISTA 452A",
+          "owner": ""
+        },
+        {
+          "address": "RUA MANUEL SALGUEIRAL 72",
+          "owner": ""
+        },
+        {
+          "address": "RUA BELAVISTA 97C",
+          "owner": ""
+        },
+        {
+          "address": "RUA DA GLORIA 176",
+          "owner": ""
+        },
+        {
+          "address": "RUA JOAO RAMALHO 343",
+          "owner": ""
+        }
+      ]
+    }
+  ]
+}
