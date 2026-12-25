@@ -1,6 +1,5 @@
-version:
-"0.3.4"
-download_url:
-"https://temoo57.github.io/TROVE-UPLAND/trove-yar-ara-v0.3.4.zip"
-note:
-"نسخه‌ی جدید Trove‌یار منتشر شد؛ از سایت دانلودش کن، جدا بازش کن و فایل‌های داخلش را روی پوشه‌ی قبلی کپی کن."
+{
+  "version": "0.3.4",
+  "download_url": "https://temoo57.github.io/TROVE-UPLAND/trove-yar-ara-v0.3.4.zip",
+  "note": "نسخه‌ی جدید Trove‌یار منتشر شد؛ از سایت دانلودش کن، جدا بازش کن و فایل‌های داخلش را روی پوشه‌ی قبلی کپی کن."
+}
