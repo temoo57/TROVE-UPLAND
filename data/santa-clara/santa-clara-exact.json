@@ -1300,6 +1300,10 @@
       "name": "Kiosk - Fried Chicken",
       "addresses": [
         {
+          "address": "2308 SAWYER CT",
+          "owner": "tonisan"
+        },
+        {
           "address": "417 LUTHER DR",
           "owner": "saphrith"
         },
