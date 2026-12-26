@@ -2293,6 +2293,10 @@
           "owner": null
         },
         {
+          "address": "317 NW 42ND ST",
+          "owner": "thunder01"
+        },
+        {
           "address": "3417 EVANSTON AVE N",
           "owner": null
         },
@@ -2829,6 +2833,10 @@
         {
           "address": "134 NW 39TH ST",
           "owner": null
+        },
+        {
+          "address": "1420 5TH AVE",
+          "owner": "doughboy16"
         },
         {
           "address": "2024 EASTLAKE AVE E",
@@ -3658,6 +3666,15 @@
         {
           "address": "909 N 39TH ST",
           "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Royal Nutcracker Shop",
+      "addresses": [
+        {
+          "address": "4142 3RD AVE NW",
+          "owner": "thunder01"
         }
       ]
     },
