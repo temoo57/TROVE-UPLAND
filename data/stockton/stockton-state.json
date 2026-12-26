@@ -58,8 +58,8 @@
     "141": "Amsterdam",
     "144": "Istanbul"
   },
-  "watermark_build": "2026-12-26T07:02:24.000Z",
-  "watermark_n511": "2026-12-26T07:02:04.000Z",
+  "watermark_build": "2026-12-26T14:04:57.000Z",
+  "watermark_n511": "2026-12-26T14:03:04.000Z",
   "registry": {
     "9563089": {
       "build_id": "9563089",
@@ -2033,6 +2033,28 @@
       "building_type": "service",
       "started_at": "2026-12-26T06:49:28.500",
       "state": "in_progress"
+    },
+    "10214967": {
+      "build_id": "10214967",
+      "property_id": "79663843652158",
+      "city_id": "46",
+      "city": "Stockton",
+      "model": "Kiosk - Taco",
+      "address": "1226 N STOCKTON ST",
+      "building_type": "service",
+      "started_at": "2026-12-26T07:47:46.000",
+      "state": "in_progress"
+    },
+    "10214968": {
+      "build_id": "10214968",
+      "property_id": "79663843652158",
+      "city_id": "46",
+      "city": "Stockton",
+      "model": "Kiosk - Pizza",
+      "address": "1226 N STOCKTON ST",
+      "building_type": "service",
+      "started_at": "2026-12-26T07:49:08.000",
+      "state": "in_progress"
     }
   },
   "finished": [
@@ -3058,14 +3080,25 @@
       "owner_eos": "zpajr4sf3pzu",
       "trx_id": "6e1bcf9cda02ac0b33051c9c255bb44f42ddf4540ebd8a6d7deee91f2fc3a005",
       "owner": "harrych"
+    },
+    {
+      "build_id": "10037406",
+      "property_id": "79663893983821",
+      "city_id": "46",
+      "city": "Stockton",
+      "model": "Mainstreet Modular Apartments: Cafe Edition building",
+      "address": "1229 N BAKER ST",
+      "building_type": "service",
+      "started_at": "2026-12-03T05:40:30.000",
+      "state": "completed",
+      "completed_at": "2026-12-26T02:10:06.000",
+      "owner_eos": "ihcdqxnnfnoq",
+      "trx_id": "9eab748de9f681c1a17fa22a872ab4d1225428693766b4e77bbce1ae8a3e7d4d",
+      "last_error": "official API does not show completed yet",
+      "owner": "l03k5"
     }
   ],
   "seen_n511": [
-    "9728697",
-    "9728700",
-    "9728703",
-    "9729213",
-    "9729217",
     "9729266",
     "9729280",
     "9729318",
@@ -5013,6 +5046,7 @@
     "9853241",
     "9853261",
     "9853264",
+    "9853275",
     "9853287",
     "9853289",
     "9853301",
@@ -5798,6 +5832,7 @@
     "9880168",
     "9880174",
     "9880270",
+    "9880295",
     "9880323",
     "9880325",
     "9880388",
@@ -5899,6 +5934,7 @@
     "9884657",
     "9884674",
     "9884687",
+    "9884788",
     "9884810",
     "9884817",
     "9884820",
@@ -6547,6 +6583,7 @@
     "9908218",
     "9908234",
     "9908306",
+    "9908317",
     "9908359",
     "9908367",
     "9908372",
@@ -6808,6 +6845,7 @@
     "9926503",
     "9926509",
     "9926531",
+    "9927246",
     "9927256",
     "9927262",
     "9927266",
@@ -13070,6 +13108,7 @@
     "10004598",
     "10008060",
     "10010083",
+    "10037406",
     "10037878",
     "10038694",
     "10038699",
@@ -13167,21 +13206,6 @@
       "completed_at": "2026-12-25T23:57:05.000",
       "owner_eos": "wsyb24115okz",
       "trx_id": "c29d4165dc289ccb672981f5a357d9940857d31121c7c232a16ca7972df78efb",
-      "last_error": "official API does not show completed yet"
-    },
-    "10037406": {
-      "build_id": "10037406",
-      "property_id": "79663893983821",
-      "city_id": "46",
-      "city": "Stockton",
-      "model": "Mainstreet Modular Apartments: Cafe Edition building",
-      "address": "1229 N BAKER ST, Stockton, CA",
-      "building_type": "service",
-      "started_at": "2026-12-03T05:40:30.000",
-      "state": "in_progress",
-      "completed_at": "2026-12-26T02:10:06.000",
-      "owner_eos": "ihcdqxnnfnoq",
-      "trx_id": "9eab748de9f681c1a17fa22a872ab4d1225428693766b4e77bbce1ae8a3e7d4d",
       "last_error": "official API does not show completed yet"
     }
   },
