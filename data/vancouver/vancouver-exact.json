@@ -888,6 +888,10 @@
           "owner": "green120"
         },
         {
+          "address": "220 TERMINAL AV",
+          "owner": "green120"
+        },
+        {
           "address": "2211 E 8TH AV",
           "owner": null
         },
@@ -1330,6 +1334,15 @@
         {
           "address": "528 BEATTY ST",
           "owner": null
+        }
+      ]
+    },
+    {
+      "name": "Deep Fillings Empanadas",
+      "addresses": [
+        {
+          "address": "1325 CARTWRIGHT ST",
+          "owner": "szachmat71"
         }
       ]
     },
