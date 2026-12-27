@@ -111,6 +111,10 @@
           "owner": "cbucka"
         },
         {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        },
+        {
           "address": "3385 FOWLER AVE",
           "owner": "mentalhealst"
         },
@@ -572,6 +576,15 @@
         {
           "address": "647 FALLON AVE",
           "owner": "ambitman"
+        }
+      ]
+    },
+    {
+      "name": "Cinnaboom",
+      "addresses": [
+        {
+          "address": "3447 BELLA VISTA AVE",
+          "owner": "wolfoupland"
         }
       ]
     },
