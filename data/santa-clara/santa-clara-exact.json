@@ -794,6 +794,10 @@
         {
           "address": "2195 SAN RAFAEL AVE",
           "owner": "poortycoon"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
         }
       ]
     },
@@ -1656,6 +1660,15 @@
         {
           "address": "2870 MARK AVE",
           "owner": "tonisan"
+        }
+      ]
+    },
+    {
+      "name": "Mainstreet Modular Apartments: Pawn Shop Edition",
+      "addresses": [
+        {
+          "address": "2325 PARK AVE",
+          "owner": "ambitman"
         }
       ]
     },
