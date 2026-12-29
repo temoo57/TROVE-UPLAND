@@ -3701,6 +3701,10 @@
         {
           "address": "4142 3RD AVE NW",
           "owner": "thunder01"
+        },
+        {
+          "address": "4312 WOODLAND PARK AVE N",
+          "owner": "surfman221"
         }
       ]
     },
@@ -3912,6 +3916,10 @@
     {
       "name": "The Crooked Cod",
       "addresses": [
+        {
+          "address": "169 25TH AVE",
+          "owner": "fluffy3"
+        },
         {
           "address": "601 N 34TH ST",
           "owner": null
