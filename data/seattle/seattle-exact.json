@@ -16,6 +16,15 @@
       ]
     },
     {
+      "name": "Alpine Snowflake Glassworks",
+      "addresses": [
+        {
+          "address": "253 NW 42ND ST",
+          "owner": "thunder01"
+        }
+      ]
+    },
+    {
       "name": "Animal Shelter",
       "addresses": [
         {
@@ -3709,6 +3718,15 @@
       ]
     },
     {
+      "name": "Santa's Post Office",
+      "addresses": [
+        {
+          "address": "257 NW 42ND ST",
+          "owner": "thunder01"
+        }
+      ]
+    },
+    {
       "name": "Santas Alpine House",
       "addresses": [
         {
@@ -3972,6 +3990,10 @@
         {
           "address": "134 NW 39TH ST",
           "owner": null
+        },
+        {
+          "address": "1420 5TH AVE",
+          "owner": "doughboy16"
         },
         {
           "address": "815 N 36TH ST",
