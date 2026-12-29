@@ -1266,6 +1266,15 @@
       ]
     },
     {
+      "name": "Community Center",
+      "addresses": [
+        {
+          "address": "910 MAINLAND ST",
+          "owner": "uplandinger"
+        }
+      ]
+    },
+    {
       "name": "Cornerstone Barbershop",
       "addresses": [
         {
@@ -3084,6 +3093,10 @@
     {
       "name": "Mile’s Popcorn",
       "addresses": [
+        {
+          "address": "1725 DUNBAR ST",
+          "owner": "onlfne"
+        },
         {
           "address": "1725 DUNBAR ST",
           "owner": "onlfne"
