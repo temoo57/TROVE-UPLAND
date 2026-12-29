@@ -490,6 +490,15 @@
       ]
     },
     {
+      "name": "Block & Beans Coffee",
+      "addresses": [
+        {
+          "address": "1951 GLEN DRIVE",
+          "owner": "munny"
+        }
+      ]
+    },
+    {
       "name": "Blueberry",
       "addresses": [
         {
@@ -870,6 +879,10 @@
         {
           "address": "1962 TURNER ST",
           "owner": null
+        },
+        {
+          "address": "220 TERMINAL AV",
+          "owner": "green120"
         },
         {
           "address": "220 TERMINAL AV",
