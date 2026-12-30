@@ -810,6 +810,15 @@
       ]
     },
     {
+      "name": "Burger Pavilion",
+      "addresses": [
+        {
+          "address": "2376 E 3RD AV",
+          "owner": "capedmadman"
+        }
+      ]
+    },
+    {
       "name": "Bus Stop",
       "addresses": [
         {
@@ -879,6 +888,10 @@
         {
           "address": "1962 TURNER ST",
           "owner": null
+        },
+        {
+          "address": "220 TERMINAL AV",
+          "owner": "green120"
         },
         {
           "address": "220 TERMINAL AV",
