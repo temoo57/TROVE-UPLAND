@@ -5035,6 +5035,15 @@
           "owner": null
         }
       ]
+    },
+    {
+      "name": "ÜPKEA",
+      "addresses": [
+        {
+          "address": "666 BURRARD ST",
+          "owner": "codyestates"
+        }
+      ]
     }
   ]
 }
