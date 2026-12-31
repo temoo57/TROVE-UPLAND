@@ -347,6 +347,10 @@
       "name": "Bus Stop",
       "addresses": [
         {
+          "address": "1045 GARRITY WAY",
+          "owner": "darkbloom"
+        },
+        {
           "address": "1236 BLACKFIELD DR",
           "owner": "missmarlow"
         },
