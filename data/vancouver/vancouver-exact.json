@@ -918,6 +918,10 @@
           "owner": "green120"
         },
         {
+          "address": "220 TERMINAL AV",
+          "owner": "green120"
+        },
+        {
           "address": "2211 E 8TH AV",
           "owner": null
         },
@@ -4117,6 +4121,10 @@
         {
           "address": "2376 E 3RD AV",
           "owner": "capedmadman"
+        },
+        {
+          "address": "3578 GLADSTONE ST",
+          "owner": "piercus1986"
         }
       ]
     },
@@ -4386,6 +4394,15 @@
         {
           "address": "1657 NANAIMO ST",
           "owner": null
+        }
+      ]
+    },
+    {
+      "name": "The Climbing Collective",
+      "addresses": [
+        {
+          "address": "188 KEEFER PLACE",
+          "owner": "uplandinger"
         }
       ]
     },
