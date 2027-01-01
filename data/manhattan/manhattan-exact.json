@@ -2557,6 +2557,10 @@
           "owner": "arthurrmit"
         },
         {
+          "address": "134 GRAND ST",
+          "owner": "hermess1"
+        },
+        {
           "address": "140 W END AVE",
           "owner": "lakhe"
         },
@@ -4587,6 +4591,15 @@
         {
           "address": "458 W 37TH ST",
           "owner": "marcosjoe"
+        }
+      ]
+    },
+    {
+      "name": "Santa Sleigh House",
+      "addresses": [
+        {
+          "address": "2987 8TH AVE",
+          "owner": "steliomelo"
         }
       ]
     },
