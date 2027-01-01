@@ -285,6 +285,10 @@
       "name": "Backyard Storage Shed",
       "addresses": [
         {
+          "address": "10000 SANTA MONICA BLVD",
+          "owner": "davidwalker"
+        },
+        {
           "address": "2611 S ORANGE DR",
           "owner": "gkart"
         }
@@ -813,6 +817,10 @@
           "owner": "t88888"
         },
         {
+          "address": "10444 INDEPENDENCE AVE",
+          "owner": "joziprop"
+        },
+        {
           "address": "10824 TOPANGA CANYON BLVD",
           "owner": "lilli_field"
         },
@@ -1080,6 +1088,10 @@
         {
           "address": "10535 TOPANGA CANYON BLVD",
           "owner": "flexrip"
+        },
+        {
+          "address": "10540 SHERMAN GROVE AVE",
+          "owner": "erla"
         },
         {
           "address": "10719 WESCOTT AVE",
@@ -1446,6 +1458,10 @@
           "owner": "elijahjudah"
         },
         {
+          "address": "2547 S CURSON AVE",
+          "owner": "anders68"
+        },
+        {
           "address": "2611 S ORANGE DR",
           "owner": "gkart"
         },
@@ -1468,6 +1484,10 @@
         {
           "address": "3644 DELLVALE PL",
           "owner": "caltradingco"
+        },
+        {
+          "address": "4222 VINELAND AVE",
+          "owner": "gueney1974"
         },
         {
           "address": "445 N ROSSMORE AVE",
@@ -1508,6 +1528,10 @@
         {
           "address": "5101 MARTIN ST",
           "owner": "elijahjudah"
+        },
+        {
+          "address": "5151 WILSHIRE BLVD",
+          "owner": "krolikx"
         },
         {
           "address": "5357 VALLEY BLVD",
@@ -1660,6 +1684,10 @@
         {
           "address": "8217 LANKERSHIM BLVD",
           "owner": "cristiavidor"
+        },
+        {
+          "address": "8434 DAY ST",
+          "owner": "erla"
         },
         {
           "address": "8518 OSO AVE",
@@ -9080,6 +9108,10 @@
       "name": "QuickCash ATM",
       "addresses": [
         {
+          "address": "1144 CROCKER ST",
+          "owner": "ggfreak"
+        },
+        {
           "address": "17189 RINALDI ST",
           "owner": "jh2271"
         },
@@ -10544,6 +10576,10 @@
       "name": "The Crispy Empanada Kiosk",
       "addresses": [
         {
+          "address": "10700 WINNETKA AVE",
+          "owner": "mindx"
+        },
+        {
           "address": "10724 ENCINO AVE",
           "owner": "bazza86"
         },
@@ -10937,6 +10973,10 @@
         {
           "address": "7320 RESEDA BLVD",
           "owner": "tioluis"
+        },
+        {
+          "address": "7349 CRANER AVE",
+          "owner": "cheezy_poof"
         },
         {
           "address": "7355 CRANER AVE",
