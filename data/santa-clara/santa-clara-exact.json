@@ -1073,6 +1073,15 @@
       ]
     },
     {
+      "name": "European Roasted Nuts Kiosk",
+      "addresses": [
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
+        }
+      ]
+    },
+    {
       "name": "Farmers Market",
       "addresses": [
         {
@@ -1456,6 +1465,10 @@
         {
           "address": "2880 MARK AVE",
           "owner": "hamechiz"
+        },
+        {
+          "address": "3025 RAYMOND ST",
+          "owner": "saphrith"
         }
       ]
     },
