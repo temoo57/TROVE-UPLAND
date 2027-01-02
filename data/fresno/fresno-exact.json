@@ -3,19 +3,6 @@
   "name": "Fresno",
   "buildings": [
     {
-      "name": "🎄 Pine Tree (phase 5)",
-      "addresses": [
-        {
-          "address": "6601 W YALE AVE",
-          "owner": ""
-        },
-        {
-          "address": "2475 S CHERRY AVE",
-          "owner": ""
-        }
-      ]
-    },
-    {
       "name": "Animal Shelter",
       "addresses": [
         {
@@ -1042,6 +1029,19 @@
       ]
     },
     {
+      "name": "DMV",
+      "addresses": [
+        {
+          "address": "4455 E CHURCH AVE",
+          "owner": ""
+        },
+        {
+          "address": "1426 C ST",
+          "owner": ""
+        }
+      ]
+    },
+    {
       "name": "Day Care Center",
       "addresses": [
         {
@@ -1116,19 +1116,6 @@
         },
         {
           "address": "2367 S ORANGE AVE",
-          "owner": ""
-        }
-      ]
-    },
-    {
-      "name": "DMV",
-      "addresses": [
-        {
-          "address": "4455 E CHURCH AVE",
-          "owner": ""
-        },
-        {
-          "address": "1426 C ST",
           "owner": ""
         }
       ]
@@ -1534,6 +1521,15 @@
       ]
     },
     {
+      "name": "Ice Rink",
+      "addresses": [
+        {
+          "address": "1036 CHINA ALY",
+          "owner": ""
+        }
+      ]
+    },
+    {
       "name": "Ice cream Parlor",
       "addresses": [
         {
@@ -1550,15 +1546,6 @@
         },
         {
           "address": "1505 B ST",
-          "owner": ""
-        }
-      ]
-    },
-    {
-      "name": "Ice Rink",
-      "addresses": [
-        {
-          "address": "1036 CHINA ALY",
           "owner": ""
         }
       ]
@@ -1723,22 +1710,6 @@
       "name": "Kiosk - Hot Dog",
       "addresses": [
         {
-          "address": "4672 N ORCHARD ST",
-          "owner": ""
-        },
-        {
-          "address": "4728 N ORCHARD ST",
-          "owner": ""
-        },
-        {
-          "address": "5372 N ANGUS ST",
-          "owner": ""
-        },
-        {
-          "address": "5277 N SANTA FE AVE",
-          "owner": ""
-        },
-        {
           "address": "1215 SNOW AVE",
           "owner": ""
         },
@@ -1747,15 +1718,35 @@
           "owner": ""
         },
         {
-          "address": "329 W ROY AVE",
-          "owner": ""
-        },
-        {
           "address": "2183 S MAPLE AVE APT 201",
           "owner": ""
         },
         {
+          "address": "2504 W KEARNEY BLVD",
+          "owner": "pharaohjones"
+        },
+        {
+          "address": "329 W ROY AVE",
+          "owner": ""
+        },
+        {
           "address": "401 N MINNEWAWA AVE",
+          "owner": ""
+        },
+        {
+          "address": "4672 N ORCHARD ST",
+          "owner": ""
+        },
+        {
+          "address": "4728 N ORCHARD ST",
+          "owner": ""
+        },
+        {
+          "address": "5277 N SANTA FE AVE",
+          "owner": ""
+        },
+        {
+          "address": "5372 N ANGUS ST",
           "owner": ""
         }
       ]
@@ -3435,6 +3426,15 @@
       ]
     },
     {
+      "name": "STEM Foundry",
+      "addresses": [
+        {
+          "address": "7034 W RIALTO AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
       "name": "Sausage Stand",
       "addresses": [
         {
@@ -3588,15 +3588,6 @@
       "addresses": [
         {
           "address": "2255 S MAPLE AVE 184",
-          "owner": ""
-        }
-      ]
-    },
-    {
-      "name": "STEM Foundry",
-      "addresses": [
-        {
-          "address": "7034 W RIALTO AVE",
           "owner": ""
         }
       ]
@@ -3959,6 +3950,19 @@
       ]
     },
     {
+      "name": "UPX Mint",
+      "addresses": [
+        {
+          "address": "7034 W RIALTO AVE",
+          "owner": ""
+        },
+        {
+          "address": "4264 W SHAW AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
       "name": "University",
       "addresses": [
         {
@@ -3988,19 +3992,6 @@
         },
         {
           "address": "2224 S MAPLE AVE",
-          "owner": ""
-        }
-      ]
-    },
-    {
-      "name": "UPX Mint",
-      "addresses": [
-        {
-          "address": "7034 W RIALTO AVE",
-          "owner": ""
-        },
-        {
-          "address": "4264 W SHAW AVE",
           "owner": ""
         }
       ]
@@ -4157,6 +4148,19 @@
         },
         {
           "address": "5253 W CLINTON AVE",
+          "owner": ""
+        }
+      ]
+    },
+    {
+      "name": "🎄 Pine Tree (phase 5)",
+      "addresses": [
+        {
+          "address": "6601 W YALE AVE",
+          "owner": ""
+        },
+        {
+          "address": "2475 S CHERRY AVE",
           "owner": ""
         }
       ]
