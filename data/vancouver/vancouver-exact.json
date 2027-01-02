@@ -3550,6 +3550,10 @@
       "name": "Pharmacy",
       "addresses": [
         {
+          "address": "1325 CARTWRIGHT ST",
+          "owner": "szachmat71"
+        },
+        {
           "address": "1842 VINE ST",
           "owner": null
         },
