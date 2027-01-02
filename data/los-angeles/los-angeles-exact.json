@@ -9430,6 +9430,15 @@
       ]
     },
     {
+      "name": "Santa's Post Office",
+      "addresses": [
+        {
+          "address": "19943 INGOMAR ST",
+          "owner": "mikoup"
+        }
+      ]
+    },
+    {
       "name": "Santas Alpine House",
       "addresses": [
         {
@@ -10559,6 +10568,10 @@
           "owner": "anders68"
         },
         {
+          "address": "5631 W ADAMS BLVD",
+          "owner": "anders68"
+        },
+        {
           "address": "5649 ALHAMBRA AVE",
           "owner": "zactowner"
         },
@@ -11450,6 +11463,10 @@
     {
       "name": "The Twisted Pretzel",
       "addresses": [
+        {
+          "address": "10824 TOPANGA CANYON BLVD",
+          "owner": "lilli_field"
+        },
         {
           "address": "10870 LAUREL CANYON BLVD",
           "owner": "mauriziobi"
