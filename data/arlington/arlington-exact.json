@@ -3,6 +3,15 @@
   "name": "Arlington",
   "buildings": [
     {
+      "name": "Alpine Wreath Workshop",
+      "addresses": [
+        {
+          "address": "514 N GREAT SOUTHWEST PKWY",
+          "owner": "betz25"
+        }
+      ]
+    },
+    {
       "name": "Antique Store",
       "addresses": [
         {
